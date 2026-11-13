@@ -1,0 +1,25 @@
+{% macro source_link(source) %}
+<a class="evidence-source" href="{{ source.url }}" target="_blank" rel="noopener noreferrer">{{ source.identifier ~ ' · ' if source.identifier and source.identifier != source.title else '' }}{{ source.title }} <span aria-hidden="true">↗</span></a>
+{% endmacro %}
+{% macro evidence_panel(item, prefix) %}
+<div class="evidence-panel" data-evidence-panel>
+  <h4>공식 문서에 명시된 사실</h4>
+  {% for fact in item.documented_facts %}<div class="document-fact"><p>{{ fact.statement }}</p>{{ source_link(fact.source) }}<small>{{ fact.source.section }} · 확인 {{ fact.source.checked_on }}</small></div>{% endfor %}
+  <h4>도구의 보안 해석</h4><p class="evidence-prose">{{ item.security_interpretation }}</p>
+  <dl class="definition-list"><dt>관련 정보·자원</dt><dd>{{ item.resource }}</dd><dt>앱 사실 확인</dt><dd>추가 검증 필요. 호출 위치·실행·권한 승인·저장·전송·취약점·공격 여부는 미확인.</dd></dl>
+  <details class="evidence-connections"><summary>문서별 연결 근거 <span class="mono">{{ item.security_connections|length }} REFERENCES</span></summary>
+  {% for link in item.security_connections %}<article class="evidence-connection">
+    <p class="source-role">{{ link.source.role_label }} · 조건부 참고 / 앱 적용 미확인</p>
+    {{ source_link(link.source) }}
+    <p class="source-meta">항목: {{ link.section }} · 확인 {{ link.source.checked_on }} · {{ link.source.version_scope }}</p>
+    <dl class="definition-list"><dt>문서의 설명</dt><dd>{{ link.documented_fact }}</dd><dt>도구의 연결 이유</dt><dd>{{ link.connection_reason }}</dd><dt>필요한 확인 조건</dt><dd>{{ link.required_conditions }}</dd><dt>연결된 점검</dt><dd>{% for check_id in link.check_ids %}{% for check in item.follow_up_checks if check.id == check_id %}<a class="evidence-source" href="#{{ prefix }}-check-{{ check_id }}">{{ check.title }}</a> {% endfor %}{% endfor %}</dd></dl>
+  </article>{% else %}<p class="data-note">관련성이 검토된 보안 근거가 없습니다. 추가 검증 필요.</p>{% endfor %}
+  </details>
+  <h4>후속 점검 · 모두 미수행</h4>
+  <div class="follow-up-checks">
+  {% for check in item.follow_up_checks %}<details class="follow-up-check" id="{{ prefix }}-check-{{ check.id }}"><summary>{{ check.title }} <span class="check-state">미확인</span></summary>
+    <p class="evidence-prose">{{ check.question }}</p><dl class="definition-list"><dt>적용 조건</dt><dd>{{ check.applicability }}</dd><dt>필요한 자료</dt><dd>{{ check.required_artifacts|join(' · ') }}</dd><dt>점검 근거</dt><dd>{% for source in check.sources %}{{ source_link(source) }} {% endfor %}</dd></dl>
+  </details>{% endfor %}
+  </div>
+</div>
+{% endmacro %}

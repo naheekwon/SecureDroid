@@ -1,0 +1,31 @@
+{% from 'android_contract.html' import android_contract %}
+{% if result.get('documented_functions') %}{% set functions = result.documented_functions %}
+<section class="function-overview" aria-label="Android 문서 기반 추가 기능 계산">
+  <div class="panel-heading"><h2>WebView 기능별 점수 변화</h2><span class="review-state">집합 구성 미검토</span></div>
+  <p class="data-note">공식 Android 메서드 서명을 확인한 {{ functions.knowledge.source_matched_schema_count }}개 특징 · {{ functions.groups|length }}개 집합. 오버로드 확인은 MASTG 테스트 적용 확인과 다릅니다.</p>
+  <div class="function-columns" aria-hidden="true"><span>기능 · 관련 API</span><span>원본 D</span><span>제외 후 D</span><span>ΔD</span></div>
+  {% for group in functions.groups %}
+  <a class="function-choice" href="#documented-{{ group.group_id }}">
+    <span class="function-name">{{ group.label }}<small>{{ group.observed_methods|join(' · ') or '이 입력에서 관측되지 않음' }}</small></span>
+    <span class="function-number"><small>원본 D</small>{{ '%+.6f'|format(result.before.D) }}</span>
+    <span class="function-number"><small>제외 후 D</small>{{ '%+.6f'|format(group.after.D) if group.after else '미계산' }}</span>
+    <strong class="function-number"><small>ΔD</small>{{ '%+.8f'|format(group.change.delta_signed) if group.change else '미계산' }}</strong>
+  </a>{% endfor %}
+  <p class="data-note">같은 고정 자산에서 별도로 계산한 입력 민감도입니다. 집합 효과는 합산하지 않으며, 점검 후보의 취약점 영향값이 아닙니다.</p>
+</section>
+{% for group in functions.groups %}
+<details class="technical-details documented-function" id="documented-{{ group.group_id }}">
+  <summary>{{ group.label }} · 보안 의미와 후속 점검</summary>
+  <p class="source-role">도구의 조건부 해석 · 미검토</p><p class="evidence-prose">{{ group.security_interpretation }}</p>
+  {% if group.status == 'ok' %}<p class="effect-summary">{{ group.interpretation.summary }}</p>
+  {% set magnitude = group.interpretation.control_magnitude %}
+  {% if magnitude %}<p class="data-note">동일 개수 제거 {{ magnitude.draw_count }}회: |ΔD| 중앙값 {{ '%.8f'|format(magnitude.median) }}. 선택 집합보다 작은 변화 {{ magnitude.less_count }}회 · 동률 {{ magnitude.tie_count }}회 · 큰 변화 {{ magnitude.greater_count }}회. 위험도·유의성 판정이 아닙니다.</p>{% endif %}
+  {% elif group.status == 'all_features_removed' %}<p class="data-note">모든 활성 특징이 제외되는 경계 사례로 전후 비교는 미계산입니다.</p>
+  {% else %}<p class="data-note">이 입력에서 관측되지 않아 변화량을 계산하지 않았습니다.</p>{% endif %}
+  <h3>추가 점검 사항</h3><ul class="check-items">{% for check in group.checks %}<li>{{ check }}</li>{% endfor %}</ul>
+  <p class="data-note">필요한 자료: 동일 앱·빌드의 소스/DEX와 허가된 실행 기록. 현재 확인된 것은 입력 특징과 계산 결과이며, 검사는 미수행입니다.</p>
+  {% for id in group.check_candidates %}<p><a class="evidence-source" href="#official-{{ id }}">{{ id }} · 공식 점검 후보와 필요한 앱 증거</a></p>{% endfor %}
+  <details class="technical-details"><summary>정확한 API 서명 · 권한·오버로드별 버전</summary>{% for method in group.method_contracts %}{{ android_contract(method) }}{% endfor %}</details>
+  {% if group.change %}<details class="technical-details"><summary>지표별 변화 항 · H / R / C</summary><dl class="definition-list">{% for metric in ['H', 'R', 'C'] %}<dt>{{ metric }}: Δ / 점수 변화 항</dt><dd>{{ '%+.8f'|format(group.change.delta_metrics[metric]) }} / {{ '%+.8f'|format(group.change.metric_terms[metric]) }}</dd>{% endfor %}</dl></details>{% endif %}
+</details>{% endfor %}
+{% endif %}

@@ -1,0 +1,35 @@
+<section class="selected-community" id="selected-community" data-selected-community="{{ selected.community_id }}" aria-label="선택한 커뮤니티 결과">
+  <header class="selected-heading">
+    <h2 title="{{ selected_card.label }}">{{ community_title(selected_card) }}</h2>
+    <p class="function-summary">{{ community_summary(selected_card) }}</p>
+  </header>
+  <dl class="community-score-summary">
+    <div><dt>구조 편차 점수 S</dt><dd title="{{ result.before[workspace.score_key] }}">{{ display_score(result.before[workspace.score_key]) }}</dd></div>
+    <div><dt>커뮤니티 제외 후 점수</dt><dd title="{{ selected.after[workspace.score_key] if selected.after else '' }}">{{ display_score(selected.after[workspace.score_key] if selected.after else none) }}</dd></div>
+    <div class="score-delta"><dt>커뮤니티 영향도 {{ workspace.delta_symbol }}</dt><dd title="{{ selected.change[workspace.delta_key] if selected.change else '' }}">{{ display_score(selected.change[workspace.delta_key] if selected.change else none) }}</dd></div>
+  </dl>
+  {% if selected_card.impact %}<p class="data-note community-impact-context" data-impact-direction="{{ selected_card.impact.direction }}">{{ selected_card.impact.message }}</p>{% endif %}
+  <div class="selected-content">
+    <div class="selected-overview">
+      <figure class="sample-graph">
+        <div class="sample-graph-plot"><svg id="sample-community-graph" role="group" tabindex="-1" aria-label="Sample {{ result.sample_row_index }}의 C{{ selected.community_id }} 관측 API 공출현 그래프" data-representatives='{{ selected.representative_apis|map(attribute="feature_index")|list|tojson }}'></svg>
+          <div id="graph-api-tooltip" class="graph-api-tooltip" role="group" hidden><strong id="graph-tooltip-name"></strong><span id="graph-tooltip-meta"></span><a id="graph-tooltip-detail" class="graph-tooltip-link" href="{{ workspace_url('evidence') }}" aria-label="API 상세" title="API 상세"><span class="arrow-icon" aria-hidden="true"></span></a></div>
+        </div>
+        <figcaption class="graph-footer"><span>{{ graph.nodes|length }}개 API · 공출현 간선 {{ graph.edges|length }}개{% if not graph.edges %} · 고립 노드{% endif %}</span>
+        <p id="graph-node-label" class="source-meta" aria-live="polite"></p></figcaption>
+      </figure>
+      <details class="function-composition"><summary>기능 구성{% if selected_card.meaning is defined %} {{ selected_card.meaning.function_groups|length }}종{% endif %} 보기</summary>
+        {% if selected_card.meaning is defined %}{% set meaning=selected_card.meaning %}
+        <ul>{% for function in meaning.function_groups %}<li data-function-api-indices='{{ function.api_indices|tojson }}'><span>{{ function.label }}</span><b>{{ function.count }}</b></li>{% endfor %}</ul>
+        {% if meaning.unmapped_count %}<p class="source-meta">추가 분류 대상 {{ meaning.unmapped_count }}개 API는 상세 목록에 남겼습니다.</p>{% endif %}
+        {% else %}<p>{{ selected_card.summary }}</p>{% endif %}
+        <a class="text-link" href="{{ workspace_url('evidence') }}">API별 기능·공식 문서 <span class="arrow-icon" aria-hidden="true"></span></a>
+      </details>
+    </div>
+    {% if selected_card.meaning is defined %}{% include 'security_meaning.html' %}{% else %}
+    <section><h3>추천 점검</h3><p class="data-note">해석 자료를 사용할 수 없어 기존 점검을 표시합니다.</p><ul class="check-catalog">{% for check in selected_card.checks[:3] %}<li><article><h4>{{ check.title }}</h4><p>{{ check.brief }}</p>{% for source in check.get('sources', []) %}<a class="evidence-source" href="{{ official_document_url(source.url) }}">{{ source.title }}</a>{% endfor %}</article></li>{% endfor %}</ul></section>
+    {% endif %}
+  </div>
+  {% if not config.PUBLIC_DEPLOYMENT %}<nav class="result-secondary-actions" aria-label="선택 커뮤니티의 추가 정보">{% if research_tools_enabled %}<a class="text-link" href="{{ workspace_url('provenance') }}">분석 근거 상세</a>{% endif %}<a class="text-link" href="{{ workspace_url('verification') }}">추가 검증</a></nav>{% endif %}
+</section>
+<script type="application/json" id="sample-graph-data">{{ graph|tojson }}</script>

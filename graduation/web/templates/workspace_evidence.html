@@ -1,0 +1,24 @@
+{% from 'android_contract.html' import android_contract with context %}
+<section class="evidence-workspace">
+<p><a class="text-link" href="{{ workspace_url('checks') if check and check_scope == 'app' else workspace_url('supplement') if function else workspace_url() }}">← {{ '전체 앱 점검' if check and check_scope == 'app' else '기능 집합 분석' if function else '커뮤니티 분석' }}으로 돌아가기</a></p>
+{% if check %}
+<article id="official-{{ check.test_id }}">
+<p class="source-meta">{{ '선택 커뮤니티 C' ~ selected.community_id if check_scope == 'community' else '전체 앱의 관측 API' }} · 앱 점검 미수행</p>
+<h2>{{ check.title }}</h2>
+{% if check.matches|selectattr('level', 'equalto', 'exact_signature')|list|length != check.matches|length %}<p class="data-note">{{ check.match_label }}에 기반한 점검 후보입니다. 오버로드와 실제 사용 조건을 확인해야 합니다.</p>{% endif %}
+<p><a class="evidence-source" href="{{ official_document_url(check.official_test.provenance.url) }}" target="_blank" rel="noopener noreferrer">OWASP {{ check.test_id }} · 공식 점검 절차</a></p>
+<h3>확인할 앱 자료</h3><ul class="check-items">{% for text in check.required_app_evidence %}<li>{{ text }}</li>{% endfor %}</ul>
+{% if check.related_records %}<h3>관련 공식 근거</h3><ul class="check-items">{% for id, record in check.related_records.items() %}<li>{% if record %}<a class="evidence-source" href="{{ ('https://cwe.mitre.org/data/definitions/' ~ id[4:] ~ '.html') if id.startswith('CWE-') else official_document_url(record.get('url') or record.provenance.url) }}" target="_blank" rel="noopener noreferrer">{{ id }} · {{ record.title }}</a>{% else %}{{ id }} · 정의 본문 미수집{% endif %}</li>{% endfor %}</ul>{% endif %}
+<details class="technical-details"><summary>관련 관측 API</summary>{% for match in check.matches %}<p>{{ match.display_name }}</p><code class="api-signature">{{ match.signature }}</code>{% endfor %}</details>
+</article>
+{% elif function %}
+<article id="function-{{ function.group_id }}"><h2>{{ function.label }}</h2><p class="evidence-prose">{{ function.summary }}</p><div class="source-links">{% for source in function.sources %}{{ source_link(source) }}{% endfor %}</div>
+{% if function.kind == 'location' %}<h3>권한과 사용 조건</h3>{% for permission in function.view.permissions %}<p class="evidence-prose">{{ permission.statement }}</p>{% endfor %}{% endif %}
+<h3>관련 보안 점검</h3><ul class="check-catalog">{% for item in function.checks %}<li id="{{ function.group_id }}-check-{{ item.id }}"><div><h4>{{ item.title }}</h4><p>{{ item.question }}</p><p class="data-note">확인 자료: {{ item.required_artifacts|join(' · ') }}</p><div class="source-links">{% for source in item.get('sources', []) %}{{ source_link(source) }}{% endfor %}</div></div></li>{% endfor %}</ul>
+{% if function.kind == 'location' %}<details class="technical-details"><summary>공식 근거와 적용 조건</summary>{% for link in function.view.connections %}<article class="evidence-connection" id="{{ function.group_id }}-source-{{ link.source_id }}"><h4>{{ link.source.title }}</h4>{{ source_link(link.source) }}<dl class="definition-list"><dt>문서의 사실</dt><dd>{{ link.documented_fact }}</dd><dt>연결 이유</dt><dd>{{ link.connection_reason }}</dd><dt>필요한 조건</dt><dd>{{ link.required_conditions }}</dd></dl></article>{% endfor %}</details>
+<h3>관측 API</h3>{% for api in function.view.apis if api.observed %}<article class="api-difference"><h4>{{ api.name }}</h4><p>{{ api.operation }}</p>{{ source_link(api.source) }}<details class="technical-details"><summary>서명과 사용 조건</summary><code class="api-signature">{{ api.signature }}</code>{% if api.added and api.added|int > 1 %}<p>API {{ api.added }}부터 제공</p>{% endif %}{% if api.deprecated %}<p>API {{ api.deprecated }}부터 사용 중단 권고</p>{% endif %}</details></article>{% endfor %}
+{% else %}{% for id in function.check_candidates %}<p><a class="evidence-source" href="{{ workspace_url('evidence', check=id) }}">{{ id }} · 공식 점검</a></p>{% endfor %}{% for method in function.method_contracts %}{{ android_contract(method) }}{% endfor %}{% endif %}
+</article>
+{% elif selected %}{% include 'community_api_rows.html' %}
+{% else %}<p class="data-note">관측된 커뮤니티가 없습니다.</p>{% endif %}
+</section>

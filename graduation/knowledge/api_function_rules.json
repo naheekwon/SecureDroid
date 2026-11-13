@@ -1,0 +1,748 @@
+{
+  "schema_version": 1,
+  "version": "api-functions-2026-11-02-v2",
+  "origin": "project_summary_of_official_document",
+  "families": {
+    "ui": {
+      "id": "ui",
+      "label": "화면 표시·입력",
+      "summary": "화면의 포커스, 키 입력, 표시 상태와 레이아웃을 다룹니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "activity": {
+      "id": "activity",
+      "label": "화면·앱 수명주기",
+      "summary": "Activity와 Fragment의 화면 상태 및 수명주기를 관리합니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "context": {
+      "id": "context",
+      "label": "앱 실행 환경",
+      "summary": "앱의 실행 환경, 시스템 서비스와 리소스에 접근합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "ipc": {
+      "id": "ipc",
+      "label": "Intent 전달·화면 실행",
+      "summary": "Intent로 이벤트를 전달하거나 지정된 동작을 처리할 화면을 실행합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "sticky_remove": {
+      "id": "sticky_remove",
+      "label": "sticky 이벤트 정리",
+      "summary": "캐시된 sticky 브로드캐스트를 제거합니다. 새 이벤트를 전송하는 동작과 구분합니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "wallpaper": {
+      "id": "wallpaper",
+      "label": "배경화면 설정",
+      "summary": "시스템 배경화면을 설정하거나 초기화합니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "web": {
+      "id": "web",
+      "label": "웹 콘텐츠 표시",
+      "summary": "WebView의 페이지 로딩과 웹 콘텐츠 표시를 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "web_navigation": {
+      "id": "web_navigation",
+      "label": "웹 주소 로딩",
+      "summary": "WebView에 URL을 전달하거나 웹 탐색·리소스 요청을 처리합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "web_hit": {
+      "id": "web_hit",
+      "label": "웹 터치 대상 조회",
+      "summary": "웹 화면의 터치 대상 유형과 추가 정보를 조회합니다. 이 조회 자체는 URL을 로드하지 않습니다.",
+      "security_mapping": "not_mapped"
+    },
+    "web_callback": {
+      "id": "web_callback",
+      "label": "웹 탐색 콜백",
+      "summary": "WebView의 탐색·리소스 요청·상태 콜백을 처리합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "web_settings": {
+      "id": "web_settings",
+      "label": "웹 환경 설정",
+      "summary": "WebView 설정 객체와 브라우징 관련 저장 데이터를 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "web_capture": {
+      "id": "web_capture",
+      "label": "웹 화면 캡처",
+      "summary": "현재 WebView 문서의 표시 내용을 그림으로 얻습니다.",
+      "security_mapping": "not_mapped"
+    },
+    "http_auth": {
+      "id": "http_auth",
+      "label": "웹 HTTP 인증",
+      "summary": "HTTP 인증 요청의 호스트·realm과 인증 처리 분기를 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "package": {
+      "id": "package",
+      "label": "앱 컴포넌트 설정",
+      "summary": "설치된 앱과 컴포넌트의 정보 또는 활성화 상태를 관리합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "location": {
+      "id": "location",
+      "label": "위치 조회·갱신",
+      "summary": "장치 위치의 조회, 위치 제공자와 갱신 등록을 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "audio": {
+      "id": "audio",
+      "label": "오디오 입력·녹음",
+      "summary": "음성 입력 설정과 녹음 상태를 다룹니다. 설정 호출만으로 녹음 시작을 의미하지 않습니다.",
+      "security_mapping": "not_mapped"
+    },
+    "playback": {
+      "id": "playback",
+      "label": "음원 재생·오디오 관리",
+      "summary": "음원 재생과 오디오 장치·설정을 관리합니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "resource": {
+      "id": "resource",
+      "label": "전원·무선 자원",
+      "summary": "전원 또는 무선 자원의 유지·해제와 상태를 관리합니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "wifi": {
+      "id": "wifi",
+      "label": "무선 네트워크 관리",
+      "summary": "Wi-Fi 연결과 장치의 무선 네트워크 정보를 관리합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "udp": {
+      "id": "udp",
+      "label": "UDP 소켓 처리",
+      "summary": "데이터그램 소켓의 생성, 송수신과 상태를 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "tcp": {
+      "id": "tcp",
+      "label": "소켓 연결·설정",
+      "summary": "소켓 연결의 주소, 상태, 옵션과 데이터 교환을 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "server": {
+      "id": "server",
+      "label": "서버 소켓 처리",
+      "summary": "수신 소켓의 바인딩, 접속 수락과 상태를 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "address": {
+      "id": "address",
+      "label": "네트워크 주소·상태",
+      "summary": "네트워크 주소, 인터페이스와 연결 상태를 조회·관리합니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "http": {
+      "id": "http",
+      "label": "URL·HTTP 통신",
+      "summary": "URL 리소스와 HTTP 연결·응답을 처리합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "mime": {
+      "id": "mime",
+      "label": "파일명·콘텐츠 형식",
+      "summary": "파일명으로 MIME 유형을 추정합니다. 네트워크 요청을 보내는 API는 아닙니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "network_state": {
+      "id": "network_state",
+      "label": "소켓 주소·대기 설정",
+      "summary": "소켓 주소를 조회하거나 블로킹 호출의 대기 시간을 설정합니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "object": {
+      "id": "object",
+      "label": "객체 상태·동기화",
+      "summary": "객체의 타입·동등성·문자열 표현과 기본 동기화 연산을 다룹니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "exception": {
+      "id": "exception",
+      "label": "예외 정보 처리",
+      "summary": "예외 객체의 메시지·원인·스택 정보를 다룹니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "text": {
+      "id": "text",
+      "label": "문자열 처리",
+      "summary": "문자열을 생성·변환하거나 문자 데이터를 이어 붙입니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "scheduling": {
+      "id": "scheduling",
+      "label": "작업 예약",
+      "summary": "Runnable·Timer 작업을 큐에 넣거나 지연 실행을 예약합니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "xml": {
+      "id": "xml",
+      "label": "XML 문서 조회",
+      "summary": "이미 구성된 DOM 문서에서 요소와 속성을 조회·조작합니다. 파서의 외부 엔티티 설정을 뜻하지 않습니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "accounts": {
+      "id": "accounts",
+      "label": "계정 관리",
+      "summary": "기기 계정, 인증 토큰과 인증자 연동을 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "providers": {
+      "id": "providers",
+      "label": "콘텐츠·연락처 접근",
+      "summary": "콘텐츠 제공자와 연락처 데이터의 조회·갱신을 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "bluetooth": {
+      "id": "bluetooth",
+      "label": "블루투스 연결",
+      "summary": "블루투스 장치 검색·연결과 장치 상태를 관리합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "phone": {
+      "id": "phone",
+      "label": "전화·메시지",
+      "summary": "전화 장치 정보와 메시지·전화번호 처리를 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "crypto": {
+      "id": "crypto",
+      "label": "암호 연산·키 재료",
+      "summary": "암호 연산 또는 키 바이트의 표현을 다룹니다. 클래스 존재만으로 실제 알고리즘 사용을 확정하지 않습니다.",
+      "security_mapping": "not_mapped"
+    },
+    "filesystem": {
+      "id": "filesystem",
+      "label": "파일·스트림 입출력",
+      "summary": "파일과 스트림의 바이트 읽기·쓰기를 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "system": {
+      "id": "system",
+      "label": "시스템 설정·프로세스",
+      "summary": "시스템 설정, 프로세스 또는 실행 환경과 상호작용합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "intent": {
+      "id": "intent",
+      "label": "Intent 구성",
+      "summary": "컴포넌트 간에 전달할 동작·데이터를 Intent 객체로 구성합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "service": {
+      "id": "service",
+      "label": "백그라운드 서비스",
+      "summary": "서비스 수명주기와 작업 실행을 관리합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "widgets": {
+      "id": "widgets",
+      "label": "알림·위젯·알람",
+      "summary": "앱 알림, 위젯과 예약 알람을 관리합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "camera": {
+      "id": "camera",
+      "label": "카메라 접근",
+      "summary": "카메라 장치와 촬영 동작을 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "speech": {
+      "id": "speech",
+      "label": "음성 인식",
+      "summary": "음성 인식 서비스와 입력 처리를 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "keyguard": {
+      "id": "keyguard",
+      "label": "잠금 화면 관리",
+      "summary": "키가드의 잠금 상태와 제어를 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "backup": {
+      "id": "backup",
+      "label": "백업 요청",
+      "summary": "앱 데이터의 백업·복원 서비스와 상호작용합니다.",
+      "security_mapping": "not_mapped"
+    },
+    "vibration": {
+      "id": "vibration",
+      "label": "진동 제어",
+      "summary": "기기의 진동 동작을 제어합니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "dex": {
+      "id": "dex",
+      "label": "코드 로딩",
+      "summary": "DEX 파일의 클래스를 로딩하는 기능을 다룹니다.",
+      "security_mapping": "not_mapped"
+    },
+    "permission": {
+      "id": "permission",
+      "label": "소켓 접근 권한 모델",
+      "summary": "호스트·포트·행위의 소켓 권한 객체를 다룹니다. Android Manifest의 권한 승인과는 구분됩니다.",
+      "security_mapping": "no_specific_recommendation"
+    },
+    "location_cached": {
+      "id": "location_cached",
+      "label": "캐시된 위치 조회",
+      "summary": "제공자가 이전에 얻어 캐시한 위치를 조회합니다. 새 위치 갱신을 시작하는 동작은 아닙니다.",
+      "security_mapping": "not_mapped"
+    },
+    "location_updates": {
+      "id": "location_updates",
+      "label": "위치 갱신 등록",
+      "summary": "위치 변경을 전달받을 조건과 수신 콜백을 등록합니다.",
+      "security_mapping": "not_mapped"
+    }
+  },
+  "owners": {
+    "android.view.View": "ui",
+    "android.view.ViewGroup": "ui",
+    "android.widget.AbsoluteLayout": "ui",
+    "android.widget.QuickContactBadge": "ui",
+    "android.app.Activity": "activity",
+    "android.app.ActivityGroup": "activity",
+    "android.app.ListActivity": "activity",
+    "android.app.Fragment": "activity",
+    "android.webkit.WebViewFragment": "activity",
+    "android.app.Application": "activity",
+    "android.content.Context": "context",
+    "android.content.ContextWrapper": "context",
+    "android.content.MutableContextWrapper": "context",
+    "android.app.WallpaperManager": "wallpaper",
+    "android.webkit.WebView": "web",
+    "android.webkit.WebView.HitTestResult": "web_hit",
+    "android.webkit.WebViewClient": "web_callback",
+    "android.webkit.WebChromeClient": "web_callback",
+    "android.webkit.WebView.FindListener": "web_callback",
+    "android.webkit.WebView.PictureListener": "web_callback",
+    "android.webkit.WebView.VisualStateCallback": "web_callback",
+    "android.webkit.WebSettings": "web_settings",
+    "android.webkit.WebViewDatabase": "web_settings",
+    "android.webkit.WebView.WebViewTransport": "web_settings",
+    "android.content.pm.PackageManager": "package",
+    "android.location.LocationManager": "location",
+    "android.media.AudioRecord": "audio",
+    "android.media.AudioRecord.Builder": "audio",
+    "android.media.AudioRecord.OnRecordPositionUpdateListener": "audio",
+    "android.media.AudioRecord.OnRoutingChangedListener": "audio",
+    "android.media.AudioRecordingConfiguration": "audio",
+    "android.media.MediaRecorder": "audio",
+    "android.media.AudioManager": "playback",
+    "android.media.AsyncPlayer": "playback",
+    "android.media.MediaPlayer": "playback",
+    "android.media.RingtoneManager": "playback",
+    "android.net.wifi.WifiManager.WifiLock": "resource",
+    "android.net.wifi.WifiManager.MulticastLock": "resource",
+    "android.os.PowerManager": "resource",
+    "android.os.PowerManager.WakeLock": "resource",
+    "android.net.wifi.WifiManager": "wifi",
+    "java.net.DatagramSocket": "udp",
+    "java.net.MulticastSocket": "udp",
+    "java.net.DatagramSocketImpl": "udp",
+    "java.net.DatagramSocketImplFactory": "udp",
+    "java.net.Socket": "tcp",
+    "java.net.SocketImpl": "tcp",
+    "java.net.SocketImplFactory": "tcp",
+    "javax.net.ssl.SSLSocket": "tcp",
+    "java.net.ServerSocket": "server",
+    "java.net.NetworkInterface": "address",
+    "java.net.SocketAddress": "address",
+    "java.net.SocketOption": "address",
+    "java.net.SocketOptions": "address",
+    "android.net.NetworkInfo": "address",
+    "android.net.ConnectivityManager": "address",
+    "java.net.URL": "http",
+    "java.net.URLConnection": "http",
+    "java.net.HttpURLConnection": "http",
+    "javax.net.ssl.HttpsURLConnection": "http",
+    "java.lang.Object": "object",
+    "java.lang.Throwable": "exception",
+    "java.lang.Exception": "exception",
+    "java.lang.RuntimeException": "exception",
+    "java.io.IOException": "exception",
+    "java.io.InterruptedIOException": "exception",
+    "java.net.SocketException": "exception",
+    "java.net.SocketTimeoutException": "exception",
+    "java.lang.String": "text",
+    "java.lang.StringBuffer": "text",
+    "java.lang.StringBuilder": "text",
+    "java.lang.AbstractStringBuilder": "text",
+    "android.os.Handler": "scheduling",
+    "java.util.Timer": "scheduling",
+    "java.util.TimerTask": "scheduling",
+    "org.w3c.dom.Document": "xml",
+    "org.w3c.dom.Element": "xml",
+    "org.w3c.dom.Node": "xml",
+    "android.accounts.AccountManager": "accounts",
+    "android.accounts.AbstractAccountAuthenticator": "accounts",
+    "android.content.ContentResolver": "providers",
+    "android.provider.Contacts.People": "providers",
+    "android.provider.Contacts.Settings": "providers",
+    "android.provider.ContactsContract.Contacts": "providers",
+    "android.provider.ContactsContract.RawContacts": "providers",
+    "android.provider.Telephony.Threads": "providers",
+    "android.provider.UserDictionary.Words": "providers",
+    "android.bluetooth.BluetoothAdapter": "bluetooth",
+    "android.bluetooth.BluetoothDevice": "bluetooth",
+    "android.bluetooth.BluetoothHeadset": "bluetooth",
+    "android.bluetooth.BluetoothSocket": "bluetooth",
+    "android.telephony.TelephonyManager": "phone",
+    "android.telephony.SmsManager": "phone",
+    "android.telephony.gsm.SmsManager": "phone",
+    "android.telephony.PhoneNumberUtils": "phone",
+    "javax.crypto.Cipher": "crypto",
+    "javax.crypto.spec.DESKeySpec": "crypto",
+    "javax.crypto.spec.DESedeKeySpec": "crypto",
+    "java.io.File": "filesystem",
+    "java.io.InputStream": "filesystem",
+    "java.io.OutputStream": "filesystem",
+    "java.io.FileOutputStream": "filesystem",
+    "java.io.DataOutputStream": "filesystem",
+    "java.util.zip.ZipInputStream": "filesystem",
+    "java.util.zip.InflaterInputStream": "filesystem",
+    "java.io.FilterInputStream": "filesystem",
+    "java.io.FilterOutputStream": "filesystem",
+    "android.provider.Settings.System": "system",
+    "android.provider.Settings.Secure": "system",
+    "android.os.Process": "system",
+    "android.os.RecoverySystem": "system",
+    "java.lang.System": "system",
+    "java.lang.Runtime": "system",
+    "android.app.ActivityManager": "system",
+    "android.content.Intent": "intent",
+    "android.app.Service": "service",
+    "android.app.Instrumentation": "service",
+    "android.app.NotificationManager": "widgets",
+    "android.appwidget.AppWidgetManager": "widgets",
+    "android.app.AlarmManager": "widgets",
+    "android.hardware.Camera": "camera",
+    "android.speech.SpeechRecognizer": "speech",
+    "android.app.KeyguardManager": "keyguard",
+    "android.app.KeyguardManager.KeyguardLock": "keyguard",
+    "android.app.backup.BackupManager": "backup",
+    "android.os.Vibrator": "vibration",
+    "dalvik.system.DexClassLoader": "dex",
+    "java.lang.ClassLoader": "dex",
+    "java.net.SocketPermission": "permission",
+    "java.security.Permission": "permission"
+  },
+  "selectors": [
+    {
+      "function_id": "location_updates",
+      "owners": [
+        "android.location.LocationManager"
+      ],
+      "methods": [
+        "requestLocationUpdates"
+      ],
+      "facts": {}
+    },
+    {
+      "function_id": "location_cached",
+      "owners": [
+        "android.location.LocationManager"
+      ],
+      "methods": [
+        "getLastKnownLocation"
+      ],
+      "facts": {}
+    },
+    {
+      "function_id": "web_hit",
+      "owners": [
+        "android.webkit.WebView"
+      ],
+      "methods": [
+        "getHitTestResult"
+      ],
+      "facts": {}
+    },
+    {
+      "function_id": "ui",
+      "owners": [
+        "android.webkit.WebView"
+      ],
+      "methods": [
+        "setVerticalScrollbarOverlay",
+        "willNotDraw"
+      ],
+      "facts": {
+        "setVerticalScrollbarOverlay": "설명상 세로 스크롤바 오버레이를 설정하는 메서드이며, 현재 Android 문서에서는 효과가 없고 폐기 예정으로 표시합니다.",
+        "willNotDraw": "해당 뷰가 자체 내용을 그리지 않는 상태로 설정됐는지 반환합니다."
+      }
+    },
+    {
+      "function_id": "ipc",
+      "owners": [
+        "android.content.Context",
+        "android.content.ContextWrapper",
+        "android.app.Activity"
+      ],
+      "methods": [
+        "sendBroadcast",
+        "sendBroadcastAsUser",
+        "sendOrderedBroadcast",
+        "sendStickyBroadcast",
+        "sendStickyBroadcastAsUser",
+        "startActivity",
+        "startActivities",
+        "startActivityForResult",
+        "startActivityFromChild",
+        "startActivityFromFragment",
+        "startActivityIfNeeded"
+      ],
+      "facts": {
+        "sendBroadcast": "Intent 브로드캐스트를 전송합니다. 수신 권한 인자가 있는 오버로드는 수신자를 해당 권한 보유 앱으로 제한할 수 있습니다.",
+        "sendBroadcastAsUser": "지정된 사용자 범위로 브로드캐스트를 보냅니다. 오버로드별 수신 권한과 사용자 간 동작 조건을 확인해야 합니다.",
+        "sendOrderedBroadcast": "수신 순서를 갖는 브로드캐스트를 보냅니다. 수신 권한 인자를 지정할 수 있습니다.",
+        "sendStickyBroadcast": "전달 뒤에도 캐시되는 sticky 브로드캐스트를 보냅니다. Android는 이 방식을 API 21부터 폐기 예정으로 표시합니다.",
+        "sendStickyBroadcastAsUser": "지정 사용자에게 캐시되는 sticky 브로드캐스트를 보냅니다. Android는 이 방식을 API 21부터 폐기 예정으로 표시합니다.",
+        "startActivity": "Intent가 지정하는 Activity를 실행합니다. Bundle 인자는 실행 옵션입니다.",
+        "startActivityFromChild": "자식 Activity를 대신하여 다른 Activity를 실행합니다. 요청 코드와 선택적 실행 옵션을 전달합니다.",
+        "startActivityFromFragment": "Fragment를 대신하여 다른 Activity를 실행합니다. 요청 코드와 선택적 실행 옵션을 전달합니다.",
+        "startActivityIfNeeded": "현재 처리할 수 없는 경우에 Activity를 시작하며, 새 Activity가 시작됐는지를 반환합니다."
+      }
+    },
+    {
+      "function_id": "sticky_remove",
+      "owners": [
+        "android.content.Context",
+        "android.content.ContextWrapper",
+        "android.app.Activity"
+      ],
+      "methods": [
+        "removeStickyBroadcast",
+        "removeStickyBroadcastAsUser"
+      ],
+      "facts": {
+        "removeStickyBroadcast": "이전에 전송해 캐시된 sticky Intent를 제거합니다. 새 브로드캐스트를 전송하지 않습니다.",
+        "removeStickyBroadcastAsUser": "지정 사용자에 대해 캐시된 sticky Intent를 제거합니다. 새 브로드캐스트를 전송하지 않습니다."
+      }
+    },
+    {
+      "function_id": "wallpaper",
+      "owners": [
+        "android.content.Context",
+        "android.content.ContextWrapper",
+        "android.app.Activity"
+      ],
+      "methods": [
+        "setWallpaper",
+        "clearWallpaper"
+      ],
+      "facts": {
+        "clearWallpaper": "시스템 배경화면을 기본값으로 되돌립니다.",
+        "setWallpaper": "Bitmap 또는 InputStream으로 시스템 배경화면을 설정합니다."
+      }
+    },
+    {
+      "function_id": "scheduling",
+      "owners": [
+        "android.view.View",
+        "android.os.Handler"
+      ],
+      "methods": [
+        "postDelayed",
+        "post",
+        "postAtTime",
+        "removeCallbacks"
+      ],
+      "facts": {
+        "postDelayed": "Runnable을 메시지 큐에 추가해 지정한 지연 뒤 실행하도록 예약합니다."
+      }
+    },
+    {
+      "function_id": "web_capture",
+      "owners": [
+        "android.webkit.WebView"
+      ],
+      "methods": [
+        "capturePicture"
+      ],
+      "facts": {
+        "capturePicture": "현재 WebView에 표시된 전체 문서의 정적인 Picture 복사본을 얻습니다. API 19에서 폐기 예정으로 표시되었습니다."
+      }
+    },
+    {
+      "function_id": "web_navigation",
+      "owners": [
+        "android.webkit.WebView",
+        "android.webkit.WebViewClient"
+      ],
+      "methods": [
+        "loadUrl",
+        "loadData",
+        "loadDataWithBaseURL",
+        "postUrl",
+        "shouldOverrideUrlLoading",
+        "shouldInterceptRequest"
+      ],
+      "facts": {
+        "loadUrl": "지정 URL을 로드합니다. Map 인자가 있는 오버로드는 추가 HTTP 헤더를 전달합니다."
+      }
+    },
+    {
+      "function_id": "http_auth",
+      "owners": [
+        "android.webkit.WebViewClient"
+      ],
+      "methods": [
+        "onReceivedHttpAuthRequest"
+      ],
+      "facts": {
+        "onReceivedHttpAuthRequest": "WebView의 HTTP 인증 요청을 전달하는 콜백입니다. 기본 동작은 취소이며 앱이 재정의한 처리 분기를 확인해야 합니다."
+      }
+    },
+    {
+      "function_id": "mime",
+      "owners": [
+        "java.net.URLConnection",
+        "java.net.HttpURLConnection"
+      ],
+      "methods": [
+        "guessContentTypeFromName"
+      ],
+      "facts": {
+        "guessContentTypeFromName": "파일명을 기준으로 MIME 유형을 추정합니다. 해당 파일을 읽거나 HTTP 요청을 보내지 않습니다."
+      }
+    },
+    {
+      "function_id": "network_state",
+      "owners": [
+        "java.net.Socket",
+        "java.net.DatagramSocket",
+        "java.net.ServerSocket"
+      ],
+      "methods": [
+        "getInetAddress",
+        "getLocalAddress",
+        "getLocalPort",
+        "setSoTimeout"
+      ],
+      "facts": {
+        "getInetAddress": "소켓이 연결된 원격 주소를 반환합니다.",
+        "getLocalAddress": "소켓이 바인딩된 로컬 주소를 반환합니다.",
+        "getLocalPort": "소켓이 바인딩된 로컬 포트를 반환합니다.",
+        "setSoTimeout": "블로킹 수신·읽기 또는 접속 수락에 적용할 대기 제한 시간을 설정합니다. 0은 무한 대기를 뜻합니다."
+      }
+    },
+    {
+      "function_id": "audio",
+      "owners": [
+        "android.media.MediaRecorder"
+      ],
+      "methods": [
+        "setAudioSource"
+      ],
+      "facts": {
+        "setAudioSource": "녹음에 사용할 오디오 소스를 설정합니다. prepare()/start() 이전 설정 단계이며, 이 호출 자체로 녹음이 시작되지는 않습니다."
+      }
+    },
+    {
+      "function_id": "resource",
+      "owners": [
+        "android.net.wifi.WifiManager.WifiLock"
+      ],
+      "methods": [
+        "acquire",
+        "release"
+      ],
+      "facts": {
+        "acquire": "Wi-Fi 잠금을 획득해 무선 기능이 필요한 작업 동안 유지하도록 요청합니다.",
+        "release": "획득한 Wi-Fi 잠금을 해제합니다."
+      }
+    },
+    {
+      "function_id": "ui",
+      "owners": [
+        "android.view.View",
+        "android.view.ViewGroup",
+        "android.webkit.WebView"
+      ],
+      "methods": [
+        "clearFocus",
+        "dispatchKeyEvent",
+        "dispatchKeyEventPreIme",
+        "onCreateInputConnection",
+        "onWindowFocusChanged",
+        "requestFocus",
+        "setContentDescription",
+        "setFocusable",
+        "setPadding"
+      ],
+      "facts": {
+        "clearFocus": "뷰의 현재 포커스를 해제합니다.",
+        "dispatchKeyEvent": "키 이벤트를 뷰의 처리 경로로 전달합니다.",
+        "dispatchKeyEventPreIme": "입력기 처리 전에 키 이벤트를 전달합니다.",
+        "onCreateInputConnection": "입력기와 뷰 사이의 InputConnection을 생성·제공하는 콜백입니다.",
+        "onWindowFocusChanged": "윈도우의 포커스 변경을 전달하는 콜백입니다.",
+        "requestFocus": "주어진 방향에 따라 뷰가 포커스를 얻도록 요청합니다.",
+        "setContentDescription": "접근성 서비스가 읽을 뷰의 설명을 설정합니다.",
+        "setFocusable": "뷰가 포커스를 받을 수 있는지를 설정합니다.",
+        "setPadding": "뷰 내부의 왼쪽·위·오른쪽·아래 여백을 설정합니다."
+      }
+    },
+    {
+      "function_id": "text",
+      "owners": [
+        "java.lang.StringBuilder",
+        "java.lang.AbstractStringBuilder"
+      ],
+      "methods": [
+        "appendCodePoint"
+      ],
+      "facts": {
+        "appendCodePoint": "유니코드 코드 포인트를 문자 형태로 문자열 빌더에 추가합니다."
+      }
+    },
+    {
+      "function_id": "http",
+      "owners": [
+        "java.net.URL"
+      ],
+      "methods": [
+        "getContent"
+      ],
+      "facts": {
+        "getContent": "URL에 연결하여 콘텐츠 핸들러가 표현한 리소스 객체를 가져옵니다."
+      }
+    },
+    {
+      "function_id": "scheduling",
+      "owners": [
+        "java.util.Timer"
+      ],
+      "methods": [
+        "schedule"
+      ],
+      "facts": {
+        "schedule": "TimerTask를 지정된 시각 또는 지연 조건에 따라 실행하도록 예약합니다."
+      }
+    },
+    {
+      "function_id": "xml",
+      "owners": [
+        "org.w3c.dom.Document",
+        "org.w3c.dom.Element"
+      ],
+      "methods": [
+        "getElementsByTagNameNS",
+        "getAttribute"
+      ],
+      "facts": {
+        "getElementsByTagNameNS": "네임스페이스와 로컬 이름에 맞는 DOM 요소 목록을 조회합니다.",
+        "getAttribute": "DOM 요소에서 지정한 이름의 속성 값을 조회합니다."
+      }
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# The service verifies byte-level hashes of code and evidence assets.
+# Preserve original bytes, including collected text, on every checkout.
+* -text

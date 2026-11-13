@@ -1,0 +1,31 @@
+{% extends "sensitivity_base.html" %}
+{% block workspace_navigation %}{% endblock %}
+{% block body_class %}{{ super() }} result-page{% endblock %}
+{% block head %}{{ super() }}<link rel="stylesheet" href="{{ asset_url('result.css') }}">{% endblock %}
+{% macro source_link(source) %}<a class="evidence-source" href="{{ official_document_url(source.url) }}" target="_blank" rel="noopener noreferrer">{{ source.identifier or source.title }}</a>{% endmacro %}
+{% block workspace %}
+{% set explanation = result.analysis_explanation %}
+{# Only an explicitly supplied input APK identity may use the APK label.
+   CSV names, row numbers and separately uploaded evidence are not APK identities. #}
+{% set apk_identity = result.get('apk_filename') or result.get('apk_identifier') %}
+{% set sample_name = 'APK ' ~ apk_identity if apk_identity else 'Sample %05d'|format(result.sample_row_index) %}
+<header class="workspace-title result-title">
+  <p class="result-identity">
+    <span class="result-sample-name" title="{{ sample_name }}">{{ sample_name }}</span>
+    <span>관측 API {{ explanation.coverage.active_feature_count }} / {{ '{:,}'.format(explanation.coverage.schema_feature_count) }}</span>
+    <span>커뮤니티 {% if result.get('community_analysis') %}{{ workspace.groups|length }}개{% else %}미계산{% endif %}</span>
+  </p>
+  <h1>{% if tab == 'evidence' %}{{ '점검 상세' if check else '기능 상세' if function else 'API 상세' }}{% else %}Structure analysis<span class="wordmark-dot">.</span>{% endif %}</h1>
+</header>
+{% if result.before %}
+{% if tab not in ['communities', 'evidence'] %}<p><a class="text-link" href="{{ workspace_url() }}">← 커뮤니티 분석으로 돌아가기</a></p>{% endif %}
+{% if tab == 'communities' %}{% include "community_results.html" %}
+{% elif tab == 'checks' %}{% include "workspace_checks.html" %}
+{% elif tab == 'supplement' %}{% include "workspace_supplement.html" %}
+{% elif tab == 'calculation' %}{% include "workspace_calculation.html" %}
+{% elif tab == 'evidence' %}{% include "workspace_evidence.html" %}
+{% elif tab == 'provenance' %}{% include "result_provenance.html" %}
+{% elif tab == 'verification' %}{% include "result_verification.html" %}{% endif %}
+{% else %}<p class="analysis-alert">관측 API가 없는 입력입니다. 구조 편차 점수와 제외 효과를 계산하지 않습니다.</p>{% endif %}
+<script type="application/json" id="sensitivity-data">{{ chart_data|tojson }}</script>
+{% endblock %}

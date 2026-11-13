@@ -1,0 +1,66 @@
+/* Authored introduction artwork, scoped to the homepage Methodology section. */
+.method-flow { position: relative; isolation: isolate; }
+.method-flow .method-step { min-width: 0; }
+.method-flow .method-visual { position: relative; pointer-events: none; }
+.method-flow .method-globe { z-index: 1; }
+.method-flow .method-console { height: 400px; margin-top: 24px; margin-bottom: 28px; isolation: isolate; }
+.method-flow .method-panel { position: absolute; isolation: isolate; color: #dedede; }
+.method-flow .method-panel::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(ellipse at 0 0, rgb(255 255 255 / .05), transparent 65%), linear-gradient(155deg, #1c1c1c, #101010 45%, #060606); border: 1px solid #292929; border-top-color: #555; border-left-color: #454545; border-radius: 10px; box-shadow: inset 1px 1px 0 rgb(255 255 255 / .025); }
+.method-flow .method-panel-back { left: 0; right: 16px; top: 9%; height: 82%; padding: 0 18px; }
+.method-flow .method-panel-back::before { mask-image: linear-gradient(#000 0%, #000 70%, rgb(0 0 0 / .7) 88%, transparent 100%); }
+.method-flow .method-panel-heading { display: flex; align-items: center; gap: 10px; height: 48px; border-bottom: 1px solid #373737; font-size: 12px; font-weight: 400; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+.method-flow .method-panel-heading > span { letter-spacing: inherit; }
+.method-flow .method-heading-mark { width: 10px; height: 10px; flex: 0 0 10px; border: 1px solid #c6c6c6; border-radius: 50%; }
+.method-flow .method-comparison { display: block; width: 100%; height: 142px; margin-top: 18px; overflow: visible; }
+.method-flow .method-chart-axis { stroke: #626262; stroke-width: .7; }
+.method-flow .method-curve { stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.method-flow .method-curve-bright { stroke: #e4e4e4; stroke-width: 1.15; }
+.method-flow .method-curve-muted { stroke: #767676; stroke-width: 1; }
+.method-flow .method-observations circle { fill: #ededed; stroke: #313131; stroke-width: 1; }
+.method-flow .method-legend { display: grid; gap: 9px; margin: 13px 0 0 8px; color: #bcbcbc; font-size: 11px; }
+.method-flow .method-legend > span { display: flex; align-items: center; gap: 9px; }
+.method-flow .method-legend i { width: 20px; border-top: 1px solid #eee; }
+.method-flow .method-legend > span:last-child i { border-color: #777; }
+.method-flow .method-panel-front { right: 0; z-index: 2; padding: 15px 17px 12px; }
+.method-flow .method-panel-front::before { background: radial-gradient(ellipse at 0 0, rgb(255 255 255 / .055), transparent 65%), linear-gradient(155deg, #292929, #191919 45%, #101010); border-color: #333; border-top-color: #757575; border-left-color: #5c5c5c; border-radius: 9px; box-shadow: 9px 15px 28px rgb(0 0 0 / .65), 2px 3px 6px rgb(0 0 0 / .45), inset 1px 1px 0 rgb(255 255 255 / .04); }
+.method-flow .method-front-heading { font-size: 13px; line-height: 1.4; color: #ededed; }
+.method-flow .method-comparison-front { top: 74%; width: 57%; }
+.method-flow .method-bars { display: block; width: 100%; height: auto; max-height: 64px; margin-top: 18px; }
+/* Security retains the original quiet charcoal windows and two context rows. */
+.method-flow .method-security .method-panel::before { background: #101010; border-color: #3a3a3a; box-shadow: none; }
+.method-flow .method-security .method-panel-front::before { background: #141414; border-color: #444; }
+.method-flow .method-context-row { display: flex; align-items: center; gap: 14px; min-height: 76px; border-bottom: 1px solid #282828; color: #bcbcbc; font-size: 12px; line-height: 1.5; }
+.method-flow .method-context-row > svg { width: 24px; height: 24px; flex: 0 0 24px; stroke: #a5a5a5; stroke-width: .9; stroke-linecap: round; stroke-linejoin: round; }
+.method-flow .method-context-copy { min-width: 0; }
+.method-flow .method-context-copy i { display: block; width: 84px; height: 5px; margin-top: 8px; border-radius: 3px; background: #303030; }
+.method-flow .method-review-front { top: 35%; width: 60%; min-width: 190px; }
+.method-flow .method-review-front .method-front-heading { padding-bottom: 12px; font-weight: 500; }
+.method-flow .method-review-row { display: flex; align-items: center; gap: 15px; padding: 12px 0; border-top: 1px solid #383838; font-size: 13px; white-space: nowrap; }
+.method-flow .method-review-row > svg { width: 23px; height: 23px; flex: 0 0 23px; stroke: #ddd; stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; }
+.method-flow .method-light { position: absolute; display: block; width: 5px; height: 5px; border-radius: 50%; background: #eee; transform: translate(-50%, -50%); box-shadow: 0 0 6px rgb(255 255 255 / .35); z-index: 4; }
+.method-flow .method-light::before { content: ""; position: absolute; inset: -6px; border-radius: 50%; background: radial-gradient(circle, rgb(255 255 255 / .5), transparent 70%); opacity: calc(.45 + var(--flow-pulse, 0) * .5); transform: scale(calc(1 + var(--flow-pulse, 0) * .7)); }
+.method-flow .method-source { left: 58.37320574%; top: 30.3030303%; width: 6px; height: 6px; }
+.method-flow .method-port-in { left: 0; top: 43%; }
+.method-flow .method-port-out { right: 16px; top: 43%; transform: translate(50%, -50%); }
+.method-flow .method-links { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; z-index: 3; }
+.method-flow .method-wire { fill: none; stroke: #bcbcbc; stroke-opacity: .7; stroke-width: .8; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.method-flow .method-shot { display: none; pointer-events: none; }
+.method-flow .method-shot.is-active { display: inline; }
+.method-flow .method-shot-tail { fill: none; stroke: #fff; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+/* No script: the complete artwork remains visible, with local connector stubs on narrow screens. */
+@media (max-width: 1100px) and (min-width: 768px) {
+  .method-flow .method-panel-back { padding-inline: 10px; right: 10px; }
+  .method-flow .method-panel-heading { gap: 7px; font-size: 10px; letter-spacing: .025em; }
+  .method-flow .method-heading-mark { width: 8px; height: 8px; flex-basis: 8px; }
+  .method-flow .method-comparison-front { width: 73%; padding: 13px; }
+  .method-flow .method-review-front { top: 60%; width: 94%; min-width: 0; padding-inline: 12px; }
+  .method-flow .method-port-out { right: 10px; }
+  .method-flow .method-review-row { gap: 10px; font-size: 12px; }
+  .method-flow .method-context-row { gap: 10px; font-size: 11px; }
+}
+@media (max-width: 767px) {
+  .home-details .method-flow { row-gap: 64px; }
+  .method-flow .method-review-front { top: 60%; width: 70%; }
+  .method-flow:not(.has-geometry) .method-links { display: none; }
+  .method-flow:not(.has-geometry) .method-console::after { content: ""; position: absolute; left: -12px; top: -40px; height: calc(43% + 40px); width: 12px; border-left: 1px solid #777; border-bottom: 1px solid #777; }
+}

@@ -1,0 +1,69 @@
+{% extends "sensitivity_base.html" %}
+{% block body_class %}{{ super() }} sample-analysis-page{% endblock %}
+{% block head %}
+{{ super() }}
+<link rel="stylesheet" href="{{ asset_url('sample-analysis.css') }}">
+<script src="{{ asset_url('sample-analysis.js') }}" defer></script>
+{% endblock %}
+{% block workspace_navigation %}{% endblock %}
+{% macro right_arrow() %}<svg class="sample-arrow" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path d="M4 12h15m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>{% endmacro %}
+{% block workspace %}
+<section class="sample-intro" aria-labelledby="sample-analysis-title">
+  <div class="sample-intro-copy">
+    <h1 id="sample-analysis-title">Sample analysis.</h1>
+    <p class="sample-intro-description">샘플을 선택하고 API 구조와 보안 점검 근거를 살펴보세요.</p>
+    {% if assets %}
+    <p class="sample-dataset"><span>{{ '{:,}'.format(selection.total) }} samples</span><span aria-hidden="true">/</span><span>{{ '{:,}'.format(coverage.total) }} APIs</span><span aria-hidden="true">/</span><span>{{ '{:,}'.format(coverage.communities) }} communities</span></p>
+    {% endif %}
+  </div>
+  <div class="sample-intro-art" aria-hidden="true"><img src="{{ asset_url('android-overview-head-v1.png') }}" width="1254" height="1254" alt="" decoding="async"></div>
+</section>
+{% if error %}<p class="analysis-alert" role="alert">{{ error }}</p>{% endif %}
+{% if assets %}
+{% if selection.total %}
+<form action="{{ url_for('sensitivity.run') }}" method="post" class="run-form sample-run-form" data-busy-form data-sample-selection>
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <input type="hidden" name="submission_token" value="{{ submission_token }}">
+  <div class="sample-select-field" data-sample-picker>
+    <label id="analysis-sample-label" for="analysis-sample">분석 샘플</label>
+    <div class="sample-select-control">
+      <select id="analysis-sample" name="sample_index" required>{% for sample in selection.samples %}<option value="{{ sample }}" {% if sample == selection.selected %}selected{% endif %}>Sample {{ '%05d'|format(sample) }}</option>{% endfor %}</select>
+      <button id="sample-picker-toggle" class="sample-picker-toggle" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="sample-picker-panel" aria-labelledby="analysis-sample-label sample-picker-value" hidden>
+        <span id="sample-picker-value">Sample {{ '%05d'|format(selection.selected) }}</span>
+        <svg class="sample-search-icon" viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m15.5 15.5 5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="m3 6 5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <div id="sample-picker-panel" class="sample-picker-panel" role="dialog" aria-labelledby="analysis-sample-label" hidden>
+        <div class="sample-picker-search">
+          <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m15.5 15.5 5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input id="sample-search" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" role="combobox" aria-label="샘플 번호 검색" aria-autocomplete="list" aria-expanded="false" aria-controls="sample-options" aria-describedby="sample-search-status" placeholder="샘플 번호 검색 ({{ selection.lookup.placeholder }})">
+        </div>
+        <div id="sample-options" class="sample-options" role="listbox" aria-label="샘플 목록" tabindex="-1"></div>
+        <p id="sample-search-status" class="sample-search-status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="sample-number-fallback">
+      <label for="sample-number">샘플 번호</label>
+      <input id="sample-number" name="sample_number" type="number" inputmode="numeric" min="{{ selection.lookup.first }}" max="{{ selection.lookup.last }}" step="1" placeholder="{{ selection.lookup.placeholder }}"{% if not selection.lookup.contiguous %} aria-describedby="sample-lookup-note"{% endif %}>
+    </div>
+  </div>
+  <button class="button button-light sample-run-button" type="submit"><span>분석 실행</span>{{ right_arrow() }}</button>
+  {% if not selection.lookup.contiguous %}<p id="sample-lookup-note">등록된 샘플 번호만 조회할 수 있습니다.</p>{% endif %}
+  <span role="status" class="busy-status" hidden>계산 중...</span>
+  <script id="sample-selection-rules" type="application/json">{{ selection.lookup|tojson }}</script>
+</form>
+{% else %}
+<p class="data-note">현재 선택할 수 있는 샘플이 없습니다.</p>
+{% endif %}
+<section class="analysis-band saved-analyses" aria-label="분석 기록">
+  {% if recent %}<div class="saved-columns" aria-hidden="true"><span>분석 기록</span><span class="saved-score-label">구조 편차 점수 S</span></div>{% endif %}
+  {% for item in recent %}
+  <a class="result-record" data-sample-id="{{ item.row }}"{% if item.row == selection.selected %} data-selected-sample="true"{% endif %} href="{{ url_for('sensitivity.result', result_id=item.id) }}">
+    <span class="result-record-main"><span class="result-record-name">Sample {{ '%05d'|format(item.row) }}</span><span class="result-record-hint" aria-hidden="true">저장된 결과 보기</span></span>
+    <span class="result-record-score" aria-label="구조 편차 점수 S {% if item.score is not none %}{{ '%.4f'|format(item.score) }}{% else %}미계산{% endif %}">{% if item.score is not none %}{{ '%.4f'|format(item.score) }}{% else %}미계산{% endif %}</span>
+    {{ right_arrow() }}
+  </a>
+  {% else %}<p class="data-note">현재 방식으로 저장된 분석이 없습니다.</p>{% endfor %}
+</section>
+{% endif %}
+{% endblock %}

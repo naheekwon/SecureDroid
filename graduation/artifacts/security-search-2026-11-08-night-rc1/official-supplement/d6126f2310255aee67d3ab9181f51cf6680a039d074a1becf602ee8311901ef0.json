@@ -1,0 +1,19 @@
+{
+  "url": "https://cwe.mitre.org/data/definitions/78.html",
+  "purpose": "Targeted alternative evidence, conditional context or missing functional mapping",
+  "retrieved_at": "2026-11-08T08:37:23Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "ok"
+    }
+  ],
+  "status": "fetched",
+  "final_url": "https://cwe.mitre.org/data/definitions/78.html",
+  "http_status": 200,
+  "etag": null,
+  "last_modified": null,
+  "sha256": "b38b387a7c2f7b0b2bdb0797ece039ba2eb98ea6bb78cccba5a5c903413d2a14",
+  "bytes": 362899,
+  "title": "CWE -\r\n\n    CWE-78: Improper Neutralization of Special Elements used in an OS Command (5.0)"
+}

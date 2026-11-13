@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Structure Analysis · SecureDroid{% endblock %}
+{% block body_class %}analysis-page sensitivity-page{% endblock %}
+{% block head %}
+<link rel="stylesheet" href="{{ asset_url('sensitivity.css') }}">
+{% if request.endpoint != 'sensitivity.home' %}<script src="{{ asset_url('vendor/d3-7.9.0/d3.min.js') }}" defer></script>{% endif %}
+<script src="{{ asset_url('sensitivity.js') }}" defer></script>
+{% endblock %}
+{% block content %}
+<header class="workspace-header content-width">
+  <a class="wordmark" href="{{ url_for('index') }}"><span class="wordmark-icon" aria-hidden="true"></span><span>SecureDroid<span class="wordmark-dot">.</span></span></a>
+  {% block workspace_navigation %}<nav aria-label="Main navigation"><a href="{{ url_for('index') }}#overview">Overview</a><a href="{{ url_for('sensitivity.home') }}">Analyze Sample</a></nav>{% endblock %}
+</header>
+<main class="workspace content-width" id="main">
+  {% if request.endpoint not in ('sensitivity.home', 'sensitivity.result') %}<nav class="analysis-tabs" aria-label="Analysis workflow">
+    <a href="{{ url_for('sensitivity.home') }}" {% if request.endpoint == 'sensitivity.home' %}aria-current="page"{% endif %}>샘플 분석</a>
+    {% if result_id is defined %}<a href="{{ url_for('sensitivity.result', result_id=result_id) }}" aria-current="page">분석 결과</a>{% endif %}
+  </nav>{% endif %}
+  {% block workspace %}{% endblock %}
+</main>
+{% endblock %}

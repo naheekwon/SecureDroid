@@ -1,0 +1,86 @@
+{# Decorative, authored illustration. No sample, metric, API, or check data is used. #}
+{% set original_curve = 'M10 111C23 110 26 99 39 97S53 81 65 89S85 118 98 113S116 74 132 72S152 92 168 94S186 77 195 65S209 48 218 63S227 82 237 59S247 42 259 40S272 55 280 66S293 67 300 75S313 102 326 100S342 71 352 77S364 89 374 79S388 76 400 83S416 91 430 87' %}
+{% set without_curve = 'M10 126C24 124 30 112 44 115S65 120 80 128S101 123 113 113S130 108 145 114S171 120 185 112S207 106 222 101S235 91 249 93S272 99 284 105S306 111 320 114S339 104 352 107S371 99 387 103S414 118 430 110' %}
+<div class="method-grid method-flow" data-method-flow>
+  <article class="method-step">
+    <h3>API Communities</h3>
+    <p>함께 나타나는 API를 커뮤니티로 묶습니다.</p>
+    <figure class="method-globe method-visual" data-method-stage="0" aria-hidden="true">
+      <img src="{{ asset_url('api-community-globe-v1.png') }}" width="1254" height="1254" loading="lazy" decoding="async" alt="">
+      {# Existing node at image pixel (732, 380), on the unmodified 1254px globe. #}
+      <span class="method-source method-light" data-flow-source></span>
+    </figure>
+  </article>
+  <article class="method-step">
+    <h3>Community Impact</h3>
+    <p>커뮤니티 제외 전후의 구조 편차 점수를 비교합니다.</p>
+    <div class="method-console method-visual method-drift" data-method-stage="1" aria-hidden="true">
+      <div class="method-panel method-panel-back">
+        <div class="method-panel-heading"><span class="method-heading-mark"></span><span>Community analysis</span></div>
+        <svg class="method-comparison" viewBox="0 0 440 172" preserveAspectRatio="none" fill="none" focusable="false">
+          <defs>
+            <pattern id="method-chart-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#fff" stroke-opacity=".035" stroke-width=".6"/></pattern>
+            <linearGradient id="method-area-light" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#dedede" stop-opacity=".14"/><stop offset=".6" stop-color="#c0c0c0" stop-opacity=".045"/><stop offset="1" stop-color="#aaa" stop-opacity="0"/></linearGradient>
+            <linearGradient id="method-gap-light" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e8e8e8" stop-opacity=".08"/><stop offset="1" stop-color="#aaa" stop-opacity=".015"/></linearGradient>
+            <path id="method-original-area" d="{{ original_curve }}L430 154H10Z"/>
+            <path id="method-without-area" d="{{ without_curve }}L430 154H10Z"/>
+            <mask id="method-curve-gap" maskUnits="userSpaceOnUse" x="10" y="8" width="420" height="146"><use href="#method-original-area" fill="#fff"/><use href="#method-without-area" fill="#000"/></mask>
+          </defs>
+          <use class="method-curve-area" href="#method-original-area" fill="url(#method-area-light)"/>
+          <rect class="method-curve-gap-fill" x="10" y="8" width="420" height="146" fill="url(#method-gap-light)" mask="url(#method-curve-gap)"/>
+          <rect x="10" y="8" width="420" height="146" fill="url(#method-chart-grid)"/>
+          <path class="method-chart-axis" d="M10 8V154H430 M6 34H10 M6 64H10 M6 94H10 M6 124H10 M54 154V158 M98 154V158 M142 154V158 M186 154V158 M230 154V158 M274 154V158 M318 154V158 M362 154V158 M406 154V158"/>
+          <path class="method-curve method-curve-muted" d="{{ without_curve }}"/>
+          <path class="method-curve method-curve-bright" pathLength="1" d="{{ original_curve }}"/>
+          <g class="method-observations"><circle cx="65" cy="89" r="2.6"/><circle cx="132" cy="72" r="2.2"/><circle cx="168" cy="94" r="2.4"/><circle cx="259" cy="40" r="3.4"/><circle cx="352" cy="77" r="2.1"/></g>
+        </svg>
+        <div class="method-legend"><span><i></i>Original</span><span><i></i>Without community</span></div>
+      </div>
+      <div class="method-panel method-panel-front method-comparison-front">
+        <div class="method-front-heading">Impact comparison</div>
+        <svg class="method-bars" viewBox="0 0 228 64" fill="none" focusable="false">
+          <defs>
+            <linearGradient id="method-bar-muted" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7a7a7a"/><stop offset=".1" stop-color="#515151"/><stop offset="1" stop-color="#3e3e3e"/></linearGradient>
+            <linearGradient id="method-bar-silver" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d2d2d2"/><stop offset=".1" stop-color="#999"/><stop offset="1" stop-color="#737373"/></linearGradient>
+            <linearGradient id="method-bar-bright" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fafafa"/><stop offset=".1" stop-color="#ccc"/><stop offset="1" stop-color="#aaa"/></linearGradient>
+          </defs>
+          <path d="M4 59H224" stroke="#363636" stroke-width=".6"/>
+          <g fill="url(#method-bar-muted)"><rect x="8" y="37" width="12" height="22" rx="2"/><rect x="50" y="33" width="12" height="26" rx="2"/><rect x="92" y="38" width="12" height="21" rx="2"/><rect x="134" y="34" width="12" height="25" rx="2"/><rect x="176" y="25" width="12" height="34" rx="2"/></g>
+          <g fill="url(#method-bar-silver)"><rect x="23" y="26" width="12" height="33" rx="2"/><rect x="65" y="13" width="12" height="46" rx="2"/><rect x="107" y="23" width="12" height="36" rx="2"/><rect x="149" y="20" width="12" height="39" rx="2"/></g>
+          <rect x="191" y="7" width="12" height="52" rx="2" fill="url(#method-bar-bright)"/>
+        </svg>
+      </div>
+      <span class="method-port method-port-in method-light" data-flow-in></span>
+      <span class="method-port method-port-out method-light" data-flow-out></span>
+    </div>
+  </article>
+  <article class="method-step">
+    <h3>Security Insights</h3>
+    <p>관측된 기능에 맞는 보안 점검과 공식 근거를 제안합니다.</p>
+    <div class="method-console method-visual method-security" data-method-stage="2" aria-hidden="true">
+      <div class="method-panel method-panel-back">
+        <div class="method-panel-heading"><span class="method-heading-mark"></span><span>Security context</span></div>
+        <div class="method-context-row">
+          <svg viewBox="0 0 28 28" fill="none" focusable="false"><path d="M8 20L20 8"/><circle cx="6" cy="22" r="2.6"/><circle cx="22" cy="6" r="2.6"/></svg>
+          <div class="method-context-copy"><span>Observed functions</span><i></i></div>
+        </div>
+        <div class="method-context-row">
+          <svg viewBox="0 0 28 28" fill="none" focusable="false"><path d="M8 14L20 5M8 14L20 23"/><circle cx="5" cy="14" r="2.6"/><circle cx="22" cy="4" r="2.6"/><circle cx="22" cy="24" r="2.6"/></svg>
+          <div class="method-context-copy"><span>Related checks</span><i></i></div>
+        </div>
+      </div>
+      <div class="method-panel method-panel-front method-review-front">
+        <div class="method-front-heading">Review areas</div>
+        <div class="method-review-row"><svg viewBox="0 0 28 28" fill="none" focusable="false"><path d="M3 9L14 3L25 9L14 15Z M3 14L14 20L25 14 M3 19L14 25L25 19"/></svg><span>Data protection</span></div>
+        <div class="method-review-row"><svg viewBox="0 0 28 28" fill="none" focusable="false"><rect x="5" y="12" width="18" height="13" rx="2"/><path d="M9 12V7a5 5 0 0110 0v5 M14 17v4"/></svg><span>Access control</span></div>
+        <div class="method-review-row"><svg viewBox="0 0 28 28" fill="none" focusable="false"><path d="M2 6h8m6 0h10M2 14h14m6 0h4M2 22h4m6 0h14"/><circle cx="13" cy="6" r="3"/><circle cx="19" cy="14" r="3"/><circle cx="9" cy="22" r="3"/></svg><span>Input validation</span></div>
+      </div>
+      <span class="method-port method-port-in method-light" data-flow-in></span>
+    </div>
+  </article>
+  <svg class="method-links" viewBox="0 0 1000 500" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <defs><radialGradient id="method-shot-halo"><stop stop-color="#fff" stop-opacity=".55"/><stop offset=".3" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+    <path class="method-wire" data-flow-wire="1" pathLength="1" d="M185 198H300L318 216H357"/>
+    <path class="method-wire" data-flow-wire="2" pathLength="1" d="M631 216H653L671 232H714"/>
+  </svg>
+</div>

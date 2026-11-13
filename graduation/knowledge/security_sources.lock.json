@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "snapshot_name": "official-security-2026-10-23-v1",
+  "repositories": {
+    "mastg": {"repository": "OWASP/mastg", "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0", "directories": ["tests/android", "tests-beta/android"], "license": "CC-BY-SA-4.0"},
+    "maswe": {"repository": "OWASP/maswe", "commit": "4859052afadbb3df1ffae71daed8decd6095565c", "directories": ["weaknesses"], "license": "CC-BY-SA-4.0"},
+    "masvs": {"repository": "OWASP/masvs", "commit": "bbe226fd17e6dab51927f392936deef31c816423", "directories": ["controls"], "license": "CC-BY-SA-4.0"}
+  },
+  "downloads": {
+    "attack_mobile": {"url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/c2494b29dd268c46a5d0ea0990553e4327cd2253/mobile-attack/mobile-attack-20.0.json", "version": "20.0", "commit": "c2494b29dd268c46a5d0ea0990553e4327cd2253", "required": true},
+    "attack_license": {"url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/c2494b29dd268c46a5d0ea0990553e4327cd2253/LICENSE.txt", "required": true},
+    "cwe_openapi": {"url": "https://raw.githubusercontent.com/CWE-CAPEC/REST-API-wg/5a8974308ef38e8ee4979e4a29b3b3a22c647822/openapi.json", "commit": "5a8974308ef38e8ee4979e4a29b3b3a22c647822", "required": true},
+    "maswe_release": {"url": "https://github.com/OWASP/maswe/releases/download/v1.0.0/OWASP_MASWE.yaml", "version": "1.0.0", "required": true},
+    "masvs_release": {"url": "https://github.com/OWASP/masvs/releases/download/v2.1.0/OWASP_MASVS.yaml", "version": "2.1.0", "required": true}
+  },
+  "cwe": {"base_url": "https://cwe-api.mitre.org/api/v1", "expected_content_version": "4.20", "weakness_ids": [532]},
+  "android_reference": {"url": "https://developer.android.com/reference/android/location/LocationManager.html", "version": "live-page-with-content-hash-not-an-SDK-release", "required": false}
+}

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "snapshot_name": "official-security-2026-10-24-v2",
+  "base_manifest_hash": "396199ded9fd2e424d272055f475213a78f10920312cabf4071dee437a257ade",
+  "cwe_xml": {"url": "https://cwe.mitre.org/data/xml/cwec_v4.20.xml.zip", "version": "4.20"},
+  "android_documents": [
+    {"owner": "android.webkit.WebView", "url": "https://developer.android.com/reference/android/webkit/WebView"},
+    {"owner": "android.webkit.WebViewClient", "url": "https://developer.android.com/reference/android/webkit/WebViewClient"}
+  ]
+}

@@ -1,0 +1,5 @@
+<section id="function-supplement"><div class="panel-heading"><h2>기능 집합별 보조 분석</h2><span class="source-meta">커뮤니티와 별도 계산</span></div>
+<div class="table-scroll"><table class="metric-table"><thead><tr><th>기능 집합</th><th>관측 API</th><th>제외 후 D</th><th>ΔD</th><th>상세</th></tr></thead><tbody>
+{% for group in workspace.functions.values() %}<tr><th>{{ group.label }}</th><td>{{ group.removed_apis|length }}</td><td>{{ '%+.6f'|format(group.after.D) if group.after else '미계산' }}</td><td>{{ '%+.8f'|format(group.change.delta_signed) if group.change else '미관측' if group.status == 'not_observed_in_input_features' else '경계 사례' }}</td><td><a class="text-link" href="{{ workspace_url('calculation', function=group.group_id) }}">계산</a> · <a class="text-link" href="{{ workspace_url('evidence', function=group.group_id) }}">기능·점검</a></td></tr>{% endfor %}
+</tbody></table></div>
+{% if result.omitted_groups %}<p class="data-note">검토 결정으로 제외된 집합 {{ result.omitted_groups|length }}개</p>{% endif %}</section>

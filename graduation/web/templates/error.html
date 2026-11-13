@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}{{ status }} · SecureDroid{% endblock %}
+{% block content %}
+<header class="workspace-header content-width"><a class="wordmark" href="{{ url_for('index') }}"><span class="wordmark-icon" aria-hidden="true"></span><span>SecureDroid<span class="wordmark-dot">.</span></span></a></header>
+<main class="content-width empty-state" id="main"><p class="mono">{{ status }} / REQUEST UNAVAILABLE</p><h1>Sample not available.</h1><p>{{ message }}</p><a class="button button-light" href="{{ url_for('sensitivity.home') }}">Analyze Sample <span class="arrow-icon" aria-hidden="true"></span></a></main>
+{% endblock %}

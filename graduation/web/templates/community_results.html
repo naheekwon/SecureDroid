@@ -1,0 +1,25 @@
+{% macro choice(group) %}{% set card = workspace.cards[group.group_id] %}{% set delta = group.change[workspace.delta_key] if group.change else none %}
+<a class="community-choice" data-community="{{ group.community_id }}" href="{{ workspace_url(community=group.community_id) }}#selected-community" {% if selected and group.community_id == selected.community_id %}aria-current="true"{% endif %}>
+<span class="choice-heading"><strong title="{{ card.label }}"><span class="choice-id">C{{ group.community_id }}</span> {{ community_title(card) }}</strong><b title="{{ delta if delta is not none else '미계산' }}">{{ display_score(delta) }}</b></span><span class="choice-meta">관측 API {{ group.active_count }}개{% if group.kind == 'isolated_singleton' %} · 고립{% endif %}</span>
+<span class="impact-track {{ 'negative' if delta is not none and delta < 0 else 'positive' }}" aria-hidden="true"><i class="impact-zero"></i><i class="impact-bar" style="--impact: {{ (100 * (delta|abs) / workspace.max_delta) if delta is not none and workspace.max_delta else 0 }}%"></i></span></a>{% endmacro %}
+{% if selected %}<div class="community-workspace" id="community-workspace">
+<aside id="community-overview" aria-label="커뮤니티 영향도"><div class="panel-heading"><h2>커뮤니티 영향도</h2></div><div class="choice-columns" aria-hidden="true"><span>커뮤니티</span><span>영향도 {{ workspace.delta_symbol }}</span></div>
+{# Retain the previously visible leading rows; tied tiers belong to the single disclosure. #}
+{% set primary = namespace(ids=[]) %}
+<div class="community-primary">
+{% for item in workspace.direction_tiers.positive[:5] %}{% if item.groups|length == 1 %}{% set group = item.groups[0] %}{% set primary.ids = primary.ids + [group.group_id] %}{{ choice(group) }}{% endif %}{% endfor %}
+</div>
+{% if not workspace.direction_groups.positive %}<p class="no-positive sidebar-note">커뮤니티 제외로 구조 편차가 감소하는 대상이 없습니다. 아래에서 커뮤니티·관측 API와 관련 점검을 확인할 수 있습니다.</p>{% endif %}
+{% set remaining_positive = workspace.direction_groups.positive|rejectattr('group_id', 'in', primary.ids)|list %}
+{% if remaining_positive or workspace.direction_groups.negative or workspace.direction_groups.zero or workspace.direction_groups.uncomputed %}
+<details id="all-communities" class="all-communities" {% if request.args.get('community') and selected.group_id not in primary.ids %}open{% endif %}>
+<summary aria-controls="community-remainder"><span class="community-show-all">전체 보기</span><span class="community-collapse">접기</span></summary>
+<div id="community-remainder">
+{% for group in remaining_positive %}{{ choice(group) }}{% endfor %}
+{% for key, label in [('negative', '제외하면 편차가 커지는 커뮤니티'),('zero','변화 없음·수치 오차 범위'),('uncomputed','변화량 미계산')] %}
+{% if workspace.direction_groups[key] %}<section id="communities-{{ key }}" aria-labelledby="communities-{{ key }}-heading"><h3 id="communities-{{ key }}-heading" class="community-direction-heading">{{ label }} · {{ workspace.direction_groups[key]|length }}개</h3>{% for group in workspace.direction_groups[key] %}{{ choice(group) }}{% endfor %}</section>{% endif %}{% endfor %}
+</div></details>{% endif %}
+</aside>
+<div id="community-selection">{% include 'community_selection.html' %}</div></div>
+<script src="{{ asset_url('security-meaning.js') }}" defer></script><script src="{{ asset_url('graph-point-light.js') }}" defer></script><script src="{{ asset_url('sample-community.js') }}" defer></script><script src="{{ asset_url('community-workspace.js') }}" defer></script>
+{% else %}<p class="data-note">이 저장 결과에는 커뮤니티별 계산이 없습니다. 새 분석에서 확인할 수 있습니다.</p>{% endif %}

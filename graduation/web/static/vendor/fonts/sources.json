@@ -1,0 +1,77 @@
+{
+  "retrieved_on": "2026-11-03",
+  "stylesheet_url": "https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@600&family=Public+Sans:wght@400..500&display=swap",
+  "files": [
+    {
+      "family": "DM Mono",
+      "weight": "400",
+      "file": "dm-mono-latin-400.woff2",
+      "url": "https://fonts.gstatic.com/s/dmmono/v16/aFTU7PB1QTsUX8KYthqQBA.woff2",
+      "subset": "latin",
+      "sha256": "e1896b13b2b1bb112fac2f9571bd6c40e118746e77a4511edbf43fbb41bf3e1e",
+      "bytes": 14820
+    },
+    {
+      "family": "DM Mono",
+      "weight": "500",
+      "file": "dm-mono-latin-500.woff2",
+      "url": "https://fonts.gstatic.com/s/dmmono/v16/aFTR7PB1QTsUX8KYvumzEYOtbQ.woff2",
+      "subset": "latin",
+      "sha256": "9964608a849396bd00c4bfd7034afe03486469dcf20b4f6b8cbdfdd310369951",
+      "bytes": 14988
+    },
+    {
+      "family": "Inter",
+      "weight": "600",
+      "file": "inter-latin-600.woff2",
+      "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuGKYAZ9hiA.woff2",
+      "subset": "latin",
+      "sha256": "f9a06e79cd3a2a20951c0f0e28f66dd0e6d3fda73911d640a2125c8fcb78f21a",
+      "bytes": 24452
+    },
+    {
+      "family": "Public Sans",
+      "weight": "400 500",
+      "file": "public-sans-latin-400-500.woff2",
+      "url": "https://fonts.gstatic.com/s/publicsans/v21/ijwRs572Xtc6ZYQws9YVwnNGfJ4.woff2",
+      "subset": "latin",
+      "sha256": "5ed4d31c988e73b258894244f209069ebe77dc7e564861954b21198b6de90d68",
+      "bytes": 26832
+    },
+    {
+      "family": "Inter",
+      "weight": "700",
+      "file": "inter-latin-700.woff2",
+      "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuFuYAZ9hiA.woff2",
+      "stylesheet_url": "https://fonts.googleapis.com/css2?family=Inter:wght@700&display=swap",
+      "retrieved_on": "2026-11-03",
+      "subset": "latin",
+      "sha256": "6f56409fd3d64bb85f7d070bce20749db2d66b6d63cec586cc22d1c761be2491",
+      "bytes": 24356
+    }
+  ],
+  "licenses": [
+    {
+      "family": "Inter",
+      "file": "inter-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/2fe1e8c6b137fb13041a7cfca6fdcd8a910ea4dc/ofl/inter/OFL.txt",
+      "commit": "2fe1e8c6b137fb13041a7cfca6fdcd8a910ea4dc",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+    },
+    {
+      "family": "Public Sans",
+      "file": "publicsans-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/2fe1e8c6b137fb13041a7cfca6fdcd8a910ea4dc/ofl/publicsans/OFL.txt",
+      "commit": "2fe1e8c6b137fb13041a7cfca6fdcd8a910ea4dc",
+      "sha256": "157a9e77f7580246e97c769490e2e977ae94399f9d30f4556015c41fe8c28bac"
+    },
+    {
+      "family": "DM Mono",
+      "file": "dmmono-OFL.txt",
+      "url": "https://raw.githubusercontent.com/google/fonts/2fe1e8c6b137fb13041a7cfca6fdcd8a910ea4dc/ofl/dmmono/OFL.txt",
+      "commit": "2fe1e8c6b137fb13041a7cfca6fdcd8a910ea4dc",
+      "sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066"
+    }
+  ],
+  "notes": "Unmodified Google Fonts Latin WOFF2 distribution. License files pinned independently to the Google Fonts repository commit. No runtime external requests."
+}

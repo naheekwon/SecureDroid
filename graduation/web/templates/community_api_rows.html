@@ -1,0 +1,25 @@
+<h2>C{{ selected.community_id }} · 관측 API {{ selected.active_count }}개</h2>
+<p class="api-list-note">기능 설명은 공식 문서를 바탕으로 한 한국어 요약입니다.</p>
+{% set rows = api_rows(selected, selected_card, workspace, result) %}
+{% set has_checks = rows|selectattr('checks')|list|length > 0 %}
+<div class="result-api-list{% if not has_checks %} result-api-list--without-checks{% endif %}" aria-label="관측 API 기능{% if has_checks %}과 관련 점검{% endif %}">
+<div class="api-list-heading" aria-hidden="true"><span>API</span><span>기능</span>{% if has_checks %}<span>관련 점검</span>{% endif %}<span>공식 문서</span><span>상세</span></div>
+{% for row in rows %}{% set api=row.api %}{% set doc=row.doc %}{% set detail=row.detail %}
+{% if detail.has_details %}<details class="api-row" id="api-{{ api.feature_index }}"><summary class="api-row-summary">
+{% else %}<div class="api-row" id="api-{{ api.feature_index }}"><div class="api-row-summary">{% endif %}
+<span class="api-cell api-name"><span>{{ row.name }}</span>{% if row.parameters %}<small class="api-parameters">{{ row.parameters }}</small>{% endif %}</span>
+<span class="api-cell api-function"><span class="api-mobile-label">기능</span>{{ row.brief }}{% if doc and doc.document_binding == 'qualified_class_context' %}<small>클래스 공통 설명 · 해당 메서드 설명은 미확인</small>{% endif %}</span>
+{% if has_checks %}<span class="api-cell api-checks"><span class="api-mobile-label">관련 점검</span>{% for item in row.checks %}<a class="evidence-source" href="{{ workspace_url() }}#security-check-{{ item.id }}">{{ check_title(item) }}</a>{% else %}<span class="source-meta">연결 없음</span>{% endfor %}</span>{% endif %}
+<span class="api-cell api-document"><span class="api-mobile-label">공식 문서</span>{% if row.url %}<a class="evidence-source" href="{{ official_document_url(row.url) }}" target="_blank" rel="noopener noreferrer">Android Developers</a>{% else %}<span class="source-meta">미연결</span>{% endif %}</span>
+{% if detail.has_details %}<span class="api-expand">상세 <span aria-hidden="true">＋</span></span></summary>
+<div class="api-row-body">
+{% if detail.signature %}<code class="api-signature">{{ detail.signature }}</code>{% endif %}
+{% if row.function_detail %}<p>{{ row.function_detail }}</p>{% endif %}
+{% if detail.added or detail.deprecated %}<p>{% if detail.added %}API {{ detail.added }}부터 제공{% endif %}{% if detail.added and detail.deprecated %} · {% endif %}{% if detail.deprecated %}API {{ detail.deprecated }}부터 사용 중단 권고{% endif %}</p>{% endif %}
+{% if detail.permission %}<p>문서상 권한: {{ detail.permission.permissions|join(' · ') }}{% if detail.permission.operator == 'any_of' %} 중 하나 이상{% elif detail.permission.operator == 'all_of' %} 모두{% endif %}</p>{% if detail.permission.operator == 'unresolved' %}{% for statement in detail.permission.statements %}<p>{{ statement }}</p>{% endfor %}{% endif %}{% endif %}
+{% for item in row.checks if item.get('why') or item.get('condition') %}
+<h4>{{ check_title(item) }}</h4><dl class="check-explanation">{% if item.get('why') %}<dt>연결 이유</dt><dd>{{ item.why }}</dd>{% endif %}{% if item.get('condition') %}<dt>적용 조건</dt><dd>{{ check_condition(item) }}</dd>{% endif %}</dl>
+{% endfor %}
+</div></details>{% else %}</div></div>{% endif %}
+{% endfor %}
+</div>

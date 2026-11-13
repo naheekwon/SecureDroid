@@ -1,0 +1,13 @@
+{% macro android_contract(method) %}
+<article class="api-difference">
+  <h4>{{ method.owner }}.{{ method.method }}</h4>
+  <code class="api-signature">{{ method.signature }}</code>
+  {% if method.added_api and method.added_api|int > 1 %}<p>API {{ method.added_api }}부터 제공</p>{% endif %}
+  {% if method.deprecated_api %}<p>API {{ method.deprecated_api }}부터 사용 중단 권고</p>{% endif %}
+  {% set permission = method.permission_requirement %}
+  {% if permission.status == 'explicit_statement' %}
+  <p class="data-note">문서상 권한 · {{ '하나 이상(OR)' if permission.operator == 'any_of' else '모두(AND)' if permission.operator == 'all_of' else '조건식 해석 필요' }}: {{ permission.permissions|join(' · ') }}</p>
+  {% endif %}
+  <a class="evidence-source" href="{{ method.provenance.url }}" target="_blank" rel="noopener noreferrer">Android API Reference · 정확한 오버로드</a>
+</article>
+{% endmacro %}

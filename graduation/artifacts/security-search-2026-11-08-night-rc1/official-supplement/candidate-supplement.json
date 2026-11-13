@@ -1,0 +1,52 @@
+{
+  "index_hash": "3fa2b48f9706e620c39b4e75f4a00cfad6667736512fa56f62bb6e1c8178ee96",
+  "parent_manifest_hash": "86ee52ce6c30010bd7dadccde4bf17b97a8ba4a5000536995c563f4daf7c18ab",
+  "records": {
+    "CWE-78": {
+      "record": {
+        "id": "CWE-78",
+        "kind": "cwe",
+        "title": "Improper Neutralization of Special Elements used in an OS Command",
+        "body": "The product constructs all or part of an OS command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended OS command before it is sent to a downstream component.\nTechnical Nuance\nThere are at least two subtypes of OS command injection:\nThe application intends to execute a single, fixed program that is under its own control. It intends to use externally-supplied inputs as arguments to that program. For example, the program might use system(\"nslookup [HOSTNAME]\") to run nslookup and allow the user to supply a HOSTNAME, which is used as an argument. Attackers cannot prevent nslookup from executing. However, if the program does not remove command separators from the HOSTNAME argument, attackers could place the separators into the arguments, which allows them to execute their own program after nslookup has finished executing.\nThe application accepts an input that it uses to fully select which program to run, as well as which commands to use. The application simply redirects this entire command to the operating system. For example, the program might use \"exec([COMMAND])\" to execute the [COMMAND] that was supplied by the user. If the COMMAND is under attacker control, then the attacker can execute arbitrary commands or programs. If the command is being executed using functions like exec() and CreateProcess(), the attacker might not be able to combine multiple commands together in the same line.\nFrom a weakness standpoint, these variants represent distinct programmer errors. In the first variant, the programmer clearly intends that input from untrusted parties will be part of the arguments in the command to be executed. In the second variant, the programmer does not intend for the command to be accessible to any untrusted party, but the programmer probably has not accounted for alternate ways in which malicious attackers can provide input.",
+        "url": "https://cwe.mitre.org/data/definitions/78.html",
+        "source_url": "https://cwe.mitre.org/data/definitions/78.html",
+        "provenance": {
+          "url": "https://cwe.mitre.org/data/definitions/78.html",
+          "purpose": "Targeted alternative evidence, conditional context or missing functional mapping",
+          "retrieved_at": "2026-11-08T08:37:23Z",
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "ok"
+            }
+          ],
+          "status": "fetched",
+          "final_url": "https://cwe.mitre.org/data/definitions/78.html",
+          "http_status": 200,
+          "etag": null,
+          "last_modified": null,
+          "sha256": "b38b387a7c2f7b0b2bdb0797ece039ba2eb98ea6bb78cccba5a5c903413d2a14",
+          "bytes": 362899,
+          "title": "CWE -\r\n\n    CWE-78: Improper Neutralization of Special Elements used in an OS Command (5.0)",
+          "publisher": "MITRE CWE",
+          "version": "CWE 5.0",
+          "license": "CWE Terms of Use",
+          "derived_excerpt": true
+        },
+        "status": "active",
+        "eligible": true,
+        "api_tokens": [],
+        "facets": {},
+        "title_facets": [],
+        "created_at": "2026-11-08T08:37:23Z",
+        "platform": null,
+        "sections": {
+          "Description": "The product constructs all or part of an OS command using externally-influenced input from an upstream component, but it does not neutralize or incorrectly neutralizes special elements that could modify the intended OS command before it is sent to a downstream component.\nTechnical Nuance\nThere are at least two subtypes of OS command injection:\nThe application intends to execute a single, fixed program that is under its own control. It intends to use externally-supplied inputs as arguments to that program. For example, the program might use system(\"nslookup [HOSTNAME]\") to run nslookup and allow the user to supply a HOSTNAME, which is used as an argument. Attackers cannot prevent nslookup from executing. However, if the program does not remove command separators from the HOSTNAME argument, attackers could place the separators into the arguments, which allows them to execute their own program after nslookup has finished executing.\nThe application accepts an input that it uses to fully select which program to run, as well as which commands to use. The application simply redirects this entire command to the operating system. For example, the program might use \"exec([COMMAND])\" to execute the [COMMAND] that was supplied by the user. If the COMMAND is under attacker control, then the attacker can execute arbitrary commands or programs. If the command is being executed using functions like exec() and CreateProcess(), the attacker might not be able to combine multiple commands together in the same line.\nFrom a weakness standpoint, these variants represent distinct programmer errors. In the first variant, the programmer clearly intends that input from untrusted parties will be part of the arguments in the command to be executed. In the second variant, the programmer does not intend for the command to be accessible to any untrusted party, but the programmer probably has not accounted for alternate ways in which malicious attackers can provide input."
+        },
+        "android_links": []
+      },
+      "source_text_file": "d6126f2310255aee67d3ab9181f51cf6680a039d074a1becf602ee8311901ef0.txt",
+      "source_text_sha256": "b660a8f2d0f9c54bea9d00130bf80764b4c87fdc782eeb86202c85cce8a9c562"
+    }
+  }
+}

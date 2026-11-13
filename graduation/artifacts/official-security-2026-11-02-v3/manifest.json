@@ -1,0 +1,2874 @@
+{
+  "base_manifest_hash": "576b48f9158258b7c55c1034ae51605a95c0f07f9aec9e9fcde4186da7986fa0",
+  "compiled": {
+    "catalog.json": "b86c909aa8127366a9818d0e6bdd436880eafe4ee3d75abda09089f0890ba9f7",
+    "feature_matches.json": "390276c391d978b243cb91845945b80aad9154182a89472162f048e6b59c9604"
+  },
+  "fetched_on": "2026-11-02T05:31:44.577771+00:00",
+  "files": [
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg_license",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/License.md",
+      "publisher": "OWASP",
+      "sha256": "f088c87b313385c847183ee2759dd56378307b103d9e4870f77b67099616cfde",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/License.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-AUTH/MASTG-TEST-0326.md",
+      "publisher": "OWASP",
+      "sha256": "2f94a986ae0625ccdcfb0959a312289031d542d5642c681bee806cd21ca807d5",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-AUTH/MASTG-TEST-0326.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-AUTH/MASTG-TEST-0327.md",
+      "publisher": "OWASP",
+      "sha256": "58ac8a5ca3f017c78604a24408ec2d4b425ed3892a25271557270f0ee292c8ea",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-AUTH/MASTG-TEST-0327.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-AUTH/MASTG-TEST-0328.md",
+      "publisher": "OWASP",
+      "sha256": "18439b6baa74a09f9f6e6523c038269554e74b57db1c80c73cc4747aa6ccd592",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-AUTH/MASTG-TEST-0328.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-AUTH/MASTG-TEST-0329.md",
+      "publisher": "OWASP",
+      "sha256": "c295c0a3358e22ab9a7ebdb81c3d22a488dcc2d8a6cb49874d7ec8af6eddbdfb",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-AUTH/MASTG-TEST-0329.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-AUTH/MASTG-TEST-0330.md",
+      "publisher": "OWASP",
+      "sha256": "c3de433129335fce3a70b07ad884d2143ea811da9cbe85fd5681793da8411aa8",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-AUTH/MASTG-TEST-0330.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0222.md",
+      "publisher": "OWASP",
+      "sha256": "2a8ce17411fdd16c407fcf2d432e045d34985d24a83d35ecfd21120eb1d72425",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0222.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0223.md",
+      "publisher": "OWASP",
+      "sha256": "9c4e28fa16a1d5e598dd97ff96f265ec8d1ea13ba563dae87d98dc90a4a9ef69",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0223.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0245.md",
+      "publisher": "OWASP",
+      "sha256": "e47972715a73a8dffa96b0b95ce2ef57187698c847637a33cdafa580d1212f7e",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0245.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0272.md",
+      "publisher": "OWASP",
+      "sha256": "24d92f48bee4df1f6d4d04a75b1390997c2ca4922d2d17f176729486b9feb01b",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0272.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0274.md",
+      "publisher": "OWASP",
+      "sha256": "b38491a57cf435ebaa2cbf84ed80013f8bd5508b7bb62fb09df546c3815e0b9e",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0274.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0337.md",
+      "publisher": "OWASP",
+      "sha256": "e0934feb989944fad6c8c32c7e2f7a2a35942b215b87df76a6ce2f9cdc196736",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0337.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0339.md",
+      "publisher": "OWASP",
+      "sha256": "caffb8c8bf3f8de71bc916fc0a5a25684eeec16d23f36bc1b0f74bb1a7d9aab2",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0339.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0372.md",
+      "publisher": "OWASP",
+      "sha256": "b4b2baa4061fbb07235e9c8f5bf10088bf781cf40e2577fe7b34ddc449271fb4",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0372.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0374.md",
+      "publisher": "OWASP",
+      "sha256": "d4622e4f7e53e0441c2bb464e9a153098eda5c8c4bb817b77f94da5b3b52995c",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0374.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0375.md",
+      "publisher": "OWASP",
+      "sha256": "ce6f41bb8b52e2e2d4ab38aedcf291979dae30c965a1435e34dca3ece61b0419",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0375.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0382.md",
+      "publisher": "OWASP",
+      "sha256": "1a18060cea091d4938866b8a1752ddd12b777a2e3974556d4f375bddff0f2c7b",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0382.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0392.md",
+      "publisher": "OWASP",
+      "sha256": "39230b6c7bad430b4a7f274104ae8e887dd89506f624fa61a6e5d04bbdc618aa",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0392.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0398.md",
+      "publisher": "OWASP",
+      "sha256": "9132625fac95a31e99daec955b64c97c40964f7fb1b0bbb564c84405a26dbb23",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0398.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0399.md",
+      "publisher": "OWASP",
+      "sha256": "56fdfd5e4b69ca35d2c6a1071b6a5b240beed14eabce2736bb5aa34ba83bb7b5",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0399.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CODE/MASTG-TEST-0400.md",
+      "publisher": "OWASP",
+      "sha256": "8ebc724859669d32ef0468e8ba83d3c5fc7a8e2968b2fed30a095559d8bd9d28",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CODE/MASTG-TEST-0400.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0204.md",
+      "publisher": "OWASP",
+      "sha256": "72126d4e2791a5916425b3fb972fe0e256746cf2ee7206387bb72077c7226084",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0204.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0205.md",
+      "publisher": "OWASP",
+      "sha256": "08f52ea12bd6f3be3192e46452cd4f0e5901fffeeb225f7435de6c94e162744e",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0205.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0208.md",
+      "publisher": "OWASP",
+      "sha256": "7c303ed630772f567d9f8de3cebacb34dfd09f3f9c9d41b840b23407d54ad7c9",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0208.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0212.md",
+      "publisher": "OWASP",
+      "sha256": "99c4157d5b538115a644ca4533f741d9428f54ca394016741b678646c2abcbce",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0212.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0221.md",
+      "publisher": "OWASP",
+      "sha256": "2e071be8b0ac517c3c01e7cb7f189f9274d23839f625e28ad73afbe02aa69900",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0221.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0232.md",
+      "publisher": "OWASP",
+      "sha256": "b869f98bf87a6eed80ad87140c280610824e59b4ab7d57535e002c278c40e7f5",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0232.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0307.md",
+      "publisher": "OWASP",
+      "sha256": "a5f459f702402e1530dbee20f6d00fd08e900b4abfd0ed59a6e7ae126576c425",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0307.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0308.md",
+      "publisher": "OWASP",
+      "sha256": "6d656d244d3ce7b5b68996a1872579d0ada92589c02c5b47e35d04c5637453b3",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0308.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0309.md",
+      "publisher": "OWASP",
+      "sha256": "aad50333d4f4d14a6b11c8f5d71eefd962ff17589ed2e808a5a330f6195078d9",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0309.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0310.md",
+      "publisher": "OWASP",
+      "sha256": "939660efcd7a289403156ef4c2d697ce938a6452cc7ccbd26096806ab742ef3a",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0310.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0312.md",
+      "publisher": "OWASP",
+      "sha256": "bdd2efc883fefdb58d588d6be8168071db3a922f1fd434c8ef29a5a0791effde",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0312.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0350.md",
+      "publisher": "OWASP",
+      "sha256": "ec940596f0a56e6f31914b61dc1024e99e5377a95f4d983267dceaac6a778bd7",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-CRYPTO/MASTG-TEST-0350.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0217.md",
+      "publisher": "OWASP",
+      "sha256": "4cc3266355669b4955009442689db39d5709d1ef0208d8efb3ccded262b6fd2c",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0217.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0218.md",
+      "publisher": "OWASP",
+      "sha256": "0aff428575b7d9e26760611b4fdfc411e1a3ea082d6fadfec0660531ae5ba232",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0218.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0233.md",
+      "publisher": "OWASP",
+      "sha256": "aead9664c96cab1763169683a8b51fcb64b7a2c7c96633b77f62733069d558ab",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0233.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0234.md",
+      "publisher": "OWASP",
+      "sha256": "49d81399c87776370a9a71cc81ef48e505628d70df92061c7b13b8a8d8e576b3",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0234.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0235.md",
+      "publisher": "OWASP",
+      "sha256": "2384eeeaf4c0789519ac1e98334afb84896c8de159e797d54299ab2965b3309d",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0235.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0236.md",
+      "publisher": "OWASP",
+      "sha256": "c54771f139a14946015e3dd8e59183d0dbb66f51a54b2f826bdf9cb35d9252ee",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0236.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0237.md",
+      "publisher": "OWASP",
+      "sha256": "1f05ca8491df68ddb55e11c88d3209bb488da155ab7aa96ba9f339aead345798",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0237.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0238.md",
+      "publisher": "OWASP",
+      "sha256": "24b7bbfa39622ba56526dff6ec33df1ee43dc05278998d7543516ca48ac397b0",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0238.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0239.md",
+      "publisher": "OWASP",
+      "sha256": "77d69f20f4f7086d67c12c14b7bdcf1015a7e78719b09fb5d42d43e9bf179beb",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0239.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0242.md",
+      "publisher": "OWASP",
+      "sha256": "63fe5aa77b8554f5030697aa35ea159431a56c620c75c583046793819d537ed6",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0242.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0243.md",
+      "publisher": "OWASP",
+      "sha256": "53b6e5cf43672248fe3618d05b079c1a496632fb9c505b4a48d532dfc5d66846",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0243.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0244.md",
+      "publisher": "OWASP",
+      "sha256": "e078198ee0a9d072ab6087c02e9a34858be8012e22cb036a4ac063fa9d68611c",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0244.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0282.md",
+      "publisher": "OWASP",
+      "sha256": "b27d4de249468bde4bcc1d4a7dc0db4c71fa0520da2bdfae4030c9c50be137b7",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0282.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0283.md",
+      "publisher": "OWASP",
+      "sha256": "1be5b8b36c7cd6e1ddecf04fc8599776e465acf007950e269847e52944fbb004",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0283.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0284.md",
+      "publisher": "OWASP",
+      "sha256": "976cbd6d11f8b627087167b0e0caf2ccedb22d0c39228d3d16477919d3256f4f",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0284.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0285.md",
+      "publisher": "OWASP",
+      "sha256": "d509f5703442a9cda7b71c50b48b20de7b49396bf1a0e38136e430f11eacbe10",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0285.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0286.md",
+      "publisher": "OWASP",
+      "sha256": "ddf9744960c7fad670780c7ff2542a0ab9b979cdd8b586de12cf0b5c0fe83787",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0286.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0295.md",
+      "publisher": "OWASP",
+      "sha256": "65954a678dbf5a048e140e5c62ed3d6f61bdc7007c019d366f749233df9fb971",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-NETWORK/MASTG-TEST-0295.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0250.md",
+      "publisher": "OWASP",
+      "sha256": "b9bbfe07eea64d69542ac095bf959239984005c9b22634e14a56596a15bdabf6",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0250.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0251.md",
+      "publisher": "OWASP",
+      "sha256": "b2e0fbbabe27e802f3515c6db7cf3b4e9de28ada479751f61679452c54b94906",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0251.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0252.md",
+      "publisher": "OWASP",
+      "sha256": "6a22129b5fd735d8f314495fe76e15ad5a44eff354a1b226e8ff786382e3c78b",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0252.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0253.md",
+      "publisher": "OWASP",
+      "sha256": "6328a8fafc34bcafed534f95363d2f328e4a95c17b47cb4ed5e86ac2647fdcf7",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0253.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0258.md",
+      "publisher": "OWASP",
+      "sha256": "2bc05777dd561febbd21f07ac428875617da34ddfaacb904a383a017318743fe",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0258.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0289.md",
+      "publisher": "OWASP",
+      "sha256": "11c13452f03db642b4f0987bb4c3a8a0641c67cab403a1eff3b49af3ac7e1592",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0289.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0291.md",
+      "publisher": "OWASP",
+      "sha256": "58670519affd6bb5dc86d8721978e444ae27d0e0e20623f12474d7f25c46ed55",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0291.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0292.md",
+      "publisher": "OWASP",
+      "sha256": "eb33c70584d465d58ed26bfc12ae49f15bc6afea531b105b4db2ac1a1165b9a1",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0292.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0293.md",
+      "publisher": "OWASP",
+      "sha256": "30c232e6bbbcf6a399ff98165c76dbfa4140e187f53b7cad726c77d5a23517fa",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0293.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0294.md",
+      "publisher": "OWASP",
+      "sha256": "d5efb29579a304cf67bc5218e749cb2b9dd5229c7f4f2f0cd2044ff00049fe99",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0294.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0315.md",
+      "publisher": "OWASP",
+      "sha256": "f33ca24e14dfe416122b34b3a3bd348eddd306dde12d3e1578232c65d7f81f30",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0315.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0316.md",
+      "publisher": "OWASP",
+      "sha256": "61afa718799c0077eb6d8283e3d99506e51eee31351bffb824dd52cf8f30b1e6",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0316.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0320.md",
+      "publisher": "OWASP",
+      "sha256": "1796146f045c9782f32e9a2661bbea5dae5cb3d50241bb68ec61cd8a48d18f59",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0320.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0334.md",
+      "publisher": "OWASP",
+      "sha256": "000db50331c6de55940d6035f422038ac49eae71636414c76df038eaa6cd9832",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0334.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0340.md",
+      "publisher": "OWASP",
+      "sha256": "708260108474d6ee0554dab63a0250d296eaa12c949fe70ee5da226920e7473e",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0340.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0355.md",
+      "publisher": "OWASP",
+      "sha256": "e9d55d6ac459d050d80aad80af9922de5ea0b3738527fc7d9e1f392b1ff2dc7a",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0355.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0356.md",
+      "publisher": "OWASP",
+      "sha256": "40696bce703f3e5c65d46f1a59958a24cd6780f6bf07368f7c98b2eceb7b8f11",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0356.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0357.md",
+      "publisher": "OWASP",
+      "sha256": "024d2a9e04b192573978ea083096d33d730ca881a62b889d53c886fd996b6d97",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0357.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0364.md",
+      "publisher": "OWASP",
+      "sha256": "f17caca17ff93c22b1f9ae5cd8110857634ebed7c76f3ab640333e2b1fbbe1ba",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0364.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0365.md",
+      "publisher": "OWASP",
+      "sha256": "fe55955c9ebca03a0d694f1daa8e3a4f2a3b76a22574d605ebd8ba98987585d9",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0365.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0366.md",
+      "publisher": "OWASP",
+      "sha256": "5964d7364ab057d07f3632eb65b48fc09804b8c8e47033e6155205458860d96b",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0366.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0381.md",
+      "publisher": "OWASP",
+      "sha256": "45e6e174560cc36b11b9a156eceed60ead4ea619f327f1dc41e7382527c4f00e",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0381.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0393.md",
+      "publisher": "OWASP",
+      "sha256": "c68ecfc94ad6af1565dfd1d59ace547b1209a6fbb79758e6d35f7fdfec42b299",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0393.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0394.md",
+      "publisher": "OWASP",
+      "sha256": "856f226a42e906adcf7ea0b1901f9852fa2bf2ef74f28344052053554ba32fe0",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PLATFORM/MASTG-TEST-0394.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0206.md",
+      "publisher": "OWASP",
+      "sha256": "351f90eac8df248b25953bf1d66a13eeb0fb51d3d8991338ec7a60ad80ad3232",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0206.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0254.md",
+      "publisher": "OWASP",
+      "sha256": "26dd6e8373a6e8fa18ce8393a445ea2e36c0c01d09a8458e17dd232b4cd9faa6",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0254.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0255.md",
+      "publisher": "OWASP",
+      "sha256": "a3491bf0b4c5e7ae0a968dfff21d96933c304498adf4325b2a3431bfdb238514",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0255.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0256.md",
+      "publisher": "OWASP",
+      "sha256": "c262779080758ab6e632490d923ec4a8b05717caf00560f349573980f37e6ebf",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0256.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0257.md",
+      "publisher": "OWASP",
+      "sha256": "69b826b49e7ac808e21d7007e49ed5b85b2e8b73f4df62c75aa1b692c5d08de7",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0257.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0318.md",
+      "publisher": "OWASP",
+      "sha256": "fe3f0ea07eff6314d0b7c0ce930da6606dacd338d45a432526c0a9e7fb2e10ab",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0318.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0319.md",
+      "publisher": "OWASP",
+      "sha256": "95a4de979222f6bcdea46408574a0a1d46f30f384ae7a81cd8af5f003701bc17",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-PRIVACY/MASTG-TEST-0319.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0224.md",
+      "publisher": "OWASP",
+      "sha256": "a6999e4b8e91a854a8ef606b1a959c18b0ada20ecd90559f30d9a5457c56f698",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0224.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0225.md",
+      "publisher": "OWASP",
+      "sha256": "15675f2743a7db5de769e68cf60d62b0ecda99d92c2bbac205693b5ad8d2a6c2",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0225.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0226.md",
+      "publisher": "OWASP",
+      "sha256": "1ea3148c70ffa68b3d28e4d29e15d0b5e621f2d7172f38daa70b7b89bd568c3a",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0226.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0227.md",
+      "publisher": "OWASP",
+      "sha256": "828c04ecea428b2de5f66c34b24729f3559b6f58bfdc1432e23f4a868b8e3cdf",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0227.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0247.md",
+      "publisher": "OWASP",
+      "sha256": "be5cba6c74d87b3573bfa84cc55529a680c489bfb96fe3cec7fdbf174e0c17cc",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0247.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0249.md",
+      "publisher": "OWASP",
+      "sha256": "2a4eed2a8543049d90bd7fc54a7401167c95fdc6a7823e814bc955cabdc13186",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0249.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0263.md",
+      "publisher": "OWASP",
+      "sha256": "aa5b9664183859156887b001f2edc5f4f6a89c93b0221a12d3b6f9474f1f6561",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0263.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0264.md",
+      "publisher": "OWASP",
+      "sha256": "7f7c886048928f2de24ff48c41f42d25769a9bcbbd45806294cbe7d485d1366c",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0264.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0265.md",
+      "publisher": "OWASP",
+      "sha256": "edcb9a1eabad10f22af2ef60c724dc6455bb33d9a932ab5ddf1ae634ae85ee13",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0265.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0288.md",
+      "publisher": "OWASP",
+      "sha256": "dc3b98bec8119bda5eb7af246de3e09463617c5059ff4b2d7ffd2e810424f05b",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0288.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0324.md",
+      "publisher": "OWASP",
+      "sha256": "74e57a79c2efc592ce28427bb794ae7defa7de2cec0ce373b3736949310b7d3d",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0324.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0325.md",
+      "publisher": "OWASP",
+      "sha256": "f2eb1a5d628e96c73b4a887694718d814da7512babff13ce96197f123e13e210",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0325.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0338.md",
+      "publisher": "OWASP",
+      "sha256": "abfddb172195287efdf866310829454b237ef83d34eb449213c98d937cfa9055",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0338.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0341.md",
+      "publisher": "OWASP",
+      "sha256": "5fd0dd5dfd5f67742b01e0fa8598360c4a32a4941cbf8126844e22ec272b95d4",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0341.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0351.md",
+      "publisher": "OWASP",
+      "sha256": "f8a87a0ae9b901e6b9b4f4d5b65491cf7d6e0191bb704b4184f7985829b107bb",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0351.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0352.md",
+      "publisher": "OWASP",
+      "sha256": "f2db57f845977b0d9e263c7d562ff6963c203efd41ad7732d22654e5aa425c8a",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0352.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0353.md",
+      "publisher": "OWASP",
+      "sha256": "591563568d4c9f1c61000dc8e67196b4f9eb68457bafe986e53245747795508a",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0353.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0368.md",
+      "publisher": "OWASP",
+      "sha256": "22e8d9cfb549233cdb73c4fcbea29803ea83960ab0e9434105279f9351372dd2",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0368.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0369.md",
+      "publisher": "OWASP",
+      "sha256": "3250e57c1115ee19e4c2312499bccce737d8c3ee1e77722ffbd264c8b20c1b12",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-RESILIENCE/MASTG-TEST-0369.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0200.md",
+      "publisher": "OWASP",
+      "sha256": "6f0d0024423576d7a4f27aea993a5a97e8f2272820084039f6f6e21b266b8cef",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0200.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0201.md",
+      "publisher": "OWASP",
+      "sha256": "4130a5fd7b03b84eb1aec1d3a560805520a3df72c28ce00660540fe35aa6f72d",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0201.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0202.md",
+      "publisher": "OWASP",
+      "sha256": "4a0b3c0f5759c109e176b00e2cc776dc14364241aae905bcd1c5f491c9938aa6",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0202.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0203.md",
+      "publisher": "OWASP",
+      "sha256": "4f2e5f6cf49d1f06228fa9d29750add9a94a15c9c0e983bd31bb52c7133d1a0c",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0203.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0207.md",
+      "publisher": "OWASP",
+      "sha256": "18a0b0529ff550f15efff2f10b28773edcb08a7b24d889f3dcf2e2fec7934768",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0207.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0216.md",
+      "publisher": "OWASP",
+      "sha256": "c0670e79d4615e9b07abaffc743f26e3ce9f98037c3333a82d3c38fb237ed71a",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0216.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0231.md",
+      "publisher": "OWASP",
+      "sha256": "99cc531906aeb00f3944e9af31cceed5cfd90eead8241d15816655ad261eeaad",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0231.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0262.md",
+      "publisher": "OWASP",
+      "sha256": "061bed2b273feb4990c2952b3d629c1805c91c3021acfc2a416d35d00ce1d155",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0262.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0287.md",
+      "publisher": "OWASP",
+      "sha256": "9fd8bd56213c2fc6f0d1be4d2d69eb65f73db45e066e8bc110289b145ff51aec",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0287.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0304.md",
+      "publisher": "OWASP",
+      "sha256": "359a5d30b8b1eff2aa3338ef55d989107b80b64a27d68481ad446d5d35cb88bd",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0304.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0305.md",
+      "publisher": "OWASP",
+      "sha256": "12994861f183a8fb33f937cc1498bccbf361b59d266a9311e875f4c850bf4dc4",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0305.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0306.md",
+      "publisher": "OWASP",
+      "sha256": "20209110be7c81c01449bc4ad1a8cb7bd5dc65ba8e7544752df848d74f5d60fd",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests-beta/android/MASVS-STORAGE/MASTG-TEST-0306.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-AUTH/MASTG-TEST-0017.md",
+      "publisher": "OWASP",
+      "sha256": "e972d124ebe2da879a88d66c5b561492955bcc2aa6224375576b14d146d0dfaf",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-AUTH/MASTG-TEST-0017.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-AUTH/MASTG-TEST-0018.md",
+      "publisher": "OWASP",
+      "sha256": "7333cdd9004c55567ed00559c0b79d71f1ffd43b50182fd65e93bdde39136de0",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-AUTH/MASTG-TEST-0018.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CODE/MASTG-TEST-0002.md",
+      "publisher": "OWASP",
+      "sha256": "f74943f2c6b613aaa5812387a16b868a8c4516f9b095a3b5d321449da14d8b47",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CODE/MASTG-TEST-0002.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CODE/MASTG-TEST-0025.md",
+      "publisher": "OWASP",
+      "sha256": "093766130a267bce807407c757a57a7988bd055eb4989cdfc705443d446ade83",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CODE/MASTG-TEST-0025.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CODE/MASTG-TEST-0026.md",
+      "publisher": "OWASP",
+      "sha256": "8288c9ca4df2284339b2ab500a791147204ad72e0b54b179b0d2699c8cb68a35",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CODE/MASTG-TEST-0026.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CODE/MASTG-TEST-0027.md",
+      "publisher": "OWASP",
+      "sha256": "592ba7142bf75035630daad3063bf528183ccc832441421f9b77665e0289cc5b",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CODE/MASTG-TEST-0027.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CODE/MASTG-TEST-0034.md",
+      "publisher": "OWASP",
+      "sha256": "f62ace28f9253e9a67a044ee960c2994536aff751ebf622c0b7c88dcef62b5d7",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CODE/MASTG-TEST-0034.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CODE/MASTG-TEST-0036.md",
+      "publisher": "OWASP",
+      "sha256": "acfc60e1466f0a5768ae6f171a80f3965ee50144f6095516d6cb914603406440",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CODE/MASTG-TEST-0036.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CODE/MASTG-TEST-0042.md",
+      "publisher": "OWASP",
+      "sha256": "3b19a194d3f63a79b51f26729bfb4c95cfa9545a27a0a890c877175f7035e678",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CODE/MASTG-TEST-0042.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CODE/MASTG-TEST-0043.md",
+      "publisher": "OWASP",
+      "sha256": "eddb8a692a1b8bef3e3f8f43c9ee60b41d8f28fd58c1784cdc44b85b3a8387fa",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CODE/MASTG-TEST-0043.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CODE/MASTG-TEST-0044.md",
+      "publisher": "OWASP",
+      "sha256": "3b8626127e33aae9490c497fa32b91435d62acadc69457ae6f94fe1704f40b33",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CODE/MASTG-TEST-0044.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CRYPTO/MASTG-TEST-0013.md",
+      "publisher": "OWASP",
+      "sha256": "fcbd43f7c7db9360baa2cedfe1c464d8b73540c58ec3494890934bf05be187a6",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CRYPTO/MASTG-TEST-0013.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CRYPTO/MASTG-TEST-0014.md",
+      "publisher": "OWASP",
+      "sha256": "cbc570170b69f787037c18196c26b52556f01939dab53da7a491e903d124678c",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CRYPTO/MASTG-TEST-0014.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CRYPTO/MASTG-TEST-0015.md",
+      "publisher": "OWASP",
+      "sha256": "4b8671e521a2634b9b3f36e689da4d62d670b15fc151c32ce15087ac5b192bb3",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CRYPTO/MASTG-TEST-0015.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-CRYPTO/MASTG-TEST-0016.md",
+      "publisher": "OWASP",
+      "sha256": "7c6a73378b82297290476ea3304822981830af07b629b9cf324045a09f6adff3",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-CRYPTO/MASTG-TEST-0016.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-NETWORK/MASTG-TEST-0019.md",
+      "publisher": "OWASP",
+      "sha256": "3d71c0d2c7ba6c075191148145e5d2f2eb838fc53629a4f0ca3da68e7bb845e8",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-NETWORK/MASTG-TEST-0019.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-NETWORK/MASTG-TEST-0020.md",
+      "publisher": "OWASP",
+      "sha256": "176647d2f39003a54f7e86e2223f9d728cd6e50dd0a46f199131650f62915ed8",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-NETWORK/MASTG-TEST-0020.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-NETWORK/MASTG-TEST-0021.md",
+      "publisher": "OWASP",
+      "sha256": "e5dfdc14e28ac0667f076575b2a062dfec013ffa964f828a6bd8334a66c5436d",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-NETWORK/MASTG-TEST-0021.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-NETWORK/MASTG-TEST-0022.md",
+      "publisher": "OWASP",
+      "sha256": "a142372737ae40ad1ca1cf06c047d6cde86920a50b1d83e631945d1daba8a440",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-NETWORK/MASTG-TEST-0022.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-NETWORK/MASTG-TEST-0023.md",
+      "publisher": "OWASP",
+      "sha256": "2b0aded137162b291030868729f26972f38513ba5df52f975028a02dfa2127a7",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-NETWORK/MASTG-TEST-0023.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0007.md",
+      "publisher": "OWASP",
+      "sha256": "e962483ba5476bd1f7b631c4ecf3a8efa261943bbee2f9a9ee7048c64fc3cc3e",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0007.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0008.md",
+      "publisher": "OWASP",
+      "sha256": "b8d25a40e9cc580238bb0a67f6ba03a2576a304e6667523b816cbc24a62c8e68",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0008.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0010.md",
+      "publisher": "OWASP",
+      "sha256": "58ce9950f66a18b233ad21dd8b3b83a7f1db9bff64a01417d834c982735f5a29",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0010.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0024.md",
+      "publisher": "OWASP",
+      "sha256": "58fb1e612e339f60eba888db4c844fe1bfba2abc263337da02a93b04cc14e4d9",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0024.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0028.md",
+      "publisher": "OWASP",
+      "sha256": "0dbf92e272301d3079b8db378a74093ee5c5d2df9a1482e0c39092eb6bfcf884",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0028.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0029.md",
+      "publisher": "OWASP",
+      "sha256": "20faeefa371c03ad7e3ea666531499f11fd7a54f43396228ed68f2c55a8afd4f",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0029.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0030.md",
+      "publisher": "OWASP",
+      "sha256": "6e650902060c0f7a855f8147ab61eaac89a5507adb51c87e037a540188717d11",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0030.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0031.md",
+      "publisher": "OWASP",
+      "sha256": "449dca453052a618d821b4fbeb9b3efac4a0f0ce394fc06644520fdc530cdd18",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0031.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0032.md",
+      "publisher": "OWASP",
+      "sha256": "d6db0bc1fe8e1db2c5670f1f1f424f262b74b1ce3bf3caecc532b71bcd14ceb1",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0032.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0033.md",
+      "publisher": "OWASP",
+      "sha256": "fbba8f01e9dcca911b295dc29df1732b2afc1766919c4d9e06133287d5ca755a",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0033.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0035.md",
+      "publisher": "OWASP",
+      "sha256": "c771e839ef3f61b5638a1941b7e52fc547d403bc706d3bd29a9834bb73addce6",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0035.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-PLATFORM/MASTG-TEST-0037.md",
+      "publisher": "OWASP",
+      "sha256": "14dd907c8aa6fca6d8b45178369b1d0a29d83515748990583f1d2e9f530852d4",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-PLATFORM/MASTG-TEST-0037.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-RESILIENCE/MASTG-TEST-0038.md",
+      "publisher": "OWASP",
+      "sha256": "39e632f325bb2a2cec16a2b21bc624c58b9a39b21a35864a00d93c4648a4ee8a",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-RESILIENCE/MASTG-TEST-0038.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-RESILIENCE/MASTG-TEST-0039.md",
+      "publisher": "OWASP",
+      "sha256": "35dd5d04daa9c77e40c1f4478dd92b1b614982315346ec3afb79666be0a41a7d",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-RESILIENCE/MASTG-TEST-0039.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-RESILIENCE/MASTG-TEST-0040.md",
+      "publisher": "OWASP",
+      "sha256": "ed486e0d3cdcf1c5b42ca059cf1f89edc964d2c68f192691d482cdb2d690f570",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-RESILIENCE/MASTG-TEST-0040.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-RESILIENCE/MASTG-TEST-0041.md",
+      "publisher": "OWASP",
+      "sha256": "72e0c24dba18e31a402469fd6a9aa54b82320f3295d34644e8942d62a8c0f1cb",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-RESILIENCE/MASTG-TEST-0041.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-RESILIENCE/MASTG-TEST-0045.md",
+      "publisher": "OWASP",
+      "sha256": "452f1cd8e7c5fcf43765bfbdd524c3777c8c05707da4a7fecd776a2d51379e05",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-RESILIENCE/MASTG-TEST-0045.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-RESILIENCE/MASTG-TEST-0046.md",
+      "publisher": "OWASP",
+      "sha256": "624889afa9f2e04bc660e3b9dc10ad367de203eca0daef1ca634a2d37c82160c",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-RESILIENCE/MASTG-TEST-0046.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-RESILIENCE/MASTG-TEST-0047.md",
+      "publisher": "OWASP",
+      "sha256": "33d683c816e0a652e8685eea74cd0e5865ddd88a2023b8e35c2c66583bfee0fe",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-RESILIENCE/MASTG-TEST-0047.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-RESILIENCE/MASTG-TEST-0048.md",
+      "publisher": "OWASP",
+      "sha256": "96e487c87cb1fe1d588f051c878c5c85690a4122018ea6b3015504ae877f9d32",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-RESILIENCE/MASTG-TEST-0048.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-RESILIENCE/MASTG-TEST-0049.md",
+      "publisher": "OWASP",
+      "sha256": "12972ec3aa24da5eb1c7217748bb337c8487b126ea2e70a58a72e75e6a4f4b43",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-RESILIENCE/MASTG-TEST-0049.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-RESILIENCE/MASTG-TEST-0050.md",
+      "publisher": "OWASP",
+      "sha256": "99d3bfbb6be40319cee567e338115c8e5a65047bf5574184921c682a0a7cb483",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-RESILIENCE/MASTG-TEST-0050.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-RESILIENCE/MASTG-TEST-0051.md",
+      "publisher": "OWASP",
+      "sha256": "faf5666b7fbc878c5de62ba1a792d9ad3969b687ee6b621864156645254cf727",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-RESILIENCE/MASTG-TEST-0051.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-STORAGE/MASTG-TEST-0001.md",
+      "publisher": "OWASP",
+      "sha256": "fbe5931e942d0ded7008795a8ec96fb29cc41e0524657342081ee1dadabe289b",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-STORAGE/MASTG-TEST-0001.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-STORAGE/MASTG-TEST-0003.md",
+      "publisher": "OWASP",
+      "sha256": "1a746682976f5c9704954ac398f40249374019290cc1027c429c91a70cbb8608",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-STORAGE/MASTG-TEST-0003.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-STORAGE/MASTG-TEST-0004.md",
+      "publisher": "OWASP",
+      "sha256": "16e7f86a6e1b98afb5ca23eb782ec81805b64096553032578ce7de387b7207bd",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-STORAGE/MASTG-TEST-0004.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-STORAGE/MASTG-TEST-0005.md",
+      "publisher": "OWASP",
+      "sha256": "6834f447a21ec7ac881f558b5c33c1ddcf2cd10e47809f5d3cfd054d68d6028d",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-STORAGE/MASTG-TEST-0005.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-STORAGE/MASTG-TEST-0006.md",
+      "publisher": "OWASP",
+      "sha256": "dbdea8a93a46bddbf3cb5b07834e039c5ea09ac9821283a09be12d39e94f7164",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-STORAGE/MASTG-TEST-0006.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-STORAGE/MASTG-TEST-0009.md",
+      "publisher": "OWASP",
+      "sha256": "d844e33e91bda70f8d401a2e30c5941525a54dd5fd815279a201fef6bb728e97",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-STORAGE/MASTG-TEST-0009.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-STORAGE/MASTG-TEST-0011.md",
+      "publisher": "OWASP",
+      "sha256": "6a77216bbd0417b4c758bb56b484232b4fac9c1f6130904be17aaccc4b206a96",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-STORAGE/MASTG-TEST-0011.md"
+    },
+    {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "kind": "mastg",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/mastg/tests/android/MASVS-STORAGE/MASTG-TEST-0012.md",
+      "publisher": "OWASP",
+      "sha256": "e08d8c4b8552a355d923681f78a67ee339fff42972de00a7bae999525a09a6d0",
+      "url": "https://github.com/OWASP/mastg/blob/8bee312ba8fa45f7d617f0d806ac14920f2ad3d0/tests/android/MASVS-STORAGE/MASTG-TEST-0012.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe_license",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/License.md",
+      "publisher": "OWASP",
+      "sha256": "f088c87b313385c847183ee2759dd56378307b103d9e4870f77b67099616cfde",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/License.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-AUTH/MASWE-0018.md",
+      "publisher": "OWASP",
+      "sha256": "c7904aa89903201aed0bd2468b0725aa954030807592475572ca3a4d93c6be20",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-AUTH/MASWE-0018.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-AUTH/MASWE-0019.md",
+      "publisher": "OWASP",
+      "sha256": "7e649d984a49e07ae6f49e86e5773e425e3aac5b300ec2d7e52a8ba9fa971327",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-AUTH/MASWE-0019.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-AUTH/MASWE-0020.md",
+      "publisher": "OWASP",
+      "sha256": "897aa84a47523ccda7995a5032854555f2ae136067135f231a274f774d1e19fb",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-AUTH/MASWE-0020.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-AUTH/MASWE-0021.md",
+      "publisher": "OWASP",
+      "sha256": "b254422d66d97765fcf46da796e3223a485aa7f82f3a8f2384c80688c8db07fe",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-AUTH/MASWE-0021.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-AUTH/MASWE-0022.md",
+      "publisher": "OWASP",
+      "sha256": "1610b6e1118d110792efefa51d7806e3f215ee6bc3a3edaea31bdc4e1dd87be0",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-AUTH/MASWE-0022.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-AUTH/MASWE-0023.md",
+      "publisher": "OWASP",
+      "sha256": "74ca9ec1517c723a5047dde72bc11271e1249df7ecdd5423d667ab7959ca535d",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-AUTH/MASWE-0023.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-AUTH/MASWE-0024.md",
+      "publisher": "OWASP",
+      "sha256": "57d0bc276eb54ff771637eff64a9b941cccd89777a10adcbdb43875c64bcb55d",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-AUTH/MASWE-0024.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-AUTH/MASWE-0025.md",
+      "publisher": "OWASP",
+      "sha256": "822893061dc38cdf7ad1eabae4fc325ae8657133fd252dced58208cc6a58ad6e",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-AUTH/MASWE-0025.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CODE/MASWE-0041.md",
+      "publisher": "OWASP",
+      "sha256": "19e4707eb0183efaa90e532d5b6224f455bfa9356a49a3474d95fac6c61ae57c",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CODE/MASWE-0041.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CODE/MASWE-0042.md",
+      "publisher": "OWASP",
+      "sha256": "9b0505729a87dbea95d6c721ff7c4d344f0b84a4336d71f4474b1c7f67a16e06",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CODE/MASWE-0042.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CODE/MASWE-0043.md",
+      "publisher": "OWASP",
+      "sha256": "4f4be383a5eea38c688789089e8062c36a1c805aa70b2ef643578017f568a126",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CODE/MASWE-0043.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CODE/MASWE-0044.md",
+      "publisher": "OWASP",
+      "sha256": "69b73fe81f49355175186798fa17c9c82dcbed9125b7d8973582864175b6d070",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CODE/MASWE-0044.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CODE/MASWE-0045.md",
+      "publisher": "OWASP",
+      "sha256": "e47f548280efce614a6f0829679e8b83d3e9d0c8fabbf3d0e4d11fb44f029ff3",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CODE/MASWE-0045.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CODE/MASWE-0046.md",
+      "publisher": "OWASP",
+      "sha256": "56a1e7f0bc649c0ad1391a06816b56becbc7e4987a6e51df41ad5d8802122367",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CODE/MASWE-0046.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CODE/MASWE-0047.md",
+      "publisher": "OWASP",
+      "sha256": "bc8823968c8f780b48053e57804deeceee16ee3503b191a9ecb53b30e3f29cc4",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CODE/MASWE-0047.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CODE/MASWE-0048.md",
+      "publisher": "OWASP",
+      "sha256": "4027be9e564cb7a9378c5f95514468ac64ee6d661cd470cf0e9d15fdbc39125c",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CODE/MASWE-0048.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CODE/MASWE-0049.md",
+      "publisher": "OWASP",
+      "sha256": "4992f233d02eec07d01e163d9013bf1b62361d9f391a18ca23e427e036c5af4e",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CODE/MASWE-0049.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CODE/MASWE-0050.md",
+      "publisher": "OWASP",
+      "sha256": "e4f8927d9cd354bd78f1c0c622ab8d7b05a833a7aeafeb03707b98afae2ad2c4",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CODE/MASWE-0050.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CRYPTO/MASWE-0007.md",
+      "publisher": "OWASP",
+      "sha256": "b40d943a9c1b5f23998ae1e9ab64cecc0023fb4bc495f6c9501a63ec521a68cb",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CRYPTO/MASWE-0007.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CRYPTO/MASWE-0008.md",
+      "publisher": "OWASP",
+      "sha256": "842f0019743a964772ff9e900bb50aff5152d20151a7bacc0f7bea7d650d4b0b",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CRYPTO/MASWE-0008.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CRYPTO/MASWE-0009.md",
+      "publisher": "OWASP",
+      "sha256": "8f71e00554298572defe8c80a2ec710ec772decf89ff28285e04f4f2b26bd139",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CRYPTO/MASWE-0009.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CRYPTO/MASWE-0010.md",
+      "publisher": "OWASP",
+      "sha256": "cf6bbea918a653708d6d314d3ac19ce3aff68c448f6345960e1ce7824bf5f625",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CRYPTO/MASWE-0010.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CRYPTO/MASWE-0011.md",
+      "publisher": "OWASP",
+      "sha256": "dc047ccf532bbef41f712222be9b91e75efc88aa1c424be2f34d1f92ea47e6cb",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CRYPTO/MASWE-0011.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CRYPTO/MASWE-0012.md",
+      "publisher": "OWASP",
+      "sha256": "e6920522cede1338e1b7590823079cd56463f4d83f4d1605f4d1a7b02d328421",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CRYPTO/MASWE-0012.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CRYPTO/MASWE-0013.md",
+      "publisher": "OWASP",
+      "sha256": "f74fa9d59b46d21bcef1d663d2573f040a491c0ac405e42d1a03f05bd0a70147",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CRYPTO/MASWE-0013.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CRYPTO/MASWE-0014.md",
+      "publisher": "OWASP",
+      "sha256": "9880af0fe6dab11a6c59594de4ebbc22a3f709f0602a549e213c8279f0eab185",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CRYPTO/MASWE-0014.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CRYPTO/MASWE-0015.md",
+      "publisher": "OWASP",
+      "sha256": "5168a608d580a34e76ba75ad709796830e061c2a620bfb8c5af682594ddc3cf2",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CRYPTO/MASWE-0015.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CRYPTO/MASWE-0016.md",
+      "publisher": "OWASP",
+      "sha256": "e101f158adf5a407975bb80d9a5df553fe0291f028278e4dc17939ac6d92c10d",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CRYPTO/MASWE-0016.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-CRYPTO/MASWE-0017.md",
+      "publisher": "OWASP",
+      "sha256": "bddc3e2e4abe27bce8d58d9800e298b81b1fcfc1a0b55da97c9175cf0315fff8",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-CRYPTO/MASWE-0017.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-NETWORK/MASWE-0026.md",
+      "publisher": "OWASP",
+      "sha256": "9fc0a97c811a333b5e0d97fa2df16bcb239d477790505524d4edbda936fc6ce9",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-NETWORK/MASWE-0026.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-NETWORK/MASWE-0027.md",
+      "publisher": "OWASP",
+      "sha256": "8e70a054a1c8b5eefcf53b00629811b702e0479cb48960ffe91bdce1e87be526",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-NETWORK/MASWE-0027.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-NETWORK/MASWE-0028.md",
+      "publisher": "OWASP",
+      "sha256": "9bed031fd7c9dfb6bc1ecbd54b71344f2d327ca0844d68a5bd528db61d91d011",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-NETWORK/MASWE-0028.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0029.md",
+      "publisher": "OWASP",
+      "sha256": "28b0570cca392e46147a4887ebf0d903f2043d9824b6a593078c2dcb42284650",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0029.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0030.md",
+      "publisher": "OWASP",
+      "sha256": "1a500e13b173a76c30e95370b93adfc63e6680e4ecbf89478c54bac13ea8dc60",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0030.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0031.md",
+      "publisher": "OWASP",
+      "sha256": "2f097da17e206fb166f514a5d4770d017453d0439715e13f3e21f0d45b7935f3",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0031.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0032.md",
+      "publisher": "OWASP",
+      "sha256": "07cb6f1596db822857632049a34a4de97c9551502662daeb0722cc4fd6fcc7d1",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0032.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0033.md",
+      "publisher": "OWASP",
+      "sha256": "a2c475764c9409531c75ab9df05362a040858608b298b708e035871029c21b15",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0033.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0034.md",
+      "publisher": "OWASP",
+      "sha256": "719e147f592bbdfe50467b384ed7a24f37a277fa610f056b92acba4e1899d705",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0034.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0035.md",
+      "publisher": "OWASP",
+      "sha256": "80c93779fc89aa7579dc95e4ee16e7bf7eb8e1d3b262604a235b2e0bb610bf9f",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0035.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0036.md",
+      "publisher": "OWASP",
+      "sha256": "7e0eb84a16212fd484b029cfb94b36bab278790ec23294ea398e885857c6c532",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0036.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0037.md",
+      "publisher": "OWASP",
+      "sha256": "b9fdd9cf1d648c828234c299299af342c2e52d2ee2df3dbdc0664ed69ca6656b",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0037.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0038.md",
+      "publisher": "OWASP",
+      "sha256": "d03f1862df1c1ed948bf347a46ebced66cb91992946af338a192a5869b0cba69",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0038.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0039.md",
+      "publisher": "OWASP",
+      "sha256": "5429f17385ec93c74472ef5070b390ff0681f9dd6f5fab12fbf1d34c1cdd880a",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0039.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PLATFORM/MASWE-0040.md",
+      "publisher": "OWASP",
+      "sha256": "7e3f27078626f46a21432be23ced4faa4b7f7ff85e734c88b9e4df5fdd59c993",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PLATFORM/MASWE-0040.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0066.md",
+      "publisher": "OWASP",
+      "sha256": "fc1a96ac7c3c91583b2f99c5fced9bb35f6a6c6a8fac1f2543f337e8809f0a34",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0066.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0067.md",
+      "publisher": "OWASP",
+      "sha256": "05435823d86f0e88ec8210fd92fe671c95648e8455fe1b1ec4121b1a6605afb0",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0067.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0068.md",
+      "publisher": "OWASP",
+      "sha256": "ee0e4204575f4e46a5953480e0e1525aeea195ea936b0d4a61ea4770e1a02e7b",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0068.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0069.md",
+      "publisher": "OWASP",
+      "sha256": "1b09a069a5373c1769168e243515ff9149e7c2574b1f437f55adea508b785ca9",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0069.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0070.md",
+      "publisher": "OWASP",
+      "sha256": "b6d6de5f55963f8128991d96c7fc2681297478449e3e5d4452db0b49d64e5e01",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0070.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0071.md",
+      "publisher": "OWASP",
+      "sha256": "0944845218772c2d676c94905446a2a467bb4297da8591a76b259b263722e6a6",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0071.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0072.md",
+      "publisher": "OWASP",
+      "sha256": "7e59f4f2eb38126d947426a4f07c682bbbefac87f8c83575a2fb64f12eaa5317",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0072.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0073.md",
+      "publisher": "OWASP",
+      "sha256": "fee54e5d2bef37c35bd8589172592046316426d8893cdc980c91d705e52b1fb2",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0073.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0074.md",
+      "publisher": "OWASP",
+      "sha256": "faae9ee86f5d21c8ba3ba3065bda8bab44c33153c2497ebca7ea52274ff4253a",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0074.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0075.md",
+      "publisher": "OWASP",
+      "sha256": "4671de6a686ff47a0a1fe21618954115c5884f6cf6763804b4e037d531e64b79",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0075.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0076.md",
+      "publisher": "OWASP",
+      "sha256": "39ffa8bde38cab51217eee4e3fe6e97f4f2503120205c375ea26f04bd7c6034e",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0076.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0077.md",
+      "publisher": "OWASP",
+      "sha256": "52b3fad1c2e09abf61bc9c640232a6b58b0e9f3cfdee05ca177285573d71fb55",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0077.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-PRIVACY/MASWE-0078.md",
+      "publisher": "OWASP",
+      "sha256": "511c815f99064bcfe33fd618d5d846b23f1d37f57901c7b3894054b38d87bc3e",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-PRIVACY/MASWE-0078.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0051.md",
+      "publisher": "OWASP",
+      "sha256": "f7fa24a4857de50aa2ed757d593fc82581612590934a64ef900307ce224044a1",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0051.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0052.md",
+      "publisher": "OWASP",
+      "sha256": "3499f60e18f9d93c52225f34da610cd31dbfe757edd789fdf10b7896dfde36ff",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0052.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0053.md",
+      "publisher": "OWASP",
+      "sha256": "9216f24f36e2af4c240b858a66a68606dd0b31a8c97d197dc6fc5a32f675b10e",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0053.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0054.md",
+      "publisher": "OWASP",
+      "sha256": "bdc9545ba0b4a66da57356962d68bf0e39cbe0421ef691f7f55158f832c50c43",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0054.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0055.md",
+      "publisher": "OWASP",
+      "sha256": "bde7f0d45cdac4d8fcf216b56b232003920b5709d8913b8c36e42658a05aadab",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0055.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0056.md",
+      "publisher": "OWASP",
+      "sha256": "dcb2a290cc22bb4a85f586f896f53d44edfe3eea9c7dce0c97e8d0e9fed176f6",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0056.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0057.md",
+      "publisher": "OWASP",
+      "sha256": "1b7c61305e5e219eac2a8ff8ddd9d01473b3e9a73ad0d2379ac0bfcc04b018cc",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0057.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0058.md",
+      "publisher": "OWASP",
+      "sha256": "2e3dc7de300805a522ab9ae684bfc9de7223c8b8ec34a0e97a0d6f9403a468dd",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0058.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0059.md",
+      "publisher": "OWASP",
+      "sha256": "9a7c60a09653697895a57624c498e0ec9825ccaf87772471e440dedbcb8746ac",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0059.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0060.md",
+      "publisher": "OWASP",
+      "sha256": "a29ff3a879c4d76edc06cae13632582e2d22301fb310722e4a4a1bc1267a338f",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0060.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0061.md",
+      "publisher": "OWASP",
+      "sha256": "9661d418cd3f36724ab872e89fe85cdf9a6fb6ac26e86283ae41ddd575dcf457",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0061.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0062.md",
+      "publisher": "OWASP",
+      "sha256": "0263bc4d7b69f6854fd4788714822e7f4bd1d69e42788df9d2d72687e9d973c8",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0062.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0063.md",
+      "publisher": "OWASP",
+      "sha256": "4bbd84ebc49d746057ca285ebcd2df1c4a3982abe71e56c38224f28aa13de0a5",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0063.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0064.md",
+      "publisher": "OWASP",
+      "sha256": "8beb7a36d5da6354a43f0a86561543b4abc7cb3ac96b22230d2290ae3a7a1c3f",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0064.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-RESILIENCE/MASWE-0065.md",
+      "publisher": "OWASP",
+      "sha256": "f1699ba0e70244128838941c08607929b6077df81a4f89f5526cb64bf868aeee",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-RESILIENCE/MASWE-0065.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-STORAGE/MASWE-0001.md",
+      "publisher": "OWASP",
+      "sha256": "71a19ee31a953076ba581c6a3cb5887593b912445b0212743c47e702a28464ee",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-STORAGE/MASWE-0001.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-STORAGE/MASWE-0002.md",
+      "publisher": "OWASP",
+      "sha256": "d6602f767878188f19a49374aeee82db65339827009174a5ee4fe5bc79adf1a4",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-STORAGE/MASWE-0002.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-STORAGE/MASWE-0003.md",
+      "publisher": "OWASP",
+      "sha256": "23326d496ffdf0ce8758f7e7789015039f134a2deab7cc938bc84a174edeb458",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-STORAGE/MASWE-0003.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-STORAGE/MASWE-0004.md",
+      "publisher": "OWASP",
+      "sha256": "a34f3370eaa8660652afd65d53980dd5f8bdacbd18eea8c315a5f6655d09d292",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-STORAGE/MASWE-0004.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-STORAGE/MASWE-0005.md",
+      "publisher": "OWASP",
+      "sha256": "a042dea3b53591f6e106e056728a0cc9991ae11925a54af3310968fed9fc26e2",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-STORAGE/MASWE-0005.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/MASVS-STORAGE/MASWE-0006.md",
+      "publisher": "OWASP",
+      "sha256": "4f7e1d6648c86b2a3ae7ceac9bbd7936cc15c042498e23f1dffc9d5f76e76420",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/MASVS-STORAGE/MASWE-0006.md"
+    },
+    {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "kind": "maswe",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/maswe/weaknesses/index.md",
+      "publisher": "OWASP",
+      "sha256": "3234d06899d334e2db92ae864e710bac112cb4c2fc4f258edf50e134fc443bd5",
+      "url": "https://github.com/OWASP/maswe/blob/4859052afadbb3df1ffae71daed8decd6095565c/weaknesses/index.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs_license",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/License.md",
+      "publisher": "OWASP",
+      "sha256": "3b3f4b884ba3bad739b06cd9ea716af5cb737b6c3a86b3b7e823bb3cd5ff31f4",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/License.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-AUTH-1.md",
+      "publisher": "OWASP",
+      "sha256": "8e3595d08c12bf37d4ade5c6c33f6b00b934d4bdeb85fd9f153913985896fd73",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-AUTH-1.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-AUTH-2.md",
+      "publisher": "OWASP",
+      "sha256": "917ae9e45ce28965e4a9b0f71081fa399c2fed35197b371c1ce123720c22ad68",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-AUTH-2.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-AUTH-3.md",
+      "publisher": "OWASP",
+      "sha256": "218684c9c651fcab47b0dbca297b385be5e4120ce4a34151ef6ee08715ede8fe",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-AUTH-3.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-CODE-1.md",
+      "publisher": "OWASP",
+      "sha256": "60bd25bf9dbb8007aca71779c5982b1145f983a5eab6f7dcf030a9890bc71475",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-CODE-1.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-CODE-2.md",
+      "publisher": "OWASP",
+      "sha256": "4eb495bc5c963834763fa759d10be2a64cf0583d4dc7582687b477fdda633fa7",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-CODE-2.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-CODE-3.md",
+      "publisher": "OWASP",
+      "sha256": "852e1952511e63c34805919ab4195b819276bcee7f8712d71013ec4a469b6a8d",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-CODE-3.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-CODE-4.md",
+      "publisher": "OWASP",
+      "sha256": "6996c9622c7929dc71088600a35a2912aae3d6ab2b3e82120594bc428fd97f54",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-CODE-4.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-CRYPTO-1.md",
+      "publisher": "OWASP",
+      "sha256": "10be9834360d842babc8c591c39ffe095a8818d7b01df7ebccd894f1299ab957",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-CRYPTO-1.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-CRYPTO-2.md",
+      "publisher": "OWASP",
+      "sha256": "5f8bea064a6dbf6f4fe06eb487cae6f85494bdb9e5cf0e1ec32f996e8054e9ce",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-CRYPTO-2.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-NETWORK-1.md",
+      "publisher": "OWASP",
+      "sha256": "4b15aa795487f5c7bfae06530ebafbf83895499471d2e291a31250fa533b1bfd",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-NETWORK-1.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-NETWORK-2.md",
+      "publisher": "OWASP",
+      "sha256": "94332f35a90cad6c7f22adecbef5e2183870ec37cb9fff7556f5f58f4fc43d40",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-NETWORK-2.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-PLATFORM-1.md",
+      "publisher": "OWASP",
+      "sha256": "1ba22491684d295840821b5e88b04d1046bd1df229e20ae0d797a8bd9cad7550",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-PLATFORM-1.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-PLATFORM-2.md",
+      "publisher": "OWASP",
+      "sha256": "b718559fc7c854e7cd20139b5d75edee8a97603c1633f86ee81fabf7f853a441",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-PLATFORM-2.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-PLATFORM-3.md",
+      "publisher": "OWASP",
+      "sha256": "8676a40e51022bb69acaeebff8c1e695183a0021302c95a7a0993ef6fa971b56",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-PLATFORM-3.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-PRIVACY-1.md",
+      "publisher": "OWASP",
+      "sha256": "430c18f5cfabfee62583caeb29cfb9932f878d80e653d947b39bfeda71c45ae2",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-PRIVACY-1.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-PRIVACY-2.md",
+      "publisher": "OWASP",
+      "sha256": "b67df70e340aba2c686e2350e6550db38d99b259d31bb14730f206925b7522b3",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-PRIVACY-2.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-PRIVACY-3.md",
+      "publisher": "OWASP",
+      "sha256": "d67983569e1cfd014f8f76830c06736f572ca5232039fc478efefbc3fc4a49df",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-PRIVACY-3.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-PRIVACY-4.md",
+      "publisher": "OWASP",
+      "sha256": "55e666027910e1ac8ab00ebe9299fe958e45e346c7d91b5ebe1e924040c34fff",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-PRIVACY-4.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-RESILIENCE-1.md",
+      "publisher": "OWASP",
+      "sha256": "f8ab294c673903b26ba13f95e29899f14f4e08ba0d90d7449288f9045bf9a532",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-RESILIENCE-1.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-RESILIENCE-2.md",
+      "publisher": "OWASP",
+      "sha256": "95ff7f741fc73763811d4c64e69630840890b9ab8098d057e9e9381035e3148a",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-RESILIENCE-2.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-RESILIENCE-3.md",
+      "publisher": "OWASP",
+      "sha256": "3fe5361c51d2aa9c7738da64d5fd02a4cea7024a85600e03b441333db7fedcd4",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-RESILIENCE-3.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-RESILIENCE-4.md",
+      "publisher": "OWASP",
+      "sha256": "f4d091d90fad2e05583d90812d98847c7d2661a35b57f488dd3fe14db8c6ff7f",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-RESILIENCE-4.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-STORAGE-1.md",
+      "publisher": "OWASP",
+      "sha256": "6516942c742420d9e4520c3d35cf379ec10c33413ad9a093b69f91b643438fc3",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-STORAGE-1.md"
+    },
+    {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "kind": "masvs",
+      "license": "CC-BY-SA-4.0",
+      "path": "raw/masvs/controls/MASVS-STORAGE-2.md",
+      "publisher": "OWASP",
+      "sha256": "e6ad87b6f81a7dfad03288b1cd0bcaf44e55458a5fae334506b3b0e4b1a9b504",
+      "url": "https://github.com/OWASP/masvs/blob/bbe226fd17e6dab51927f392936deef31c816423/controls/MASVS-STORAGE-2.md"
+    },
+    {
+      "commit": "c2494b29dd268c46a5d0ea0990553e4327cd2253",
+      "kind": "attack_mobile",
+      "path": "raw/downloads/attack_mobile",
+      "required": true,
+      "resolved_url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/c2494b29dd268c46a5d0ea0990553e4327cd2253/mobile-attack/mobile-attack-20.0.json",
+      "sha256": "824f7d8a37e7893b29e4c6ca6d87b5fbbf3b228ec6384f1a69ee20d523ff59e5",
+      "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/c2494b29dd268c46a5d0ea0990553e4327cd2253/mobile-attack/mobile-attack-20.0.json",
+      "version": "20.0"
+    },
+    {
+      "kind": "attack_license",
+      "path": "raw/downloads/attack_license",
+      "required": true,
+      "resolved_url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/c2494b29dd268c46a5d0ea0990553e4327cd2253/LICENSE.txt",
+      "sha256": "738144f7fb054722a4ef9d3367c51710341dc12fc574c6ac3a41daaaecd8bf5e",
+      "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/c2494b29dd268c46a5d0ea0990553e4327cd2253/LICENSE.txt"
+    },
+    {
+      "commit": "5a8974308ef38e8ee4979e4a29b3b3a22c647822",
+      "kind": "cwe_openapi",
+      "path": "raw/downloads/cwe_openapi",
+      "required": true,
+      "resolved_url": "https://raw.githubusercontent.com/CWE-CAPEC/REST-API-wg/5a8974308ef38e8ee4979e4a29b3b3a22c647822/openapi.json",
+      "sha256": "f34b6370e957de489ff9d77c03c5f32306f6865acc54f361f0fdf0eb5f6385e6",
+      "url": "https://raw.githubusercontent.com/CWE-CAPEC/REST-API-wg/5a8974308ef38e8ee4979e4a29b3b3a22c647822/openapi.json"
+    },
+    {
+      "kind": "maswe_release",
+      "path": "raw/downloads/maswe_release",
+      "required": true,
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/830075523/18d3f6c2-966b-488d-8407-b6738eaf641d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-10-23T15%3A45%3A13Z&rscd=attachment%3B+filename%3DOWASP_MASWE.yaml&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-10-23T14%3A44%3A38Z&ske=2026-10-23T15%3A45%3A13Z&sks=b&skv=2018-11-09&sig=T%2BRh%2Fnvk5%2FRVOJOMWiSrHHEWvzvTFfpexKIS6M64GjE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mjc2NzgxMiwibmJmIjoxNzkyNzY3NTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uF7HPt9MRlhFv_1tkl8saWEi8zQ8xHWDK2VR3ZQuOdQ&response-content-disposition=attachment%3B%20filename%3DOWASP_MASWE.yaml&response-content-type=application%2Foctet-stream",
+      "sha256": "55288b0ff60003691a877a693f28f07455a5352d5c0f9163b434b5a9e4b563d7",
+      "url": "https://github.com/OWASP/maswe/releases/download/v1.0.0/OWASP_MASWE.yaml",
+      "version": "1.0.0"
+    },
+    {
+      "kind": "masvs_release",
+      "path": "raw/downloads/masvs_release",
+      "required": true,
+      "resolved_url": "https://release-assets.githubusercontent.com/github-production-release-asset/67674352/1aab93b0-11b3-45e5-8be9-c28aaf9d14b4?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-10-23T15%3A42%3A06Z&rscd=attachment%3B+filename%3DOWASP_MASVS.yaml&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-10-23T14%3A41%3A37Z&ske=2026-10-23T15%3A42%3A06Z&sks=b&skv=2018-11-09&sig=jFqBLQFOatVLvHkSbnPG5kVhC%2BAzMwb8BNYM99SO62I%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Mjc2NzgxMiwibmJmIjoxNzkyNzY3NTEyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.uF7HPt9MRlhFv_1tkl8saWEi8zQ8xHWDK2VR3ZQuOdQ&response-content-disposition=attachment%3B%20filename%3DOWASP_MASVS.yaml&response-content-type=application%2Foctet-stream",
+      "sha256": "1175fe92ddb846c327b48f8efbd3fcb0148397cfb1ae0bb5a06f8c169e5e34a8",
+      "url": "https://github.com/OWASP/masvs/releases/download/v2.1.0/OWASP_MASVS.yaml",
+      "version": "2.1.0"
+    },
+    {
+      "kind": "android_reference",
+      "path": "raw/android/LocationManager.html",
+      "required": false,
+      "resolved_url": "https://developer.android.com/reference/android/location/LocationManager.html",
+      "sha256": "133c91ced936a88fd448c284275b9d86a1fd7a41168623194db36e60063ea849",
+      "url": "https://developer.android.com/reference/android/location/LocationManager.html",
+      "version": "live-page-with-content-hash-not-an-SDK-release"
+    },
+    {
+      "kind": "project_rules",
+      "origin": "project_rule",
+      "path": "raw/project/security_check_rules.json",
+      "sha256": "79766a5375a37809fd43ea495b0ddf561cf1bef620e06be674f786fdff48a6a9"
+    },
+    {
+      "kind": "android_reference",
+      "owner": "android.webkit.WebView",
+      "path": "raw/android/WebView.html",
+      "resolved_url": "https://developer.android.com/reference/android/webkit/WebView",
+      "retrieved_on": "2026-10-23T15:56:06.305026+00:00",
+      "sha256": "0acc2708bf575cd4601a38ed209fdb8455e54cee69bed5194b4122647e8c002d",
+      "url": "https://developer.android.com/reference/android/webkit/WebView",
+      "version": "retrieved_document_not_historical_SDK"
+    },
+    {
+      "kind": "android_reference",
+      "owner": "android.webkit.WebViewClient",
+      "path": "raw/android/WebViewClient.html",
+      "resolved_url": "https://developer.android.com/reference/android/webkit/WebViewClient",
+      "retrieved_on": "2026-10-23T15:56:06.305026+00:00",
+      "sha256": "8655bb31d21ff65e68c92de52e6f5ee15e4de8d2025ae345d25ec7d921bd582d",
+      "url": "https://developer.android.com/reference/android/webkit/WebViewClient",
+      "version": "retrieved_document_not_historical_SDK"
+    },
+    {
+      "kind": "project_function_rules",
+      "origin": "project_rule",
+      "path": "raw/project/android_function_groups.json",
+      "sha256": "19717e922d98da5896c1e2f9015eb365997367ad94c1d67571130d0c99e339f9"
+    },
+    {
+      "kind": "cwe_version",
+      "path": "raw/cwe-rest/version.json",
+      "publisher": "CWE Program",
+      "retrieved_on": "2026-11-02T05:31:44.577771+00:00",
+      "sha256": "2137ed49da817a28f17f16e7b81c185414fac1572b402f3955030792c310d6eb",
+      "url": "https://cwe-api.mitre.org/api/v1/cwe/version",
+      "version": "4.21"
+    },
+    {
+      "kind": "cwe_weaknesses",
+      "path": "raw/cwe-rest/weaknesses-0.json",
+      "publisher": "CWE Program",
+      "resolved_url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/20,22,73,79,89,94,116,200,208,209",
+      "retrieved_on": "2026-11-02T05:31:44.577771+00:00",
+      "sha256": "4bf5fb0b2f87ad58ad017ad563ebe7999c52ffb7caf590718a3e7d7e3237c805",
+      "url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/20,22,73,79,89,94,116,200,208,209",
+      "version": "4.21"
+    },
+    {
+      "kind": "cwe_weaknesses",
+      "path": "raw/cwe-rest/weaknesses-1.json",
+      "publisher": "CWE Program",
+      "resolved_url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/212,250,284,285,287,288,295,297,306,312",
+      "retrieved_on": "2026-11-02T05:31:44.577771+00:00",
+      "sha256": "8a206ede0cd39be5929115928f3a2daf67d2f534ca7fed596e4067799e851b11",
+      "url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/212,250,284,285,287,288,295,297,306,312",
+      "version": "4.21"
+    },
+    {
+      "kind": "cwe_weaknesses",
+      "path": "raw/cwe-rest/weaknesses-2.json",
+      "publisher": "CWE Program",
+      "resolved_url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/313,318,319,321,323,324,325,326,327,328",
+      "retrieved_on": "2026-11-02T05:31:44.577771+00:00",
+      "sha256": "405fd4c6ebe954c5e2bd455ecd6d8fc0e016e9db57fc65bb6987ba4c7e6efe7c",
+      "url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/313,318,319,321,323,324,325,326,327,328",
+      "version": "4.21"
+    },
+    {
+      "kind": "cwe_weaknesses",
+      "path": "raw/cwe-rest/weaknesses-3.json",
+      "publisher": "CWE Program",
+      "resolved_url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/329,330,331,332,337,338,345,347,348,349",
+      "retrieved_on": "2026-11-02T05:31:44.577771+00:00",
+      "sha256": "90537c03d8e0bfb475c85206705f797c52d282f1a5e5f095b40b8f1f96fed946",
+      "url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/329,330,331,332,337,338,345,347,348,349",
+      "version": "4.21"
+    },
+    {
+      "kind": "cwe_weaknesses",
+      "path": "raw/cwe-rest/weaknesses-4.json",
+      "publisher": "CWE Program",
+      "resolved_url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/354,358,359,400,451,471,477,489,494,497",
+      "retrieved_on": "2026-11-02T05:31:44.577771+00:00",
+      "sha256": "f5252dd81016b6c469560b1485c01c10c9bf6650142bddc3d609755cc3553388",
+      "url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/354,358,359,400,451,471,477,489,494,497",
+      "version": "4.21"
+    },
+    {
+      "kind": "cwe_weaknesses",
+      "path": "raw/cwe-rest/weaknesses-5.json",
+      "publisher": "CWE Program",
+      "resolved_url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/502,506,507,511,522,532,540,601,602,603",
+      "retrieved_on": "2026-11-02T05:31:44.577771+00:00",
+      "sha256": "c71dc997d04c0e49eb3d690af46af7659fafe43a72d70f5c088dc6cdba048ae6",
+      "url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/502,506,507,511,522,532,540,601,602,603",
+      "version": "4.21"
+    },
+    {
+      "kind": "cwe_weaknesses",
+      "path": "raw/cwe-rest/weaknesses-6.json",
+      "publisher": "CWE Program",
+      "resolved_url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/611,613,668,669,693,732,749,759,760,778",
+      "retrieved_on": "2026-11-02T05:31:44.577771+00:00",
+      "sha256": "ec34785981536516f5850709091dc43099116a6b34c0dbd3b38dcce5b5e0272a",
+      "url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/611,613,668,669,693,732,749,759,760,778",
+      "version": "4.21"
+    },
+    {
+      "kind": "cwe_weaknesses",
+      "path": "raw/cwe-rest/weaknesses-7.json",
+      "publisher": "CWE Program",
+      "resolved_url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/780,798,807,829,862,863,912,916,917,921",
+      "retrieved_on": "2026-11-02T05:31:44.577771+00:00",
+      "sha256": "d7a6d546aa881cce29f7111cf7443f21c3c887dae64d15665ffdeafe60a39ae7",
+      "url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/780,798,807,829,862,863,912,916,917,921",
+      "version": "4.21"
+    },
+    {
+      "kind": "cwe_weaknesses",
+      "path": "raw/cwe-rest/weaknesses-8.json",
+      "publisher": "CWE Program",
+      "resolved_url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/922,923,924,926,927,939,940,1021,1104,1240",
+      "retrieved_on": "2026-11-02T05:31:44.577771+00:00",
+      "sha256": "da667d8970e71b783f6f62e379ccb332aa4cbeb725ac75d709ef6a44ceae5973",
+      "url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/922,923,924,926,927,939,940,1021,1104,1240",
+      "version": "4.21"
+    },
+    {
+      "kind": "cwe_weaknesses",
+      "path": "raw/cwe-rest/weaknesses-9.json",
+      "publisher": "CWE Program",
+      "resolved_url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/1295,1326,1357,1395",
+      "retrieved_on": "2026-11-02T05:31:44.577771+00:00",
+      "sha256": "6a3e2f7fda3b758b2b2aaab5f0865410c2459e4233937e2ba7011149a0ebeaf2",
+      "url": "https://cwe-api.mitre.org/api/v1/cwe/weakness/1295,1326,1357,1395",
+      "version": "4.21"
+    }
+  ],
+  "manifest_hash": "86ee52ce6c30010bd7dadccde4bf17b97a8ba4a5000536995c563f4daf7c18ab",
+  "schema_version": 1,
+  "snapshot_name": "official-security-2026-11-02-v3",
+  "source_lock": {
+    "android_reference": {
+      "required": false,
+      "url": "https://developer.android.com/reference/android/location/LocationManager.html",
+      "version": "live-page-with-content-hash-not-an-SDK-release"
+    },
+    "cwe": {
+      "base_url": "https://cwe-api.mitre.org/api/v1",
+      "expected_content_version": "4.21",
+      "weakness_ids": [
+        532
+      ]
+    },
+    "downloads": {
+      "attack_license": {
+        "required": true,
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/c2494b29dd268c46a5d0ea0990553e4327cd2253/LICENSE.txt"
+      },
+      "attack_mobile": {
+        "commit": "c2494b29dd268c46a5d0ea0990553e4327cd2253",
+        "required": true,
+        "url": "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/c2494b29dd268c46a5d0ea0990553e4327cd2253/mobile-attack/mobile-attack-20.0.json",
+        "version": "20.0"
+      },
+      "cwe_openapi": {
+        "commit": "5a8974308ef38e8ee4979e4a29b3b3a22c647822",
+        "required": true,
+        "url": "https://raw.githubusercontent.com/CWE-CAPEC/REST-API-wg/5a8974308ef38e8ee4979e4a29b3b3a22c647822/openapi.json"
+      },
+      "masvs_release": {
+        "required": true,
+        "url": "https://github.com/OWASP/masvs/releases/download/v2.1.0/OWASP_MASVS.yaml",
+        "version": "2.1.0"
+      },
+      "maswe_release": {
+        "required": true,
+        "url": "https://github.com/OWASP/maswe/releases/download/v1.0.0/OWASP_MASWE.yaml",
+        "version": "1.0.0"
+      }
+    },
+    "enrichment": {
+      "android_documents": [
+        {
+          "owner": "android.webkit.WebView",
+          "url": "https://developer.android.com/reference/android/webkit/WebView"
+        },
+        {
+          "owner": "android.webkit.WebViewClient",
+          "url": "https://developer.android.com/reference/android/webkit/WebViewClient"
+        }
+      ],
+      "base_manifest_hash": "396199ded9fd2e424d272055f475213a78f10920312cabf4071dee437a257ade",
+      "cwe_xml": {
+        "url": "https://cwe.mitre.org/data/xml/cwec_v4.20.xml.zip",
+        "version": "4.20"
+      },
+      "schema_version": 1,
+      "snapshot_name": "official-security-2026-10-24-v2"
+    },
+    "repositories": {
+      "mastg": {
+        "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+        "directories": [
+          "tests/android",
+          "tests-beta/android"
+        ],
+        "license": "CC-BY-SA-4.0",
+        "repository": "OWASP/mastg"
+      },
+      "masvs": {
+        "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+        "directories": [
+          "controls"
+        ],
+        "license": "CC-BY-SA-4.0",
+        "repository": "OWASP/masvs"
+      },
+      "maswe": {
+        "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+        "directories": [
+          "weaknesses"
+        ],
+        "license": "CC-BY-SA-4.0",
+        "repository": "OWASP/maswe"
+      }
+    },
+    "schema_version": 1,
+    "snapshot_name": "official-security-2026-10-23-v1"
+  },
+  "source_lock_hash": "a584e41ea975b05a8cff89d961f1496e49f784300b03488b201a1407a28cbe04",
+  "source_status": {
+    "android_method_contracts": {
+      "human_approval": "not_asserted",
+      "method_count": 12,
+      "permission_statements": 6,
+      "status": "collected"
+    },
+    "android_reference": {
+      "status": "collected_not_automatically_mapped",
+      "version": "live-page-with-content-hash-not-an-SDK-release"
+    },
+    "attack_license": {
+      "sha256": "738144f7fb054722a4ef9d3367c51710341dc12fc574c6ac3a41daaaecd8bf5e",
+      "status": "collected"
+    },
+    "attack_mobile": {
+      "sha256": "824f7d8a37e7893b29e4c6ca6d87b5fbbf3b228ec6384f1a69ee20d523ff59e5",
+      "status": "collected"
+    },
+    "cwe_openapi": {
+      "sha256": "f34b6370e957de489ff9d77c03c5f32306f6865acc54f361f0fdf0eb5f6385e6",
+      "status": "collected"
+    },
+    "cwe_rest": {
+      "definitions_imported": true,
+      "ids": [
+        20,
+        22,
+        73,
+        79,
+        89,
+        94,
+        116,
+        200,
+        208,
+        209,
+        212,
+        250,
+        284,
+        285,
+        287,
+        288,
+        295,
+        297,
+        306,
+        312,
+        313,
+        318,
+        319,
+        321,
+        323,
+        324,
+        325,
+        326,
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        337,
+        338,
+        345,
+        347,
+        348,
+        349,
+        354,
+        358,
+        359,
+        400,
+        451,
+        471,
+        477,
+        489,
+        494,
+        497,
+        502,
+        506,
+        507,
+        511,
+        522,
+        532,
+        540,
+        601,
+        602,
+        603,
+        611,
+        613,
+        668,
+        669,
+        693,
+        732,
+        749,
+        759,
+        760,
+        778,
+        780,
+        798,
+        807,
+        829,
+        862,
+        863,
+        912,
+        916,
+        917,
+        921,
+        922,
+        923,
+        924,
+        926,
+        927,
+        939,
+        940,
+        1021,
+        1104,
+        1240,
+        1295,
+        1326,
+        1357,
+        1395
+      ],
+      "status": "collected",
+      "version": "4.21"
+    },
+    "cwe_xml": {
+      "definitions_imported": false,
+      "error": "<urlopen error timed out>",
+      "status": "unavailable",
+      "url": "https://cwe.mitre.org/data/xml/cwec_v4.20.xml.zip",
+      "version": "4.20"
+    },
+    "mastg": {
+      "commit": "8bee312ba8fa45f7d617f0d806ac14920f2ad3d0",
+      "markdown_files": 163,
+      "status": "collected"
+    },
+    "masvs": {
+      "commit": "bbe226fd17e6dab51927f392936deef31c816423",
+      "markdown_files": 24,
+      "status": "collected"
+    },
+    "masvs_release": {
+      "sha256": "1175fe92ddb846c327b48f8efbd3fcb0148397cfb1ae0bb5a06f8c169e5e34a8",
+      "status": "collected"
+    },
+    "maswe": {
+      "commit": "4859052afadbb3df1ffae71daed8decd6095565c",
+      "markdown_files": 79,
+      "status": "collected"
+    },
+    "maswe_release": {
+      "sha256": "55288b0ff60003691a877a693f28f07455a5352d5c0f9163b434b5a9e4b563d7",
+      "status": "collected"
+    }
+  }
+}

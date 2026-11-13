@@ -1,0 +1,5 @@
+<section id="official-checks"><div class="panel-heading"><h2>전체 앱의 점검 후보</h2><span class="source-meta">전체 관측 API 기준 · {{ checks|length }}개</span></div>
+<p class="data-note">매칭 수준별 조사 후보 · 조건 미확인</p>
+{% for tier, label in [('method_candidate','메서드 관련 후보'),('broad_candidate','클래스·이름 수준 탐색 후보')] %}
+<h3 class="section-label">{{ label }}</h3><ul class="check-catalog">{% for item in checks if item.recommendation_tier == tier %}<li><div><span class="source-meta">{{ item.test_id }} · {{ item.match_label }} · 미수행</span><h4><a href="{{ workspace_url('evidence', check=item.test_id) }}">{{ item.title }}</a></h4><p class="data-note">{{ item.observed_methods|join(' · ') if item.observed_methods else '관측 특징 ' ~ item.matches|length ~ '개' }}</p></div><a class="evidence-source" href="{{ official_document_url(item.official_test.provenance.url) }}" target="_blank" rel="noopener noreferrer">공식 문서</a></li>{% else %}<li class="data-note">연결된 후보 없음</li>{% endfor %}</ul>{% endfor %}
+</section>

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="SecureDroid. Android API community and drift research.">
+  <title>{% block title %}SecureDroid · Android Structure Analysis{% endblock %}</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="{{ asset_url('vendor/fonts/site-fonts.css') }}">
+  <link rel="preload" as="font" type="font/woff2" href="{{ url_for('static', filename='vendor/fonts/public-sans-latin-400-500.woff2') }}" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="{{ url_for('static', filename='vendor/fonts/inter-latin-600.woff2') }}" crossorigin>
+  <link rel="stylesheet" href="{{ asset_url('site.css') }}">
+  {% block head %}{% endblock %}
+  <script src="{{ asset_url('site.js') }}" defer></script>
+</head>
+<body class="{% block body_class %}{% endblock %}">
+  <a class="skip-link" href="#main">본문으로 이동</a>
+  {% block content %}{% endblock %}
+</body>
+</html>

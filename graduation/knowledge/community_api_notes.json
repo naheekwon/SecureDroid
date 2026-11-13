@@ -1,0 +1,32 @@
+{
+  "version": "community-api-notes-2026-10-26-v1",
+  "checked_on": "2026-10-26",
+  "origin": "project_documentation_mapping",
+  "review_status": "pending_human_review",
+  "scope": "exact_observed_signatures_only_not_whole_community_classification",
+  "sources": {
+    "datagram": {"title": "Android DatagramSocket", "url": "https://developer.android.com/reference/java/net/DatagramSocket", "excerpt": "Receives a datagram packet from this socket.", "section": "receive(java.net.DatagramPacket)", "checked_page_url": "https://developer.android.com/reference/java/net/DatagramSocket?hl=en", "checked_page_sha256": "d63f372cce44f45cceaadd54034168ee52733bff46be413227913e1527ace34c"},
+    "server": {"title": "Android ServerSocket", "url": "https://developer.android.com/reference/java/net/ServerSocket", "excerpt": "The method blocks until a connection is made.", "section": "accept()", "checked_page_url": "https://developer.android.com/reference/java/net/ServerSocket?hl=en", "checked_page_sha256": "77759ccfa0ac691ebf1d25a34d7741cbca9ed23aca07ecc3c9577e315d3dc389"},
+    "socket": {"title": "Android Socket", "url": "https://developer.android.com/reference/java/net/Socket", "excerpt": "Closing a socket doesn't clear its connection state", "section": "isConnected()", "checked_page_url": "https://developer.android.com/reference/java/net/Socket?hl=en", "checked_page_sha256": "6cdd010421e0e5467d1dc8af3cf66ee8deacaee88819ea31fb151519a36c4ea0"},
+    "network": {"title": "Android 네트워크 연결 가이드", "url": "https://developer.android.com/develop/connectivity/network-ops/connecting", "section": "Permissions"},
+    "cleartext": {"title": "Android Cleartext communications", "url": "https://developer.android.com/privacy-and-security/risks/cleartext-communications", "section": "Unencrypted communication channels"}
+  },
+  "methods": [
+    {"signature": "Ljava/net/DatagramSocket;.<init>:()V", "source": "datagram", "anchor": "DatagramSocket()", "category": "UDP 소켓 처리", "fact": "사용 가능한 로컬 포트와 와일드카드 주소에 소켓을 바인딩한다."},
+    {"signature": "Ljava/net/DatagramSocket;.close:()V", "source": "datagram", "anchor": "close()", "category": "UDP 소켓 처리", "fact": "데이터그램 소켓을 닫는다."},
+    {"signature": "Ljava/net/DatagramSocket;.receive:(Ljava/net/DatagramPacket;)V", "source": "datagram", "anchor": "receive(java.net.DatagramPacket)", "category": "UDP 소켓 처리", "fact": "데이터그램을 수신하고 버퍼 및 송신 주소·포트를 채운다."},
+    {"signature": "Ljava/net/DatagramSocket;.send:(Ljava/net/DatagramPacket;)V", "source": "datagram", "anchor": "send(java.net.DatagramPacket)", "category": "UDP 소켓 처리", "fact": "패킷에 지정된 데이터와 목적지 주소·포트로 데이터그램을 보낸다."},
+    {"signature": "Ljava/net/ServerSocket;.accept:()Ljava/net/Socket;", "source": "server", "anchor": "accept()", "category": "서버 소켓 처리", "fact": "연결을 기다리고 수락한 연결의 Socket을 반환한다."},
+    {"signature": "Ljava/net/ServerSocket;.getLocalPort:()I", "source": "server", "anchor": "getLocalPort()", "category": "서버 소켓 처리", "fact": "바인딩된 로컬 포트를 조회하며 미바인딩이면 -1을 반환한다."},
+    {"signature": "Ljava/net/ServerSocket;.setSoTimeout:(I)V", "source": "server", "anchor": "setSoTimeout(int)", "category": "서버 소켓 처리", "fact": "accept 대기 제한시간을 밀리초로 설정하며 0은 무한 대기다."},
+    {"signature": "Ljava/net/Socket;.bind:(Ljava/net/SocketAddress;)V", "source": "socket", "anchor": "bind(java.net.SocketAddress)", "category": "소켓 바인딩·상태·버퍼 설정", "fact": "로컬 주소에 소켓을 바인딩한다."},
+    {"signature": "Ljava/net/Socket;.isConnected:()Z", "source": "socket", "anchor": "isConnected()", "category": "소켓 바인딩·상태·버퍼 설정", "fact": "연결 상태를 반환하나, 연결 후 닫힌 소켓에서도 true일 수 있다."},
+    {"signature": "Ljava/net/Socket;.setReceiveBufferSize:(I)V", "source": "socket", "anchor": "setReceiveBufferSize(int)", "category": "소켓 바인딩·상태·버퍼 설정", "fact": "수신 버퍼 크기 힌트를 설정하며 실제 크기는 별도 확인이 필요하다."},
+    {"signature": "Ljava/net/Socket;.setSendBufferSize:(I)V", "source": "socket", "anchor": "setSendBufferSize(int)", "category": "소켓 바인딩·상태·버퍼 설정", "fact": "송신 버퍼 크기 힌트를 설정하며 실제 크기는 별도 확인이 필요하다."}
+  ],
+  "checks": [
+    {"id": "network_endpoints", "title": "통신 대상·접근 범위", "question": "실제 호출이 있다면 목적지 주소·포트와 로컬 바인딩 범위, INTERNET 선언을 확인한다.", "required_artifacts": ["동일 앱의 Manifest", "호출 인자·소스/DEX", "허가된 통신 기록"], "source_ids": ["network", "datagram", "server", "socket"]},
+    {"id": "network_protection", "title": "데이터와 통신 보호", "question": "데이터 전송이 확인되면 민감정보 포함 여부와 프로토콜에 맞는 암호화·상대 인증을 점검한다. 소켓 특징만으로 평문 통신을 확정하지 않는다.", "required_artifacts": ["송수신 데이터 처리 코드", "프로토콜·암호화 설정", "허가된 통신 기록"], "source_ids": ["cleartext"]},
+    {"id": "network_lifecycle", "title": "수신 처리·연결 수명", "question": "수신 길이·송신자 검증, 대기시간과 예외 처리, 종료 경로를 확인한다. isConnected만으로 현재 연결 생존을 판단하는지도 검토한다.", "required_artifacts": ["소켓 처리 코드", "오류·종료 상황의 실행 기록"], "source_ids": ["datagram", "server", "socket"]}
+  ]
+}

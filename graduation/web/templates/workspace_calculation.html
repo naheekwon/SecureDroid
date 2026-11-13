@@ -1,0 +1,15 @@
+<section id="calculation"><h2>계산 상세</h2>
+{% include "impact_definition.html" %}
+<p><a class="text-link" href="{{ url_for('index') }}#methodology">Methodology · 분석 방법</a></p>
+<p class="data-note">기준: {{ explanation.reference_year or '저장된 통계' }}{% if explanation.reference_row_count %}년 · {{ '{:,}'.format(explanation.reference_row_count) }}개 행{% endif %}. 그래프·커뮤니티·중심성·기준 통계 고정.</p>
+<p class="formula">S = 0.5 × |z_H| + 0.3 × |z_R| + 0.2 × |z_C|<br>표준화 점수 z = (입력 지표 − 기준 평균 μ) / 저장된 기준 표준편차<br>표준편차는 모집단 기준(ddof=0)에 10⁻⁹을 더한 값입니다.</p>
+<div class="table-scroll"><table class="metric-table"><caption>구조 편차 점수 구성</caption><thead><tr><th>지표</th><th>입력</th><th>기준 평균 μ</th><th>표준편차</th><th>표준화 z</th><th>가중치 w</th><th>점수 구성 w×|z|</th></tr></thead><tbody>{% for row in explanation.metric_rows %}<tr><th>{{ workspace.metrics[row.metric] }} ({{ row.metric }})</th><td>{{ '%.8f'|format(row.value) }}</td><td>{{ '%.8f'|format(row.reference_mean) }}</td><td>{{ '%.8f'|format(row.reference_std) }}</td><td>{{ '%+.8f'|format(row.z) }}</td><td>{{ '%.2f'|format(row.weight) }}</td><td>{{ '%.8f'|format(result.before.S_terms[row.metric]) }}</td></tr>{% endfor %}</tbody></table></div>
+{% if calculation and calculation.change %}
+<p class="effect-summary">구조 편차 점수 S {{ '%.8f'|format(result.before.S) }} → 커뮤니티 제외 후 점수 {{ '%.8f'|format(calculation.after.S) }} · 커뮤니티 영향도 ΔS {{ '%+.8f'|format(calculation.change.delta_S) }}</p>
+<div class="table-scroll"><table class="metric-table"><caption>지표별 영향도: w × (|z 원본| − |z 제외 후|)</caption><thead><tr><th>지표</th><th>원본</th><th>제외 후</th><th>원본 z</th><th>제외 후 z</th><th>ΔS 구성 항</th></tr></thead><tbody>{% for metric, label in workspace.metrics.items() %}<tr><th>{{ label }} ({{ metric }})</th><td>{{ '%.8f'|format(result.before.metrics[metric]) }}</td><td>{{ '%.8f'|format(calculation.after.metrics[metric]) }}</td><td>{{ '%+.8f'|format(result.before.z[metric]) }}</td><td>{{ '%+.8f'|format(calculation.after.z[metric]) }}</td><td>{{ '%+.8f'|format(calculation.change.S_metric_terms[metric]) }}</td></tr>{% endfor %}</tbody></table></div>
+{% elif calculation %}<p class="data-note">{{ '관측 API 전체가 제외되어 후속 구조 편차 점수는 계산하지 않습니다.' if calculation.status == 'all_features_removed' else '계산 가능한 제외 결과가 없습니다.' }}</p>{% endif %}
+<details class="technical-details result-input-details"><summary>입력·계산 기록</summary>
+<dl class="definition-list"><dt>입력 출처</dt><dd>{{ result.get('input_csv_name', result.source_kind) }}</dd><dt>샘플 행 번호</dt><dd>{{ result.sample_row_index }}</dd><dt>점수 버전</dt><dd>{{ result.service_score.version }}</dd><dt>관측 API</dt><dd>{{ explanation.coverage.active_feature_count }} / {{ explanation.coverage.schema_feature_count }}</dd></dl>
+<p>API의 존재 여부를 사용합니다. 관측 API가 적으면 개별 특징의 제외가 구성에 크게 작용할 수 있습니다. API 수만으로 추출 실패·안전 여부를 판단하지 않습니다. 동률은 관측 구성과 고정 그래프에서 같은 제외 결과가 나온 것으로, 임의의 우열을 부여하지 않습니다.</p>
+</details>
+</section>

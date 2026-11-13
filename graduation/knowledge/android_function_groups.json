@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "version": "android-webview-functions-2026-10-24-v1",
+  "origin": "project_rule",
+  "review_status": "pending_human_review",
+  "groups": [
+    {
+      "id": "webview_settings_access", "label": "WebView 설정 객체 접근",
+      "signatures": ["Landroid/webkit/WebView;.getSettings:()Landroid/webkit/WebSettings;"],
+      "inclusion_basis": "WebView의 설정 객체를 반환하는 메서드만 포함",
+      "exclusion_basis": "설정 변경·JavaScript 활성화·안전한 설정이 적용됐다는 판정은 제외",
+      "checks": ["반환된 WebSettings에 적용한 설정값과 호출 순서", "로드하는 콘텐츠의 출처와 신뢰 경계", "OS·targetSdk·WebView 구현 버전"],
+      "interpretation": "설정 객체 접근 관련 특징이며 위험한 설정값이나 실제 콘텐츠 접근을 입증하지 않습니다."
+    },
+    {
+      "id": "webview_client_registration", "label": "WebView 클라이언트 등록",
+      "signatures": ["Landroid/webkit/WebView;.setWebViewClient:(Landroid/webkit/WebViewClient;)V"],
+      "inclusion_basis": "WebViewClient를 설정하는 메서드만 포함",
+      "exclusion_basis": "클라이언트의 검증 로직·콜백 재정의·차단 성공 판정은 제외",
+      "checks": ["전달한 WebViewClient 객체의 실제 클래스와 콜백 구현", "인자의 null 여부와 설정 시점", "의도한 URL 정책과 반환값 처리"],
+      "interpretation": "클라이언트 등록 관련 특징이며 URL 검증 또는 차단 구현을 뜻하지 않습니다."
+    },
+    {
+      "id": "webview_resource_callback", "label": "WebView 리소스 요청 콜백",
+      "signatures": ["Landroid/webkit/WebViewClient;.shouldInterceptRequest:(Landroid/webkit/WebView;Landroid/webkit/WebResourceRequest;)Landroid/webkit/WebResourceResponse;", "Landroid/webkit/WebViewClient;.shouldInterceptRequest:(Landroid/webkit/WebView;Ljava/lang/String;)Landroid/webkit/WebResourceResponse;"],
+      "inclusion_basis": "리소스 요청에 응답을 반환할 수 있는 shouldInterceptRequest의 두 오버로드",
+      "exclusion_basis": "콜백 실행·네트워크 전송·콘텐츠 차단 여부 판정은 제외",
+      "checks": ["오버라이드 구현과 실제 호출 여부", "URL 스킴·초기 URL/리다이렉트 처리 범위", "반환 응답 또는 null 처리와 스레드·데이터 접근"],
+      "interpretation": "리소스 요청 콜백 관련 특징입니다. 네트워크 요청만을 뜻하지 않으며 모든 URL 스킴이나 리다이렉트에 호출되는 것도 아닙니다."
+    },
+    {
+      "id": "webview_navigation_callback", "label": "WebView URL 로딩 콜백",
+      "signatures": ["Landroid/webkit/WebViewClient;.shouldOverrideUrlLoading:(Landroid/webkit/WebView;Landroid/webkit/WebResourceRequest;)Z", "Landroid/webkit/WebViewClient;.shouldOverrideUrlLoading:(Landroid/webkit/WebView;Ljava/lang/String;)Z"],
+      "inclusion_basis": "URL 로딩 처리 여부를 반환하는 shouldOverrideUrlLoading의 두 오버로드",
+      "exclusion_basis": "호스트 허용목록·인증서 검증·실제 차단 성공 판정은 제외",
+      "checks": ["URL의 스킴·호스트 검증 코드와 의도한 허용 범위", "true/false 반환 분기와 외부 앱 호출", "POST·앱의 loadUrl·하위 프레임 등 공식 호출 조건의 범위"],
+      "interpretation": "URL 로딩 콜백 관련 특징이며 안전한 URL 검증이나 악성 리다이렉트가 확인됐다는 뜻은 아닙니다."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Local sample data, runtime state, and outputs are not repository content.
+/data/*
+!/data/.gitkeep
+/final_*.csv
+/graduation/outputs/*
+!/graduation/outputs/.gitkeep
+/.local/
+/.venv/
+/.runtime/
+/workspaces/
+/.env
+/.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+*.pid
+*.pem
+*.key
+.DS_Store

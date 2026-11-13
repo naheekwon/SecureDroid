@@ -1,0 +1,17 @@
+<details class="technical-details" id="official-sources"><summary>공식 보안 데이터 · 버전과 매칭 감사</summary>
+{% if analysis_record and analysis_record.get('official_security', {}).get('status') == 'available' %}<p class="data-note">선택한 분석: {{ analysis_record.official_security.snapshot_name }}<br><code>{{ analysis_record.official_security.snapshot_id }}</code>. 당시 근거는 결과 JSON에 보존됩니다.</p>{% endif %}
+{% if official_snapshot %}
+{% set manifest = official_snapshot.manifest %}{% set audit = official_snapshot.audit %}
+<dl class="definition-list"><dt>현재 스냅샷</dt><dd>{{ manifest.snapshot_name }}<br><code>{{ manifest.manifest_hash }}</code></dd><dt>수집 시각</dt><dd>{{ manifest.fetched_on }}</dd><dt>매칭 규칙</dt><dd>{{ audit.matcher_version }}</dd></dl>
+<p class="data-note">Android 테스트 {{ audit.test_count }}개 / apis 있음 {{ audit.tests_with_apis }}개 / API 표기 {{ audit.unique_api_tokens }}종. 위치 문서 기반 6개 매핑과 아래 MASTG 메타데이터 대조 범위는 서로 다른 집계입니다.</p>
+<dl class="definition-list">{% for level, count in audit.exclusive_counts.items() %}<dt>{{ level }}</dt><dd>{{ count }}개</dd>{% endfor %}</dl>
+<p class="data-note">클래스·메서드의 같은 테스트 내 동시 등재는 프로젝트 매칭 후보 규칙이며 오버로드를 확정하지 않습니다. 후보와 미매칭 합계는 {{ audit.feature_count }}개입니다.</p>
+{% for name, status in manifest.source_status.items() %}<div class="source-version"><h3>{{ name }}</h3><p class="source-meta">{{ status.status }}{% if status.commit %} · {{ status.commit }}{% endif %}{% if status.version %} · {{ status.version }}{% endif %}</p>{% if status.error %}<p class="data-note">{{ status.error }}</p>{% endif %}</div>{% endfor %}
+<details class="technical-details"><summary>소스 고정 설정 · 원본 URL과 릴리스</summary><pre class="official-original">{{ manifest.source_lock|tojson(indent=2) }}</pre></details>
+{% if official_snapshot.catalog.get('function_rules') %}
+<details class="technical-details"><summary>추가 기능 집합 · 포함·제외 기준과 검토 상태</summary><p class="data-note">Android 원문과 서명은 대조했지만 집합 구성은 프로젝트 규칙입니다. 아래 규칙은 모두 사람 검토 대기이며 기존 위치 승인 기록을 승계하지 않습니다.</p>
+{% for group in official_snapshot.catalog.function_rules.groups %}<article class="api-difference"><h3>{{ group.label }}</h3><p class="source-meta">{{ official_snapshot.catalog.function_rules.version }} · pending_human_review</p><dl class="definition-list"><dt>포함</dt><dd>{{ group.inclusion_basis }}</dd><dt>제외</dt><dd>{{ group.exclusion_basis }}</dd></dl>{% for signature in group.signatures %}<code class="api-signature">{{ signature }}</code>{% endfor %}</article>{% endfor %}</details>
+{% endif %}
+<p class="data-note">분석 중 외부 API를 호출하거나 데이터를 갱신하지 않습니다. 별도 수집 작업이 새 디렉터리에 스냅샷을 만들며 서버 설정을 변경해야 새 분석에 적용됩니다. 정확한 버전은 결과별 기록을 따릅니다.</p>
+{% else %}<p class="data-note">로컬 공식 데이터 스냅샷 미설정 또는 미준비.</p>{% endif %}
+</details>

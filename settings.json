@@ -1,0 +1,23 @@
+{
+  "SENSITIVITY_RESEARCH_TOOLS": false,
+  "SENSITIVITY_SCORE_VERSION": "structural-deviation-l1-v1",
+  "SENSITIVITY_RETRIEVAL_INDEX": "graduation/artifacts/security-search-2026-11-08-night-rc1/index.json",
+  "SENSITIVITY_REQUIRE_RETRIEVAL_VERSION": true,
+  "SENSITIVITY_SAMPLES": null,
+  "SENSITIVITY_RETRIEVAL_VERSION": {
+    "engine": "official-evidence-retrieval-v2",
+    "policy_hash": "0b212db95e2e5a256398c81b5ed19f5c3fa30254173b312961496b82ff92d572",
+    "index_hash": "3fa2b48f9706e620c39b4e75f4a00cfad6667736512fa56f62bb6e1c8178ee96",
+    "snapshot_hash": "86ee52ce6c30010bd7dadccde4bf17b97a8ba4a5000536995c563f4daf7c18ab",
+    "android_bundle_hash": "10becfb75ba12f32141544a4bbb849e99402db7edde81d12109db052a91db7b0"
+  },
+  "SENSITIVITY_SECURITY_SUPPLEMENT": "graduation/artifacts/security-search-2026-11-08-night-rc1/official-supplement/candidate-supplement.json",
+  "SENSITIVITY_SECURITY_SUPPLEMENT_HASH": "936c83459c81a6b08d736e42682a9e5e8bc8ebba9a3708b0e9954bfe060ea13d",
+  "SENSITIVITY_CSV": "data/final_test_data.csv",
+  "SENSITIVITY_STORE": "graduation/outputs/local",
+  "REPORTS_PATH": "data/disabled-research-reports.jsonl",
+  "DEBUG": false,
+  "TESTING": false,
+  "PUBLIC_DEPLOYMENT": false,
+  "TEMPLATES_AUTO_RELOAD": false
+}

@@ -1,0 +1,43 @@
+{# Temporary, query-gated diagnostics. Removing this include and its two assets removes the UI. #}
+<aside class="motion-debug" id="motion-debug" aria-label="Methodology 모션 진단" data-debug-version="motion-debug/2026-11-03-1">
+  <details open>
+    <summary>Methodology · 임시 진단</summary>
+    <div class="motion-debug-body">
+      <dl>
+        <dt>현재 URL</dt><dd data-motion-value="url">{{ request.url }}</dd>
+        <dt>실행 코드 버전</dt><dd data-motion-value="version">아직 실행 표식 없음</dd>
+        <dt>초기화</dt><dd data-motion-value="init">진단 스크립트 응답 대기</dd>
+        <dt>모션 감소 설정</dt><dd data-motion-value="reduced">확인 대기</dd>
+        <dt>재생 정책</dt><dd data-motion-value="policy">확인 대기</dd>
+        <dt>브라우저 탭</dt><dd data-motion-value="visibility">확인 대기</dd>
+        <dt>관찰 대상 / 진입</dt><dd data-motion-value="targets">확인 대기</dd>
+        <dt>상태</dt><dd data-motion-value="state">확인 대기</dd>
+        <dt>변경 이유</dt><dd data-motion-value="reason">확인 대기</dd>
+        <dt>완료·생략 이유</dt><dd data-motion-value="terminal">아직 없음</dd>
+        <dt>재생 모드</dt><dd data-motion-value="mode">자동</dd>
+      </dl>
+      <table>
+        <caption>실제 computed style</caption>
+        <thead><tr><th scope="col">요소</th><th scope="col">opacity / transform</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">분석 큰 창</th><td data-motion-value="panel0">확인 대기</td></tr>
+          <tr><th scope="row">비교 작은 창</th><td data-motion-value="panel1">확인 대기</td></tr>
+          <tr><th scope="row">보안 큰 창</th><td data-motion-value="panel2">확인 대기</td></tr>
+          <tr><th scope="row">점검 작은 창</th><td data-motion-value="panel3">확인 대기</td></tr>
+        </tbody>
+      </table>
+      <details class="motion-debug-extra">
+        <summary>로드·오류·상태 이력</summary>
+        <pre data-motion-value="extra">확인 대기</pre>
+      </details>
+      <noscript>JavaScript가 꺼져 있어 진단과 수동 재생을 실행할 수 없습니다.</noscript>
+    </div>
+  </details>
+  <div class="motion-debug-actions">
+    <button type="button" data-motion-replay disabled>초기화 후 재생</button>
+    <button type="button" data-motion-copy disabled>진단 복사</button>
+  </div>
+  <p class="motion-debug-note">일반 화면은 별도 조작 없이 스크롤 진입으로 재생합니다. 진단 재생은 화면 진입 조건만 우회합니다.</p>
+  <p data-motion-value="feedback" role="status"></p>
+  <textarea aria-label="복사할 진단 결과" data-motion-copy-text hidden readonly></textarea>
+</aside>

@@ -1,0 +1,20 @@
+/* Temporary diagnostic overlay; loaded only with ?debugMotion=1. No layout shift. */
+.motion-debug { position: fixed; right: 14px; bottom: 14px; z-index: 2000; width: min(430px, calc(100vw - 28px)); max-height: calc(100svh - 28px); overflow: auto; padding: 12px; border: 1px solid #626262; background: #111; color: #eee; font: 13px/1.5 var(--font-body); }
+.motion-debug summary { cursor: pointer; font-size: 14px; font-weight: 500; }
+.motion-debug-body { max-height: 56svh; overflow: auto; padding-right: 4px; }
+.motion-debug dl { display: grid; grid-template-columns: 106px minmax(0, 1fr); gap: 7px 10px; margin: 14px 0; }
+.motion-debug dt { color: #bdbdbd; }
+.motion-debug dd { margin: 0; white-space: pre-line; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.motion-debug table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.motion-debug caption { text-align: left; margin-bottom: 5px; }
+.motion-debug th, .motion-debug td { border-top: 1px solid #333; padding: 6px 3px; text-align: left; font-weight: 400; vertical-align: top; }
+.motion-debug th:first-child { width: 100px; }
+.motion-debug td { white-space: pre-line; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+.motion-debug-extra { margin-top: 12px; }
+.motion-debug pre { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 11px; }
+.motion-debug-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.motion-debug button { padding: 7px 10px; color: #eee; background: #202020; border: 1px solid #666; border-radius: 2px; font-size: 13px; }
+.motion-debug button:disabled { opacity: .45; cursor: default; }
+.motion-debug .motion-debug-note, .motion-debug [role="status"] { margin-top: 8px; color: #bdbdbd; font-size: 12px; line-height: 1.5; }
+.motion-debug textarea { width: 100%; min-height: 100px; margin-top: 8px; background: #111; color: #eee; }
+.motion-debug [hidden] { display: none; }

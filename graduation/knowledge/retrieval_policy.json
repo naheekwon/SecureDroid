@@ -1,0 +1,259 @@
+{
+  "version": "official-retrieval-2026-11-04-v1",
+  "description": "Project-authored vocabulary and conservative condition policy, not publisher mappings. No API signature, document ID, sample or community lookup table.",
+  "max_documents_per_check": 4,
+  "retrieval_limit": 80,
+  "topics": {
+    "transport": {
+      "label": "통신 데이터 보호",
+      "api_patterns": [
+        "datagram",
+        "(?:receives?|sends?|connects?).{0,50}socket",
+        "(?:TCP|UDP) (?:connection|socket)",
+        "network connection"
+      ],
+      "document_patterns": [
+        "cleartext.{0,60}(?:traffic|transmission|communication|channel)",
+        "(?:traffic|transmission|communication).{0,60}cleartext",
+        "data in transit",
+        "network traffic",
+        "(?:TCP|UDP) sockets?"
+      ],
+      "title": "전송 데이터와 통신 보호 확인",
+      "question": "실제 송수신 경로와 데이터 종류를 추적하고, 민감 데이터를 전송한다면 암호화와 상대 인증이 적용되는지 확인합니다.",
+      "condition": "실제 앱에 귀속된 통신 경로·수신자·전송 내용이 필요합니다. 평문 전송 약점은 민감 데이터와 도청 가능한 평문 채널이 확인될 때 적용합니다.",
+      "artifacts": [
+        "소스/DEX의 통신 호출·인자",
+        "앱에 귀속된 트래픽",
+        "Manifest·네트워크 설정"
+      ]
+    },
+    "location": {
+      "label": "위치 정보 접근",
+      "api_patterns": [
+        "last known location",
+        "location updates",
+        "(?:latitude|longitude)",
+        "ACCESS_(?:FINE|COARSE)_LOCATION"
+      ],
+      "document_patterns": [
+        "location data",
+        "location information",
+        "geolocation",
+        "(?:GPS|latitude|longitude)",
+        "ACCESS_(?:FINE|COARSE)_LOCATION"
+      ],
+      "title": "위치 정보의 사용 목적과 접근 조건 확인",
+      "question": "위치 정보가 실제로 사용되는 경로에서 권한·동의와 수집 목적을 확인하고, 저장하거나 전달한다면 범위와 보호 방식을 대조합니다.",
+      "condition": "API 특징만으로 위치 수집 실행이나 권한 승인은 확인되지 않습니다. 캐시 위치 조회와 새 위치 갱신, 이후 저장·전송은 실제 코드와 실행 자료에서 구별해야 합니다.",
+      "artifacts": [
+        "Manifest·실행 권한 기록",
+        "위치 결과 사용 코드",
+        "저장·전송·동의 관련 실행 자료"
+      ]
+    },
+    "logging": {
+      "label": "로그·진단 출력",
+      "api_patterns": [
+        "(?:prints?|writes?).{0,60}(?:stack trace|log message|log output|log record)",
+        "(?:Send|Writes?).{0,60}log message",
+        "logging output"
+      ],
+      "document_patterns": [
+        "logging",
+        "log files?",
+        "logcat",
+        "stack trace"
+      ],
+      "title": "로그 출력과 민감 정보 포함 여부 확인",
+      "question": "실제로 출력하는 값과 출시 빌드의 로그 경로를 확인하고, 민감 정보가 포함된다면 노출 범위와 제거·정제 여부를 점검합니다.",
+      "condition": "민감한 값이 로그로 전달되는 호출 경로와 로그 접근 가능성이 확인되어야 정보 노출 약점으로 해석할 수 있습니다.",
+      "artifacts": [
+        "로그 호출 인자·예외 처리 코드",
+        "출시 빌드 로그와 접근 조건"
+      ]
+    },
+    "web_navigation": {
+      "label": "웹 콘텐츠 로딩",
+      "api_patterns": [
+        "loads? the given URL",
+        "loads? the given data",
+        "loads? (?:a|the) URL",
+        "(?:loading|load) a URL"
+      ],
+      "document_patterns": [
+        "URL (?:Loading|Handling)",
+        "unsafe URI",
+        "WebViews? Loading",
+        "WebViews?[^.]{0,30}Untrusted Content",
+        "Untrusted Content[^.]{0,30}WebViews?"
+      ],
+      "title": "웹 콘텐츠 출처와 URL 처리 조건 확인",
+      "question": "실제로 로드하는 주소·콘텐츠의 출처를 추적하고, 외부 입력이 전달된다면 URI 허용 범위와 후속 리소스 접근을 확인합니다.",
+      "condition": "외부에서 통제할 수 있는 URL·콘텐츠가 실제 로딩 경로에 도달하는지 확인해야 합니다. 로컬 자원·스크립트 접근은 별도의 설정과 사용 경로가 필요합니다.",
+      "artifacts": [
+        "URL·콘텐츠 공급 경로",
+        "WebView 설정·콜백 코드",
+        "허가된 입력 테스트 기록"
+      ]
+    },
+    "web_local_access": {
+      "label": "WebView 로컬 자원 접근 설정",
+      "api_patterns": [
+        "(?:enable|allow|access).{0,55}(?:file system|file URLs|content URLs|content providers)",
+        "file access within WebView"
+      ],
+      "document_patterns": [
+        "WebViews?.{0,90}(?:Local|File|Content Provider)",
+        "(?:Local|File|Content Provider).{0,90}WebViews?",
+        "setAllowFileAccess",
+        "setAllowContentAccess"
+      ],
+      "title": "웹 콘텐츠의 로컬 자원 접근 허용 여부 확인",
+      "question": "접근 설정의 실제 값과 콘텐츠 출처를 확인하고, 신뢰하지 않는 콘텐츠가 파일이나 ContentProvider에 접근할 수 있는지 점검합니다.",
+      "condition": "설정 API의 존재만으로 접근 허용을 뜻하지 않습니다. 실제 인자·플랫폼 버전·로드된 콘텐츠와 자원 접근 경로가 필요합니다.",
+      "artifacts": [
+        "WebView·WebSettings 호출 인자",
+        "로드 콘텐츠와 로컬 자원",
+        "플랫폼·target SDK 정보"
+      ]
+    },
+    "javascript_bridge": {
+      "label": "웹 스크립트와 앱 연결",
+      "api_patterns": [
+        "injects?.{0,80}JavaScript",
+        "JavaScript interface",
+        "JavaScript.{0,50}Java object",
+        "Java object's methods.{0,45}JavaScript",
+        "Injects the supplied Java object"
+      ],
+      "document_patterns": [
+        "JavaScript interface",
+        "JavaScript bridge",
+        "addJavascriptInterface",
+        "native bridge",
+        "Native Code.{0,25}WebViews",
+        "JavaScript Bridges"
+      ],
+      "title": "웹 스크립트에 노출되는 앱 기능 확인",
+      "question": "스크립트에 노출되는 객체·메서드와 콘텐츠 출처를 확인하고, 신뢰하지 않는 콘텐츠가 앱 기능에 도달할 수 있는지 점검합니다.",
+      "condition": "실제 브리지 등록·허용 메서드·콘텐츠 신뢰 경계가 확인되어야 적용할 수 있습니다.",
+      "artifacts": [
+        "브리지 등록·공개 메서드 코드",
+        "콘텐츠 로딩 경로",
+        "실행·입력 테스트 자료"
+      ]
+    },
+    "audio": {
+      "label": "오디오 입력",
+      "api_patterns": [
+        "reads? audio data",
+        "starts? recording",
+        "records? audio",
+        "audio data.{0,60}(?:recording|microphone)"
+      ],
+      "document_patterns": [
+        "audio (?:capture|recording)",
+        "microphone",
+        "RECORD_AUDIO"
+      ],
+      "title": "오디오 입력의 권한과 사용 범위 확인",
+      "question": "녹음이 실행되는 조건과 사용자 인지·동의를 확인하고, 수집한 오디오의 저장·전달 경로를 추적합니다.",
+      "condition": "API 특징은 녹음 실행을 입증하지 않습니다. 실제 녹음 동작·권한 승인·처리 데이터와 목적을 확인해야 합니다.",
+      "artifacts": [
+        "녹음 시작·읽기 코드",
+        "Manifest·권한 기록",
+        "오디오 처리 실행 자료"
+      ]
+    },
+    "external_storage": {
+      "label": "외부 저장소 접근",
+      "exclude_api_patterns": [
+        "(?:erase|erases|delete|deletes|clear|clears).{0,45}(?:data|files)"
+      ],
+      "api_patterns": [
+        "external storage",
+        "external files",
+        "external cache"
+      ],
+      "document_patterns": [
+        "external storage",
+        "external files",
+        "external cache",
+        "shared storage"
+      ],
+      "title": "외부 저장소의 데이터와 접근 보호 확인",
+      "question": "실제 파일 경로와 저장 데이터의 민감도를 확인하고, 다른 앱이나 사용자가 읽거나 바꿀 수 있는 범위를 점검합니다.",
+      "condition": "경로 조회와 실제 읽기·쓰기는 구별해야 합니다. 민감 데이터 저장, 접근 범위와 플랫폼별 저장소 정책을 확인해야 합니다.",
+      "artifacts": [
+        "파일 경로·읽기/쓰기 코드",
+        "저장 파일",
+        "Manifest·OS·target SDK 정보"
+      ]
+    },
+    "cryptography": {
+      "label": "암호 연산·키 처리",
+      "api_patterns": [
+        "cryptographic",
+        "encryption",
+        "decryption",
+        "secret key"
+      ],
+      "document_patterns": [
+        "cryptograph(?:y|ic)",
+        "encryption",
+        "secret key"
+      ],
+      "title": "암호 알고리즘과 키 사용 조건 확인",
+      "question": "실제 알고리즘·모드·키의 생성과 저장 경로를 확인하고, 보호하려는 데이터에 적합한 설정과 키 관리가 적용되는지 점검합니다.",
+      "condition": "암호 API의 존재만으로 취약한 암호 사용을 뜻하지 않습니다. 알고리즘·모드·키 값과 생성 경로를 확인해야 합니다.",
+      "artifacts": [
+        "암호 호출 인자·키 생성 코드",
+        "키 저장 설정",
+        "실제 암호 처리 경로"
+      ]
+    }
+  },
+  "required_contexts": [
+    {
+      "title": "message authentication code|\\bMAC\\b",
+      "api": "message authentication code|\\bMAC\\b"
+    },
+    {
+      "title": "nonce|initialization vector|\\bIV\\b",
+      "api": "nonce|initialization vector|\\bIV\\b"
+    },
+    {
+      "title": "key derivation|deriv(?:ed|ing|ation).{0,15}key",
+      "api": "key derivation|deriv(?:ed|ing|ation).{0,15}key"
+    },
+    {
+      "title": "hardcoded|hard-coded",
+      "api": "hardcoded|hard-coded"
+    },
+    {
+      "title": "random|entropy",
+      "api": "random|entropy"
+    },
+    {
+      "title": "certificate|pinning",
+      "api": "certificate|pinning|X509|SSL|TLS"
+    },
+    {
+      "title": "SQL|database",
+      "api": "SQL|database"
+    },
+    {
+      "title": "biometric|fingerprint",
+      "api": "biometric|fingerprint"
+    },
+    {
+      "title": "updat(?:e|ing)|version check",
+      "api": "AppUpdateManager|version check|software update"
+    },
+    {
+      "title": "cross-platform|framework configuration",
+      "api": "Flutter|React Native|Xamarin|Cordova"
+    }
+  ]
+}

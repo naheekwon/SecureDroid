@@ -1,0 +1,31 @@
+{% extends 'sensitivity_base.html' %}
+{% block workspace %}
+<div class="workspace-title"><div><p class="eyebrow mono">APP EVIDENCE / ROW {{ result.sample_row_index }}</p><h1>앱 증거</h1></div><a class="button button-outline" href="{{ url_for('sensitivity.download_evidence', result_id=result_id) }}">JSON <span class="arrow-icon arrow-down" aria-hidden="true"></span></a></div>
+<p class="data-note">첨부 자료와 분석자의 관찰을 별도 기록합니다. 파일 등록은 자동 분석·조건 검증·테스트 수행이 아니며 원본 점수와 승인 기록을 변경하지 않습니다.</p>
+{% if error %}<p class="analysis-alert" role="alert">{{ error }}</p>{% endif %}
+<form class="app-evidence-form" method="post" enctype="multipart/form-data">
+  <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+  <div class="evidence-form-grid">
+    <label>연결할 기능·점검 후보<select name="target" required>{% for key, label in targets.items() %}<option value="{{ key }}" title="{{ label }}" {% if key == selected %}selected{% endif %}>{{ label if key.startswith('function:') else key }}</option>{% endfor %}</select></label>
+    <label>자료 종류<select name="kind"><option value="source">소스 / smali</option><option value="manifest">Manifest XML (UTF-8)</option><option value="runtime">실행 로그</option><option value="apk">APK (보관·해시만)</option></select></label>
+    <label>증거 파일 · 텍스트 1 MiB / APK 20 MiB<input type="file" name="artifact" accept=".java,.kt,.smali,.txt,.xml,.log,.json,.apk" required></label>
+    <label>앱·빌드 식별자<input name="app_build" maxlength="200" required></label>
+    <label>기록자<input name="analyst" maxlength="80" required></label>
+    <label>자료 위치 · 코드 줄 또는 실행 시각<input name="locator" maxlength="500" required></label>
+  </div>
+  <label>관찰 내용과 적용 조건의 판단 근거<textarea name="observation" maxlength="4000" rows="4" required></textarea></label>
+  <label>적용 조건<select name="condition"><option value="not_verified">미확인</option><option value="analyst_reported_supported">분석자 보고: 조건 근거 있음</option><option value="analyst_reported_not_supported">분석자 보고: 조건 부합하지 않음</option></select></label>
+  <label class="attestation"><input type="checkbox" name="same_app" value="yes"><span>이 자료가 해당 분석 입력과 동일한 앱·빌드임을 직접 확인했습니다.</span></label>
+  <label class="attestation"><input type="checkbox" name="authorized" value="yes" required><span>분석·보관 권한이 있는 자료입니다.</span></label>
+  <button class="button button-outline" type="submit">증거 기록 저장 <span class="arrow-icon" aria-hidden="true"></span></button>
+</form>
+<section class="analysis-band"><h2>등록 기록 {{ history|length }}개</h2>
+{% for item in history %}{% set record = item.record %}
+<article class="api-difference"><h3>{{ targets.get(record.target, record.target) }}</h3><p class="source-meta">{{ record.artifact.filename }} · {{ record.artifact.kind }} · {{ record.created_at }}</p>
+<p class="data-note">{{ '동일 앱: 분석자 확인(자동 검증 아님)' if record.app_link != 'unverified' else '동일 앱 여부 미확인' }} · {{ '적용 조건 미확인' if record.application_conditions == 'not_verified' else '분석자 보고: 조건 근거 있음' if record.application_conditions == 'analyst_reported_supported' else '분석자 보고: 조건 부합하지 않음' }} · 검사 미수행</p>
+<p class="evidence-prose">{{ record.observation }}</p>
+<details class="technical-details"><summary>자료·기록 상세</summary><dl class="definition-list"><dt>앱/빌드</dt><dd>{{ record.app_build }}</dd><dt>위치</dt><dd>{{ record.locator }}</dd><dt>기록자</dt><dd>{{ record.analyst }}</dd><dt>SHA-256</dt><dd><code>{{ record.artifact.sha256 }}</code></dd></dl>
+{% if record.artifact.text_preview %}<pre class="official-original">{{ record.artifact.text_preview }}</pre>{% if record.artifact.preview_truncated %}<p class="data-note">미리보기는 앞 12,000자입니다.</p>{% endif %}{% endif %}<a class="evidence-source" href="{{ url_for('sensitivity.download_artifact', result_id=result_id, evidence_id=item.id) }}">원본 자료 다운로드</a></details></article>
+{% else %}<p class="data-note">등록된 앱 증거가 없습니다. API 특징만으로 호출·실행·권한 승인 여부를 확인할 수 없습니다.</p>{% endfor %}
+</section>
+{% endblock %}

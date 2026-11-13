@@ -1,0 +1,11 @@
+{
+  "version": "api-feature-triage-v1",
+  "origin": "project_rule",
+  "review_status": "pending_human_review",
+  "selection": "Exact signatures and method candidates precede broad class/name candidates; not a risk ranking.",
+  "base_evidence": ["원본 APK/DEX 또는 소스의 호출 위치·정확한 오버로드·인자·데이터 경로", "해당 테스트의 공식 Observation·Evaluation 조건을 판단할 자료"],
+  "dynamic_evidence": ["허가된 기기·앱 실행 시나리오·호출/로그/통신 관측 자료"],
+  "default_test_status": "not_run",
+  "default_application_conditions": "not_verified",
+  "limitations": ["API 특징만으로 실행·데이터 경로·테스트 적용 조건을 확인할 수 없다.", "공식 관계를 따라 연결된 약점도 앱의 취약점 판정이 아니다.", "MAS-ATTACK 식별자는 MITRE ATT&CK T 식별자로 변환하지 않는다."]
+}

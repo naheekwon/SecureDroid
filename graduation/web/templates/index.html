@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% block head %}
+  <link rel="stylesheet" href="{{ asset_url('methodology-flow.css') }}">
+  {% if request.args.get('debugMotion') == '1' and not config.PUBLIC_DEPLOYMENT %}
+  <link rel="stylesheet" href="{{ asset_url('motion-debug.css') }}">
+  {# Load before deferred animation code so load/runtime failures are observable. #}
+  <script src="{{ asset_url('motion-debug.js') }}"></script>
+  {% endif %}
+  <link rel="preload" as="image" href="{{ url_for('static', filename='securedroid-hero.png') }}">
+  <script src="{{ asset_url('vendor/d3-7.9.0/d3.min.js') }}" defer></script>
+  <script src="{{ asset_url('graph-point-light.js') }}" defer></script>
+  <script src="{{ asset_url('community-graph.js') }}" defer></script>
+  <script src="{{ asset_url('home-sections.js') }}" defer></script>
+  <script src="{{ asset_url('methodology-flow.js') }}" defer></script>
+{% endblock %}
+{% block body_class %}home-page{% endblock %}
+{% block content %}
+<main id="main">
+  <section class="landing" id="home" aria-label="SecureDroid">
+    <div class="hero-art" aria-hidden="true">
+      <div class="hero-figure">
+        <img class="hero-base" src="{{ url_for('static', filename='securedroid-hero.png') }}" width="1672" height="941" alt="" fetchpriority="high">
+        <div class="hero-light">
+          <img src="{{ url_for('static', filename='securedroid-hero.png') }}" width="1672" height="941" alt="">
+        </div>
+      </div>
+    </div>
+    <header class="home-header">
+      <nav class="home-nav" aria-label="Main navigation">
+        <a href="#overview" aria-current="page">Overview</a>
+        <a href="#methodology">Methodology</a>
+        <a href="#about">About</a>
+        <a class="button analyze-link" href="{{ url_for('sensitivity.home') }}">
+          <span>Analyze Sample</span><span class="arrow-icon" aria-hidden="true"></span>
+        </a>
+      </nav>
+    </header>
+    <div class="hero-stage">
+      <h1 class="hero-title">SecureDroid</h1>
+    </div>
+    <div class="hero-divider" aria-hidden="true"></div>
+  </section>
+
+  <div class="home-details">
+    <section class="overview-section" id="overview" aria-labelledby="overview-title">
+      <div class="overview-content content-width">
+        <div class="overview-copy">
+          <h2 id="overview-title">Inside Android.</h2>
+          <p>Android는 스마트폰을 비롯한 다양한 기기에서 앱을 실행하는 운영체제입니다. 우리가 설치하는 앱은 코드와 리소스를 담은 APK라는 패키지로 기기에 전달됩니다.</p>
+          <p>앱은 API라는 기능 인터페이스를 통해 화면을 표시하고, 데이터를 주고받으며, 기기의 기능을 활용합니다. SecureDroid는 이러한 API 사용 특징에서 앱의 구조와 보안 점검의 단서를 살펴봅니다.</p>
+          <a class="overview-explore" href="https://developer.android.com/guide/components/fundamentals?hl=ko" target="_blank" rel="noopener noreferrer"><span>Explore Android app fundamentals</span><span class="arrow-icon" aria-hidden="true"></span></a>
+        </div>
+        <div class="overview-art" aria-hidden="true">
+          <img src="{{ asset_url('android-overview-head-v1.png') }}" width="1254" height="1254" alt="" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+
+    <section class="method-section content-width" id="methodology" aria-labelledby="method-title">
+      <h2 id="method-title">Structure. Impact. Security.</h2>
+      {% if request.args.get('debugMotion') == '1' and not config.PUBLIC_DEPLOYMENT %}{% include 'motion_debug.html' %}{% endif %}
+      {% include 'methodology_flow.html' %}
+    </section>
+
+    <section class="about-section content-width" id="about" aria-labelledby="about-title">
+      <div class="about-content">
+        <h2 id="about-title">Beyond the score.</h2>
+        <div>
+          <p>앱의 API 사용 구조는 서로 다릅니다. 구조 편차 점수는 기준 데이터와의 차이를 살펴보는 단서지만, 숫자만으로는 어떤 기능을 먼저 살펴보고 무엇을 더 확인해야 하는지 알기 어렵습니다.</p>
+          <p>SecureDroid는 안드로이드 악성 앱 탐지의 구조적 드리프트 연구에서 출발했습니다. 현재는 커뮤니티 제외 전후의 구조 편차를 비교하고, 관측된 기능의 의미와 관련 보안 점검을 함께 탐색할 수 있도록 만들었습니다.</p>
+          <p>목표는 분석자가 다음으로 확인할 대상을 좁히는 것입니다. 기능 설명과 공식 문서의 근거를 연결해, 점수에서 시작한 탐색이 실제 코드와 동작을 확인하는 과정으로 이어지도록 돕습니다.</p>
+        </div>
+      </div>
+    </section>
+    <section class="community-section" id="api-graph" aria-labelledby="graph-title" data-graph-url="{{ asset_url('api-community-preview.json') }}">
+      <div class="community-scene content-width">
+        <div class="graph-field">
+          <div class="graph-heading">
+            <h2 id="graph-title">API Community Graph</h2>
+          </div>
+          <canvas class="graph-atmosphere" aria-hidden="true"></canvas>
+          <canvas class="community-canvas" aria-label="Archived API co-occurrence graph"></canvas>
+          <div class="graph-node-targets" role="group" aria-label="API nodes"></div>
+          <div class="graph-tooltip" role="tooltip" id="graph-tooltip" hidden>
+            <strong></strong><span></span>
+          </div>
+          <p class="graph-fallback" role="status">그래프를 불러오는 중입니다.</p>
+        </div>
+        <aside class="graph-sidebar" aria-label="API information">
+          <div class="graph-selection">
+            <h3>API details</h3>
+            <p id="graph-selection-prompt">노드를 선택해 API 정보를 살펴보세요.</p>
+            <div id="graph-selection-content" hidden>
+              <p id="graph-selection-title"></p>
+              <p id="graph-selection-detail"></p>
+            </div>
+          </div>
+          <section class="graph-reading" aria-labelledby="graph-reading-title">
+            <h3 id="graph-reading-title">Reading the graph</h3>
+            <p>점은 API를, 선은 API가 함께 나타나는 관계를 보여줍니다. 커뮤니티는 이러한 관계를 바탕으로 묶인 API 집합입니다.</p>
+            <p>노드를 선택하면 API 이름과 소속 커뮤니티를 확인할 수 있습니다.</p>
+            <p class="graph-stats"><span><span data-graph-stat="node_count">—</span> APIs</span><span aria-hidden="true">·</span><span><span data-graph-stat="edge_count">—</span> links</span><span aria-hidden="true">·</span><span><span data-graph-stat="community_count">—</span> communities</span></p>
+          </section>
+        </aside>
+      </div>
+    </section>
+  </div>
+</main>
+{% endblock %}
