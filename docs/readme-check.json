@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-14",
+  "scope": "README, documentation and real screenshots only",
+  "README_sha256": "248a0e13084fb98751ceda66a15e6b3c84cec47f3da954440808ad5c82321b54",
+  "rendering": {
+    "renderer": "GitHub POST /markdown API; official GitHub CSS in local browser preview",
+    "actual_github_repository_page_opened": false,
+    "local_font_fallback": "Google Fonts Noto Sans KR for absent system Hangul fonts; preview environment only",
+    "viewports": [
+      {
+        "width": 1440,
+        "documentWidth": 1440,
+        "images": [
+          {
+            "width": 947.96875,
+            "height": 526.65625,
+            "src": "docs/images/home.webp"
+          },
+          {
+            "width": 446.5,
+            "height": 223.25,
+            "src": "docs/images/overview.webp"
+          },
+          {
+            "width": 446.5,
+            "height": 223.25,
+            "src": "docs/images/community-graph.webp"
+          },
+          {
+            "width": 947.96875,
+            "height": 379.1875,
+            "src": "docs/images/sample-analysis.webp"
+          },
+          {
+            "width": 947.984375,
+            "height": 410.796875,
+            "src": "docs/images/sample-23.webp"
+          }
+        ],
+        "gallery": [
+          {
+            "width": 446.5,
+            "height": 223.25
+          },
+          {
+            "width": 446.5,
+            "height": 223.25
+          }
+        ],
+        "details": 1,
+        "galleryScrollWidth": 948,
+        "galleryWidth": 948,
+        "details_toggle": "passed",
+        "name": "desktop",
+        "color_mode": "light"
+      },
+      {
+        "width": 390,
+        "documentWidth": 390,
+        "images": [
+          {
+            "width": 357.96875,
+            "height": 198.875,
+            "src": "docs/images/home.webp"
+          },
+          {
+            "width": 151.5,
+            "height": 75.75,
+            "src": "docs/images/overview.webp"
+          },
+          {
+            "width": 151.5,
+            "height": 75.75,
+            "src": "docs/images/community-graph.webp"
+          },
+          {
+            "width": 357.96875,
+            "height": 143.1875,
+            "src": "docs/images/sample-analysis.webp"
+          },
+          {
+            "width": 357.96875,
+            "height": 155.125,
+            "src": "docs/images/sample-23.webp"
+          }
+        ],
+        "gallery": [
+          {
+            "width": 151.5,
+            "height": 75.75
+          },
+          {
+            "width": 151.5,
+            "height": 75.75
+          }
+        ],
+        "details": 1,
+        "galleryScrollWidth": 358,
+        "galleryWidth": 358,
+        "details_toggle": "passed",
+        "name": "mobile",
+        "color_mode": "light"
+      },
+      {
+        "width": 1440,
+        "documentWidth": 1440,
+        "images": [
+          {
+            "width": 947.96875,
+            "height": 526.65625,
+            "src": "docs/images/home.webp"
+          },
+          {
+            "width": 446.5,
+            "height": 223.25,
+            "src": "docs/images/overview.webp"
+          },
+          {
+            "width": 446.5,
+            "height": 223.25,
+            "src": "docs/images/community-graph.webp"
+          },
+          {
+            "width": 947.96875,
+            "height": 379.1875,
+            "src": "docs/images/sample-analysis.webp"
+          },
+          {
+            "width": 947.984375,
+            "height": 410.796875,
+            "src": "docs/images/sample-23.webp"
+          }
+        ],
+        "gallery": [
+          {
+            "width": 446.5,
+            "height": 223.25
+          },
+          {
+            "width": 446.5,
+            "height": 223.25
+          }
+        ],
+        "details": 1,
+        "galleryScrollWidth": 948,
+        "galleryWidth": 948,
+        "details_toggle": "passed",
+        "name": "desktop-dark",
+        "color_mode": "dark"
+      }
+    ]
+  },
+  "new_analyses_or_evaluations": false,
+  "public_site_modified": false,
+  "public_url_check": {
+    "url": "https://unfilled-dragonfly-establish.ngrok-free.dev/",
+    "status": 200,
+    "securedroid_html": true,
+    "request_header": "ngrok-skip-browser-warning: true"
+  },
+  "original_sample_23_result_preserved": true,
+  "relative_links": {
+    "checked": 41,
+    "missing": []
+  },
+  "sample_23_result_sha256": "473d1e8dac68d4f50ae13428b703710b26e9b1934c87f69efbd84b0337adcb9b",
+  "unchanged_pinned_code_asset_files": 150,
+  "unmodified_existing_records": {
+    "docs/source-manifest.json": true,
+    "docs/verification.json": true,
+    "NOTICE.md": true
+  },
+  "image_originals": 5,
+  "image_previews": 5,
+  "lossless_preview_pixel_check": true,
+  "git_diff_whitespace_check": "passed"
+}
