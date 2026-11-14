@@ -1,7 +1,7 @@
 {
   "date": "2026-11-14",
   "scope": "README, documentation and real screenshots only",
-  "README_sha256": "248a0e13084fb98751ceda66a15e6b3c84cec47f3da954440808ad5c82321b54",
+  "README_sha256": "59bc258cb2b9cac043ff48cd8edea68a5911b98cb1bed7041616cf85dda10c92",
   "rendering": {
     "renderer": "GitHub POST /markdown API; official GitHub CSS in local browser preview",
     "actual_github_repository_page_opened": false,
@@ -35,6 +35,11 @@
             "width": 947.984375,
             "height": 410.796875,
             "src": "docs/images/sample-23.webp"
+          },
+          {
+            "width": 947.984375,
+            "height": 1065.71875,
+            "src": "docs/images/security-checks.webp"
           }
         ],
         "gallery": [
@@ -82,6 +87,11 @@
             "width": 357.96875,
             "height": 155.125,
             "src": "docs/images/sample-23.webp"
+          },
+          {
+            "width": 357.984375,
+            "height": 402.453125,
+            "src": "docs/images/security-checks.webp"
           }
         ],
         "gallery": [
@@ -129,6 +139,11 @@
             "width": 947.984375,
             "height": 410.796875,
             "src": "docs/images/sample-23.webp"
+          },
+          {
+            "width": 947.984375,
+            "height": 1065.71875,
+            "src": "docs/images/security-checks.webp"
           }
         ],
         "gallery": [
@@ -160,7 +175,7 @@
   },
   "original_sample_23_result_preserved": true,
   "relative_links": {
-    "checked": 41,
+    "checked": 43,
     "missing": []
   },
   "sample_23_result_sha256": "473d1e8dac68d4f50ae13428b703710b26e9b1934c87f69efbd84b0337adcb9b",
@@ -170,8 +185,8 @@
     "docs/verification.json": true,
     "NOTICE.md": true
   },
-  "image_originals": 5,
-  "image_previews": 5,
+  "image_originals": 6,
+  "image_previews": 6,
   "lossless_preview_pixel_check": true,
   "git_diff_whitespace_check": "passed"
 }

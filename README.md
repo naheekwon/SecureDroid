@@ -30,6 +30,10 @@ Sample analysis — 번호로 샘플을 찾아 분석하거나 저장된 결과�
 
 Sample 23 — C2의 관측 API 55개를 제외하면 S가 1.1715에서 0.7636으로 감소합니다.
 
+[![Sample 23 C2의 추천 점검: 지지 API·점검 조건·공식 근거](docs/images/security-checks.webp)](docs/images/originals/security-checks.png)
+
+Security checks — 관측 API와 WebView·암호·URL 처리 점검의 공식 근거를 함께 확인합니다.
+
 이미지를 클릭하면 고해상도 원본을 볼 수 있습니다. [촬영 정보와 두 그래프의 차이](docs/screenshots.md)
 
 ## How it works

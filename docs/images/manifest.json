@@ -49,6 +49,33 @@
           "width": 1800,
           "height": 780
         }
+      },
+      {
+        "file": "security-checks.png",
+        "url_path": "/sensitivity/results/914e16254854a86680e7a700655682f75c38b04f2dd5c1e65c87db48d93e950e?community=2",
+        "selector": "#security-meaning",
+        "viewport": {
+          "width": 1440,
+          "height": 1100
+        },
+        "device_scale_factor": 2,
+        "titles": [
+          "출시 앱의 WebView 디버깅 설정 확인",
+          "대칭 암호의 모드·패딩 확인",
+          "WebView URL 처리와 허용 범위 확인"
+        ],
+        "supporting_apis": [
+          "WebView.setWebContentsDebuggingEnabled",
+          "Cipher.getInstance",
+          "WebViewClient.shouldInterceptRequest"
+        ],
+        "check_ids": [
+          "retrieved_document_mastg_test_0227",
+          "retrieved_document_mastg_test_0232",
+          "retrieved_document_mastg_test_0398"
+        ],
+        "dom_or_css_modified": false,
+        "details_expanded": false
       }
     ],
     "graph_stats": "248 APIs\n·\n893 links\n·\n41 communities",
@@ -157,6 +184,26 @@
         0
       ],
       "preview_sha256": "6cb82813fbe9932f2b970cfe30abeed1166405503892b667e3797b154212db5e",
+      "source_pixels_preserved": true
+    },
+    {
+      "name": "security-checks",
+      "original": "originals/security-checks.png",
+      "original_size": [
+        1836,
+        2064
+      ],
+      "original_sha256": "a9c8ccb9f082a2861d9365f8a919a2ce3f1818f8c71f51f6aa92c62d4885bc51",
+      "preview": "security-checks.webp",
+      "preview_size": [
+        1836,
+        2064
+      ],
+      "padding_origin": [
+        0,
+        0
+      ],
+      "preview_sha256": "b8759b7c314227d45e4dfa59914137c78ab7ba26afb1c339066df9f0d9182cc9",
       "source_pixels_preserved": true
     }
   ]
