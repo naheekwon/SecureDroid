@@ -49,7 +49,7 @@ def _enrich_state(state, weights):
 
 
 def add_scores(analysis, weights):
-    """Keep every legacy D, delta, status and control experiment unchanged."""
+    """Add S, delta_S and per-metric terms in place, preserving signed D results."""
     _enrich_state(analysis.get("before"), weights)
     for group in analysis.get("groups", []):
         _enrich_state(group.get("after"), weights)

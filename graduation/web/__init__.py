@@ -50,7 +50,7 @@ def create_app(config: dict | None = None) -> Flask:
             except FileNotFoundError:
                 if filename != "api-community-preview.json":
                     raise
-                # The code-only repository excludes this local research export.
+                # Omit the version parameter if the graph preview is missing.
                 return url_for("static", filename=filename)
             return url_for("static", filename=filename, v=version)
         return {"asset_url": asset_url}

@@ -80,7 +80,7 @@ def evidence_document(document):
 
 
 def inputs():
-    # Lazy imports preserve archive-only operation in a code-only checkout.
+    # Load the analysis dependencies only when inputs are requested.
     try:
         from graduation.core.drift_assets import load_assets
         paths = [Path(current_app.config[key]) for key in ("SENSITIVITY_ASSETS", "SENSITIVITY_CATALOG")]
