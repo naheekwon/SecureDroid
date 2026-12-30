@@ -111,13 +111,3 @@ Gunicorn 실행과 경로 설정은 [실행 문서](docs/setup.md)를 참고하�
 - S·ΔS는 세 구조 지표에 대한 비교이며 악성 확률이나 취약점 심각도가 아닙니다.
 - 추천은 추가 확인을 위한 조건부 점검입니다. 실제 인자·설정·취약성을 확정하지 않으며, 근거가 부족해도 구조 분석과 API 탐색은 유지합니다.
 
-## Documentation / Credits
-
-- [설치·설정·Gunicorn 실행](docs/setup.md)
-- [데이터 요구사항과 사용 범위](docs/data.md)
-- [구조·검증·버전 기록](docs/reproducibility.md) · [실행 검증 기록](docs/verification.json)
-- [코드·자산 출처와 해시](docs/source-manifest.json) · [스크린샷 원본·촬영 정보](docs/screenshots.md)
-- [NOTICE](NOTICE.md) · [이미지·폰트·아이콘 출처](graduation/web/static/ASSETS.md)
-
-공식 자료의 원문은 각 제공 기관의 저작물이며, 한국어 요약과 연결 판단은 프로젝트에서 작성했습니다.
-샘플 데이터와 제3자 자료의 사용 조건은 [NOTICE](NOTICE.md)를 확인하세요.
