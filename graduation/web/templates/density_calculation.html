@@ -1,7 +1,0 @@
-<p class="formula">A = −log p_ref(H,R,C) · ΔA = 원본 A − 제외 후 A</p>
-<p>고정 기준 검증 {{ result.service_score.calibration_count }}개 행과 비교합니다. 전처리 평균·표준편차는 GMM 학습 부분에서만 계산했습니다. 아래 통계는 기존 D·S의 기준 통계와 다릅니다.</p>
-<div class="table-scroll"><table class="metric-table"><thead><tr><th>지표</th><th>원본</th><th>제외 후</th><th>밀도 학습 평균</th><th>밀도 학습 표준편차</th></tr></thead><tbody>
-{% for metric,label in workspace.metrics.items() %}<tr><th>{{ label }} ({{ metric }})</th><td>{{ '%.8f'|format(result.before.metrics[metric]) }}</td><td>{{ '%.8f'|format(calculation.after.metrics[metric]) if calculation and calculation.after else '미계산' }}</td><td>{{ '%.8f'|format(result.service_score.parameters.center[loop.index0]) }}</td><td>{{ '%.8f'|format(result.service_score.parameters.scale[loop.index0]) }}</td></tr>{% endfor %}
-</tbody></table></div>
-<p>원본 A {{ result.before.A }}{% if calculation and calculation.after %} → 제외 후 A {{ calculation.after.A }} · ΔA {{ calculation.change.delta_A }}{% else %} · 제외 후 미계산{% endif %}</p>
-<p class="data-note">모델 {{ result.service_score.version }} · {{ result.service_score.model_hash }} · 분할 {{ result.service_score.split_hash }}</p>
